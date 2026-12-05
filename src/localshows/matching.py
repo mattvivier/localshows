@@ -4,7 +4,6 @@ Every clue belongs to one specific Spotify artist, never just to the name:
   - people the venue's write-up names who are credited in that artist's catalog
     (band members' own projects, regular guests, that night's opener);
   - album or song titles the write-up names that are in that artist's catalog;
-  - whether that artist's following fits the size of the room (evidence against only);
   - whether that artist is still putting records out (breaks an otherwise even tie).
 When the clues don't single out one artist, the act is left unsure rather than guessed.
 """
@@ -34,19 +33,15 @@ _VERSION = re.compile(r"\s*(?:\([^)]*\)|\[[^\]]*\]|\s-\s.*)\s*$")
 
 @dataclass
 class Context:
-    """What the venues say about an act's shows, and how big those rooms are."""
+    """What the venues say about an act's shows."""
 
     text: str = ""
-    # (follower ceiling or None, follower floor) for each show the act plays.
-    rooms: list[tuple[int | None, int]] = field(default_factory=list)
 
 
 @dataclass
 class Clues:
     people: list[str] = field(default_factory=list)
     titles: list[str] = field(default_factory=list)
-    followers: int | None = None
-    fits: bool | None = None  # None: no follower count, or no room size known
     active: bool | None = None
 
     @property
@@ -81,14 +76,6 @@ def _phrase_in(text: str, phrase: str) -> bool:
     return f" {phrase} " in f" {text} "
 
 
-def fits_room(followers: int | None, rooms: list[tuple[int | None, int]]) -> bool | None:
-    if followers is None or not rooms:
-        return None
-    return any(
-        (ceiling is None or followers <= ceiling) and followers >= floor for ceiling, floor in rooms
-    )
-
-
 def _search(act: Act, spotify) -> tuple[str, Match]:
     names = [act.name] if act.tribute else [act.name, *act.also]
     fallback: tuple[str, Match] = (act.name, Match("none"))
@@ -113,17 +100,11 @@ def _search(act: Act, spotify) -> tuple[str, Match]:
 
 
 def gather_clues(
-    candidates: tuple[Candidate, ...], act: Act, context: Context, spotify, today: date,
-    catalogs: bool,
-) -> dict[str, Clues]:  # fmt: skip
+    candidates: tuple[Candidate, ...], act: Act, context: Context, spotify, today: date
+) -> dict[str, Clues]:
     own_names = [act.name, *act.also]
-    clues = {}
-    for candidate in candidates:
-        followers = spotify.followers.get(candidate.id)
-        clues[candidate.id] = Clues(followers=followers, fits=fits_room(followers, context.rooms))
+    clues = {candidate.id: Clues() for candidate in candidates}
     text = normalize(context.text)
-    if not catalogs:
-        return clues
 
     def own(name: str) -> bool:
         return any(similarity(name, mine) >= MATCH for mine in own_names)
@@ -164,19 +145,9 @@ def _decide(result: ArtistMatch, candidates: tuple[Candidate, ...]) -> None:
     if len(named) > 1 and clues[named[0].id].named:
         result.status, result.how = "unsure", "the write-up names records of more than one"
         return None
-    fitting = [c for c in candidates if clues[c.id].fits is not False]
-    if not fitting:
-        result.status, result.how = "unsure", "too big or too small for the room"
-        return None
-    if len(candidates) == 1:
-        return pick(candidates[0].id, "name")
-    if len(fitting) == 1:
-        return pick(
-            fitting[0].id, f"the only one of {len(candidates)} same names that fits the room"
-        )
-    active = [c for c in fitting if clues[c.id].active]
+    active = [c for c in candidates if clues[c.id].active]
     if len(active) == 1:
-        return pick(active[0].id, f"the only one of {len(fitting)} same names still releasing")
+        return pick(active[0].id, f"the only one of {len(candidates)} same names still releasing")
     result.status, result.how = "unsure", f"{len(candidates)} same names; nothing tells them apart"
     return None
 
@@ -198,10 +169,10 @@ def match_act(
         return result
     candidates = match.candidates[:MOST_TIED]
     result.candidates = candidates
-    # A lone name match that fits the room needs nothing more; anything else, look closer.
-    result.clues = gather_clues(candidates, act, context, spotify, today, catalogs=False)
-    if len(candidates) > 1 or result.clues[candidates[0].id].fits is False:
-        result.clues = gather_clues(candidates, act, context, spotify, today, catalogs=True)
+    if len(candidates) == 1:
+        result.status, result.artist, result.how = "matched", candidates[0], "name"
+        return result
+    result.clues = gather_clues(candidates, act, context, spotify, today)
     _decide(result, candidates)
     return result
 

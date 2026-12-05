@@ -8,12 +8,14 @@ from bs4 import BeautifulSoup
 
 from localshows.config import Venue
 from localshows.models import Listing
+from localshows.readers.common import Partial
 from localshows.web import ReadError, Web
 
 LOCAL_TIME = ZoneInfo("America/New_York")
 
 
-def extract_events(page: str) -> list[dict]:
+def extract_events(page: str) -> tuple[list[dict], bool]:
+    """The upcoming events on the page, and whether DICE has more beyond them."""
     tag = BeautifulSoup(page, "html.parser").select_one("#__NEXT_DATA__")
     try:
         profile = json.loads(tag.string)["props"]["pageProps"]["profile"]
@@ -21,19 +23,20 @@ def extract_events(page: str) -> list[dict]:
         has_events = profile["profile_has_events"]
     except (AttributeError, KeyError, TypeError, ValueError) as error:
         raise ReadError("DICE's page data has changed shape") from error
-    events, upcoming = [], False
+    events, upcoming, more = [], False, False
     for section in sections:
         # Past shows can run to many pages; they don't matter.
         if section.get("key") == "past":
             continue
         upcoming |= section.get("key") == "upcoming"
-        if section.get("load_more"):
-            raise ReadError("DICE's venue page no longer holds the whole list")
+        # More only through DICE's API, which robots.txt rules out. The page holds the
+        # soonest ones, so the list is complete up to its last date.
+        more |= bool(section.get("load_more"))
         events += section.get("events") or []
     # An empty "upcoming" section is a real answer; no section at all is not.
     if has_events and not events and not upcoming:
         raise ReadError("DICE says there are events, but none were found")
-    return events
+    return events, more
 
 
 def extract_detail(page: str) -> dict:
@@ -65,8 +68,11 @@ def to_listing(event: dict, detail: dict, venue: Venue) -> Listing:
 
 
 def read(venue: Venue, web: Web, today: date) -> list[Listing]:
+    events, more = extract_events(web.get(venue.url))
     listings = []
-    for event in extract_events(web.get(venue.url)):
+    for event in events:
         detail = extract_detail(web.get(f"https://dice.fm/event/{event['id']}"))
         listings.append(to_listing(event, detail, venue))
+    if more and listings:
+        return Partial(listings, through=max(item.day for item in listings))
     return listings

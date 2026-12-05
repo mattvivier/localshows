@@ -1,18 +1,16 @@
 from datetime import date
 
 from localshows.fuzzy import Candidate
-from localshows.matching import Context, fits_room, match_act, overrides_from, song_title
+from localshows.matching import Context, match_act, overrides_from, song_title
 from localshows.models import Act
 from localshows.spotify import Catalog, release_day
 
 TODAY = date(2026, 11, 28)
-SMALL_ROOM = Context(rooms=[(150_000, 0)])
 
 
 class FakeSpotify:
-    def __init__(self, artists, followers=None, catalogs=None):
+    def __init__(self, artists, catalogs=None):
         self.artists = artists  # query -> [Candidate]
-        self.followers = followers or {}
         self.catalogs = catalogs or {}
         self.queries, self.looked_up = [], []
 
@@ -37,7 +35,7 @@ def test_write_up_naming_a_member_settles_same_names():
             "b": Catalog({"Other Song Title"}, {"Jane Doe Smith"}),
         },
     )
-    context = Context("Duchess features Jane Doe Smith on guitar and vocals", [(150_000, 0)])
+    context = Context("Duchess features Jane Doe Smith on guitar and vocals")
     result = match_act(Act("Duchess", "headliner"), context, spotify, {}, TODAY)
     assert (result.status, result.artist.id) == ("matched", "b")
     assert result.clues["b"].people == ["jane doe smith"]
@@ -61,12 +59,6 @@ def test_a_shared_cover_or_a_self_title_tells_nothing():
     assert result.status == "unsure"
 
 
-def test_only_one_that_fits_the_room():
-    spotify = FakeSpotify({"Whitney": three("Whitney")}, {"a": 2_000_000, "b": 900, "c": 5_000_000})
-    result = match_act(Act("Whitney", "headliner"), SMALL_ROOM, spotify, {}, TODAY)
-    assert (result.status, result.artist.id) == ("matched", "b")
-
-
 def test_still_releasing_breaks_an_even_tie():
     spotify = FakeSpotify(
         {"Soul Patrol": three("Soul Patrol")[:2]},
@@ -82,34 +74,11 @@ def test_same_names_with_nothing_to_go_on_stay_unsure():
     assert result.status == "unsure" and result.artist is None
 
 
-def test_lone_name_match_that_fits_needs_no_catalog():
-    spotify = FakeSpotify({"Mearth": [Candidate("a", "Mearth")]}, {"a": 300})
-    result = match_act(Act("Mearth", "headliner"), SMALL_ROOM, spotify, {}, TODAY)
+def test_lone_name_match_needs_no_catalog():
+    spotify = FakeSpotify({"Mearth": [Candidate("a", "Mearth")]})
+    result = match_act(Act("Mearth", "headliner"), Context(), spotify, {}, TODAY)
     assert (result.status, result.artist.id) == ("matched", "a")
     assert spotify.looked_up == []
-
-
-def test_lone_name_match_far_too_big_is_a_likely_namesake():
-    spotify = FakeSpotify({"Whitney": [Candidate("a", "Whitney")]}, {"a": 4_000_000})
-    result = match_act(Act("Whitney", "headliner"), SMALL_ROOM, spotify, {}, TODAY)
-    assert result.status == "unsure"
-
-
-def test_write_up_evidence_outweighs_the_room_guess():
-    spotify = FakeSpotify(
-        {"Whitney": [Candidate("a", "Whitney")]},
-        {"a": 4_000_000},
-        {"a": Catalog({"Golden Days"})},
-    )
-    context = Context("Whitney play Golden Days", [(150_000, 0)])
-    result = match_act(Act("Whitney", "headliner"), context, spotify, {}, TODAY)
-    assert result.status == "matched"
-
-
-def test_headliner_floor_and_missing_counts():
-    assert fits_room(500, [(3_000_000, 1_000)]) is False
-    assert fits_room(500, [(3_000_000, 1_000), (150_000, 0)]) is True
-    assert fits_room(None, [(150_000, 0)]) is None
 
 
 def test_bare_name_is_searched_when_the_billed_one_finds_nothing():

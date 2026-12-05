@@ -215,3 +215,33 @@ def test_members_of_another_band_is_not_an_act():
         listing("The Weight Band", support="ft. former members of The Band & Levon Helm Band")
     )
     assert billed(show) == ["The Weight Band"]
+
+
+@pytest.mark.parametrize(
+    "title, expected",
+    [
+        ("Amy Helm & The Local Present: The Sirens of Brooklyn", ["The Sirens of Brooklyn"]),
+        ("West Africa meets Ethio-Jazz: Molly Tigre - Album release party", ["Molly Tigre"]),
+        (
+            "Concert - Masters of Hawaiian Music: George Kahumoku Jr, Herb Ohta Jr, Sonny Lim",
+            ["George Kahumoku Jr", "+Herb Ohta Jr", "+Sonny Lim"],
+        ),
+        ("Music from Galicia, Spain: Caamaño & Ameixeiras", ["Caamaño & Ameixeiras"]),
+        ("SOLD OUT - Martin Sexton", ["Martin Sexton"]),
+        ("Martin Sexton (Sold Out)", ["Martin Sexton"]),
+        ("Sinkane: Pop, Punk, Funk and Sudan", ["Sinkane"]),
+        ("Gabriel Kahane: Every Love Song Is a Protest", ["Gabriel Kahane"]),
+        ("Seth Walker with George Kahumoku, Jr.", ["Seth Walker", "+George Kahumoku Jr."]),
+    ],
+)
+def test_the_locals_newer_title_styles(title, expected):
+    assert billed(parse(listing(title))) == expected
+
+
+def test_an_act_to_be_announced_is_no_act():
+    assert billed(parse(listing("Local Waves: TBD"), {"local waves"})) == []
+
+
+def test_workshops_are_not_shows():
+    title = "Workshop: Hawaiian Slack Key Guitar with Sonny Lim - Beginner/Intermediate"
+    assert parse(listing(title)).skipped == "workshop"

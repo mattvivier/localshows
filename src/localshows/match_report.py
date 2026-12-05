@@ -9,15 +9,13 @@ from datetime import date
 from pathlib import Path
 
 from localshows import state
-from localshows.config import Venue
 from localshows.fuzzy import normalize
 from localshows.matching import ArtistMatch, Context, match_act, overrides_from
 from localshows.models import Act, Show
 
 
-def contexts(shows: list[Show], venues: list[Venue]) -> dict[str, tuple[Act, Show, Context]]:
-    """Each act once, with what every one of its shows says and how big those rooms are."""
-    rooms = {venue.id: venue for venue in venues}
+def contexts(shows: list[Show]) -> dict[str, tuple[Act, Show, Context]]:
+    """Each act once, with what every one of its shows says."""
     found: dict[str, tuple[Act, Show, Context]] = {}
     for show in sorted(shows, key=lambda s: (s.listing.day, s.listing.venue)):
         listing = show.listing
@@ -30,24 +28,18 @@ def contexts(shows: list[Show], venues: list[Venue]) -> dict[str, tuple[Act, Sho
                 listing.page_text,
             ]
         )
-        venue = rooms.get(listing.venue)
         for act in show.acts:
             entry = found.setdefault(normalize(act.name), (act, show, Context()))
             context = entry[2]
             if text not in context.text:
                 context.text = f"{context.text} {text}".strip()
-            if venue:
-                floor = venue.headliner_min_followers if act.role == "headliner" else 0
-                context.rooms.append((venue.followers_max, floor))
     return found
 
 
-def run(
-    shows: list[Show], venues: list[Venue], spotify, root: Path, today: date
-) -> tuple[list[ArtistMatch], Path]:
+def run(shows: list[Show], spotify, root: Path, today: date) -> tuple[list[ArtistMatch], Path]:
     overrides = overrides_from(state.load(root / "config" / "overrides.json", {}))
     results, lines = [], []
-    for act, show, context in contexts(shows, venues).values():
+    for act, show, context in contexts(shows).values():
         result = match_act(act, context, spotify, overrides, today)
         results.append(result)
         lines += _describe(result, act, show)
@@ -70,9 +62,6 @@ def _describe(result: ArtistMatch, act: Act, show: Show) -> list[str]:
         clues = result.clues.get(candidate.id)
         if clues:
             notes = []
-            if clues.followers is not None:
-                fit = {True: "fits room", False: "doesn't fit room", None: ""}[clues.fits]
-                notes.append(f"{clues.followers:,} followers {fit}".strip())
             if clues.active is not None:
                 notes.append("releasing lately" if clues.active else "nothing recent")
             if clues.people:

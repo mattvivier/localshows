@@ -8,6 +8,15 @@ from bs4 import Tag
 from localshows.web import ReadError
 
 
+class Partial(list):
+    """Listings from a site that shows only the first stretch of its calendar, in date
+    order: complete through `through`, unknown after it."""
+
+    def __init__(self, items, through: date):
+        super().__init__(items)
+        self.through = through
+
+
 def text_of(node: Tag | None) -> str:
     return re.sub(r"\s+", " ", node.get_text(" ", strip=True)).strip() if node else ""
 

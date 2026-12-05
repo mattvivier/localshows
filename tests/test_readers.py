@@ -77,7 +77,7 @@ def test_dice_past_shows_may_run_to_more_pages():
     }
     data = json.dumps({"props": {"pageProps": {"profile": profile}}})
     page = f'<script id="__NEXT_DATA__">{data}</script>'
-    assert dice.extract_events(page) == [{"id": "1"}]
+    assert dice.extract_events(page) == ([{"id": "1"}], False)
 
 
 def dice_page(**section):
@@ -86,9 +86,11 @@ def dice_page(**section):
     return f'<script id="__NEXT_DATA__">{json.dumps(data)}</script>'
 
 
-def test_dice_refuses_a_partial_list():
-    with pytest.raises(ReadError, match="whole list"):
-        dice.extract_events(dice_page(load_more=True, events=[{"id": "1"}]))
+def test_dice_says_when_it_holds_only_the_soonest_events():
+    assert dice.extract_events(dice_page(load_more=True, events=[{"id": "1"}])) == (
+        [{"id": "1"}],
+        True,
+    )
 
 
 def test_dice_refuses_a_false_empty():
@@ -145,3 +147,17 @@ def test_write_up_is_only_the_write_up_block():
         '<div class="upcoming">Another Band</div>'
     )
     assert write_up(page, ".et_pb_post_content") == "Featuring Jane Doe."
+
+
+def test_a_partial_calendar_is_reported_with_its_cutoff(monkeypatch):
+    from localshows import report
+    from localshows.readers.common import Partial
+
+    def first_page(venue, web, today):
+        return Partial([Listing(venue.id, date(2027, 4, 25), None, "Band", "")], date(2027, 4, 25))
+
+    monkeypatch.setitem(READERS, "first_page", first_page)
+    venues = [Venue("c", "C", "T", "first_page", "")]
+    result = listings.collect(venues, None, TODAY)
+    assert result.through == {"c": date(2027, 4, 25)}
+    assert "only through Apr 25 2027" in report.render(result, venues)

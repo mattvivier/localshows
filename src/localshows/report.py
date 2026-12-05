@@ -34,7 +34,12 @@ def render(result: Collected, venues: list[Venue]) -> str:
         if venue.id in result.failures:
             lines.append(f"{venue.name:20}FAILED: {result.failures[venue.id]}")
         else:
-            lines.append(f"{venue.name:20}{result.counts.get(venue.id, 0)}")
+            count = result.counts.get(venue.id, 0)
+            if venue.id in result.through:
+                through = result.through[venue.id].strftime("%b %d %Y")
+                lines.append(f"{venue.name:20}{count} (site lists only through {through})")
+            else:
+                lines.append(f"{venue.name:20}{count}")
     lines.append(
         f"{len(playing)} shows with an act, {len(unnamed)} without, {len(skipped)} skipped"
     )

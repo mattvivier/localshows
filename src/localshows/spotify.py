@@ -40,8 +40,6 @@ class Spotify:
         self._auth = (client_id, client_secret)
         self._token = ""
         self._expires = 0.0
-        # Follower counts from search results; Spotify marks the field deprecated.
-        self.followers: dict[str, int | None] = {}
         self._catalogs: dict[str, Catalog] = {}
 
     def _authorize(self) -> None:
@@ -77,8 +75,6 @@ class Spotify:
             "/search", q=name, type="artist", limit=PAGE, offset=page * PAGE, market=MARKET
         )
         items = [item for item in data.get("artists", {}).get("items", []) if item]
-        for item in items:
-            self.followers[item["id"]] = (item.get("followers") or {}).get("total")
         return [Candidate(item["id"], item["name"]) for item in items]
 
     def catalog(self, artist_id: str) -> Catalog:

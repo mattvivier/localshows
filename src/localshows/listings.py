@@ -7,6 +7,7 @@ from localshows import billing, details
 from localshows.config import Venue
 from localshows.models import Show
 from localshows.readers import READERS
+from localshows.readers.common import Partial
 from localshows.web import ReadError, Web
 
 WINDOW = timedelta(days=365)
@@ -17,6 +18,8 @@ class Collected:
     shows: list[Show] = field(default_factory=list)
     counts: dict[str, int] = field(default_factory=dict)
     failures: dict[str, str] = field(default_factory=dict)
+    # Venues whose site shows only part of the year: listings are complete through this date.
+    through: dict[str, date] = field(default_factory=dict)
     # Show pages that couldn't be read for a write-up, per venue (not a failure).
     no_write_up: dict[str, int] = field(default_factory=dict)
 
@@ -32,6 +35,8 @@ def collect(venues: list[Venue], web: Web, today: date, write_ups: bool = False)
             result.failures[venue.id] = f"reader broke: {type(error).__name__}: {error}"
         else:
             upcoming = [item for item in found if today <= item.day <= today + WINDOW]
+            if isinstance(found, Partial):
+                result.through[venue.id] = found.through
             result.counts[venue.id] = len(upcoming)
             if write_ups:
                 upcoming, missing = details.add_write_ups(upcoming, venue.reader, web)

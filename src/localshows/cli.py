@@ -49,7 +49,7 @@ def main(argv: list[str] | None = None) -> int:
     for venue_id, missing in result.no_write_up.items():
         print(f"{venue_id}: {missing} show pages had no write-up")
     found, path = match_report.run(
-        result.shows, venues, Spotify(client_id, client_secret), args.root, today
+        result.shows, Spotify(client_id, client_secret), args.root, today
     )
     print(match_report.summary(found))
     print(f"details: {path}")
