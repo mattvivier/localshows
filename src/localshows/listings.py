@@ -5,7 +5,7 @@ from datetime import date, timedelta
 
 from localshows import billing, details
 from localshows.config import Venue
-from localshows.models import Show
+from localshows.models import Listing, Show
 from localshows.readers import READERS
 from localshows.readers.common import Partial
 from localshows.web import ReadError, Web
@@ -16,6 +16,7 @@ WINDOW = timedelta(days=365)
 @dataclass
 class Collected:
     shows: list[Show] = field(default_factory=list)
+    listings: list[Listing] = field(default_factory=list)
     counts: dict[str, int] = field(default_factory=dict)
     failures: dict[str, str] = field(default_factory=dict)
     # Venues whose site shows only part of the year: listings are complete through this date.
@@ -43,5 +44,6 @@ def collect(venues: list[Venue], web: Web, today: date, write_ups: bool = False)
                 if missing:
                     result.no_write_up[venue.id] = missing
             listings += upcoming
+    result.listings = listings
     result.shows = billing.parse_all(listings)
     return result

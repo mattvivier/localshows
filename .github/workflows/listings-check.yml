@@ -2,8 +2,6 @@
 name: Listings check
 
 on:
-  push:
-    branches: [listings]
   workflow_dispatch:
 
 permissions:

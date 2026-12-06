@@ -143,6 +143,9 @@ class Spotify:
         self._catalogs[artist_id] = found
         return found
 
+    def artist_name(self, artist_id: str) -> str:
+        return self.get(f"/artists/{artist_id}").get("name", "")
+
     def artist_tracks(self, artist_id: str, name: str, pages: int = 5) -> list[dict]:
         """Tracks credited to this artist, most popular first.
 

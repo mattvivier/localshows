@@ -5,9 +5,11 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from localshows import listings, match_report, report, secrets, song_report
+from localshows import listings, login, match_report, pipeline, report, secrets, song_report
+from localshows.alerts import Alerts
 from localshows.config import load_venues
 from localshows.spotify import Spotify
+from localshows.spotify_user import SpotifyUser
 from localshows.web import Web
 
 
@@ -28,6 +30,11 @@ def main(argv: list[str] | None = None) -> int:
         "songs", help="match acts and pick their songs; details go to local/songs.txt"
     )
     songs.add_argument("--venue", action="append", help="only this venue id (repeatable)")
+    nightly = commands.add_parser(
+        "run", help="the nightly run: listings, artists, songs, playlists, alerts"
+    )
+    nightly.add_argument("--venue", action="append", help="only this venue id (repeatable)")
+    commands.add_parser("login", help="log in to Spotify once, so playlists can be made")
     args = parser.parse_args(argv)
 
     venues = load_venues(args.root)
@@ -36,11 +43,29 @@ def main(argv: list[str] | None = None) -> int:
             print(f"{venue.name:20} {venue.town:12} {venue.url}")
         return 0
 
+    if args.command in ("login", "run"):
+        keys = secrets.load_env(args.root)
+        client_id, client_secret = secrets.require(
+            keys, "SPOTIFY_CLIENT_ID", "SPOTIFY_CLIENT_SECRET"
+        )
+        if args.command == "login":
+            login.login(args.root, client_id, client_secret)
+            return 0
+
     if args.venue:
         if unknown := set(args.venue) - {venue.id for venue in venues}:
             parser.error(f"unknown venue: {', '.join(sorted(unknown))}")
         venues = [venue for venue in venues if venue.id in args.venue]
     today = datetime.now(ZoneInfo("America/New_York")).date()
+    if args.command == "run":
+        refresh = keys.get("SPOTIFY_REFRESH_TOKEN")
+        user = SpotifyUser(client_id, client_secret, refresh) if refresh else None
+        lines = pipeline.run(
+            args.root, venues, today, Web(), Spotify(client_id, client_secret), user, Alerts()
+        )
+        print("\n".join(lines))
+        return 0
+
     result = listings.collect(venues, Web(), today, write_ups=args.command != "dry-run")
     if args.command == "dry-run":
         print(report.render(result, venues))
