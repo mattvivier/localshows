@@ -5,7 +5,7 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from localshows import listings, match_report, report, secrets
+from localshows import listings, match_report, report, secrets, song_report
 from localshows.config import load_venues
 from localshows.spotify import Spotify
 from localshows.web import Web
@@ -24,6 +24,10 @@ def main(argv: list[str] | None = None) -> int:
         "match", help="find each act's Spotify artist; details go to local/matches.txt"
     )
     match.add_argument("--venue", action="append", help="only this venue id (repeatable)")
+    songs = commands.add_parser(
+        "songs", help="match acts and pick their songs; details go to local/songs.txt"
+    )
+    songs.add_argument("--venue", action="append", help="only this venue id (repeatable)")
     args = parser.parse_args(argv)
 
     venues = load_venues(args.root)
@@ -37,7 +41,7 @@ def main(argv: list[str] | None = None) -> int:
             parser.error(f"unknown venue: {', '.join(sorted(unknown))}")
         venues = [venue for venue in venues if venue.id in args.venue]
     today = datetime.now(ZoneInfo("America/New_York")).date()
-    result = listings.collect(venues, Web(), today, write_ups=args.command == "match")
+    result = listings.collect(venues, Web(), today, write_ups=args.command != "dry-run")
     if args.command == "dry-run":
         print(report.render(result, venues))
         return 1 if result.failures else 0
@@ -48,9 +52,12 @@ def main(argv: list[str] | None = None) -> int:
         print(f"not read: {venue_id}: {error}")
     for venue_id, missing in result.no_write_up.items():
         print(f"{venue_id}: {missing} show pages had no write-up")
-    found, path = match_report.run(
-        result.shows, Spotify(client_id, client_secret), args.root, today
-    )
+    spotify = Spotify(client_id, client_secret)
+    found, path = match_report.run(result.shows, spotify, args.root, today)
     print(match_report.summary(found))
     print(f"details: {path}")
+    if args.command == "songs":
+        picks, path = song_report.run(result.shows, found, spotify, args.root, today)
+        print(song_report.summary(picks))
+        print(f"details: {path}")
     return 1 if result.failures else 0

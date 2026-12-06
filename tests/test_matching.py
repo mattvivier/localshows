@@ -59,26 +59,27 @@ def test_a_shared_cover_or_a_self_title_tells_nothing():
     assert result.status == "unsure"
 
 
-def test_still_releasing_breaks_an_even_tie():
-    spotify = FakeSpotify(
-        {"Soul Patrol": three("Soul Patrol")[:2]},
-        catalogs={"a": Catalog(latest=date(2009, 1, 1)), "b": Catalog(latest=date(2025, 6, 1))},
-    )
-    result = match_act(Act("Soul Patrol", "headliner"), Context(), spotify, {}, TODAY)
-    assert result.artist.id == "b"
-
-
 def test_same_names_with_nothing_to_go_on_stay_unsure():
     spotify = FakeSpotify({"Soul Patrol": three("Soul Patrol")})
     result = match_act(Act("Soul Patrol", "headliner"), Context(), spotify, {}, TODAY)
     assert result.status == "unsure" and result.artist is None
 
 
-def test_lone_name_match_needs_no_catalog():
-    spotify = FakeSpotify({"Mearth": [Candidate("a", "Mearth")]})
-    result = match_act(Act("Mearth", "headliner"), Context(), spotify, {}, TODAY)
+def test_lone_match_on_a_longer_name_needs_no_catalog():
+    spotify = FakeSpotify({"Dirt Surfers": [Candidate("a", "Dirt Surfers")]})
+    result = match_act(Act("Dirt Surfers", "opener"), Context(), spotify, {}, TODAY)
     assert (result.status, result.artist.id) == ("matched", "a")
     assert spotify.looked_up == []
+
+
+def test_lone_match_on_a_one_word_name_needs_the_write_up():
+    spotify = FakeSpotify(
+        {"Mearth": [Candidate("a", "Mearth")]}, {"a": Catalog({"Big Green Album"})}
+    )
+    act = Act("Mearth", "headliner")
+    assert match_act(act, Context("Mearth tonight"), spotify, {}, TODAY).status == "unsure"
+    confirmed = Context("Mearth, touring Big Green Album")
+    assert match_act(act, confirmed, spotify, {}, TODAY).status == "matched"
 
 
 def test_bare_name_is_searched_when_the_billed_one_finds_nothing():

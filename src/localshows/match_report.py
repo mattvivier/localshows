@@ -62,8 +62,6 @@ def _describe(result: ArtistMatch, act: Act, show: Show) -> list[str]:
         clues = result.clues.get(candidate.id)
         if clues:
             notes = []
-            if clues.active is not None:
-                notes.append("releasing lately" if clues.active else "nothing recent")
             if clues.people:
                 notes.append("write-up names: " + ", ".join(clues.people))
             if clues.titles:

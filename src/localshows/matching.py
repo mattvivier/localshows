@@ -3,21 +3,20 @@
 Every clue belongs to one specific Spotify artist, never just to the name:
   - people the venue's write-up names who are credited in that artist's catalog
     (band members' own projects, regular guests, that night's opener);
-  - album or song titles the write-up names that are in that artist's catalog;
-  - whether that artist is still putting records out (breaks an otherwise even tie).
-When the clues don't single out one artist, the act is left unsure rather than guessed.
+  - album or song titles the write-up names that are in that artist's catalog.
+A lone match on a one-word name ("Whitney", "Eggy") needs the same confirmation: too
+many acts share such names. Without it the act is left out rather than guessed.
 """
 
 import re
 from collections import Counter
 from dataclasses import dataclass, field
-from datetime import date, timedelta
+from datetime import date
 
 from localshows.fuzzy import MATCH, Candidate, Match, best_match, normalize, similarity
 from localshows.models import Act
 
 PAGES = 2
-ACTIVE = timedelta(days=6 * 365)
 MOST_TIED = 6
 # Titles too common to tell anyone apart.
 GENERIC = {
@@ -42,7 +41,6 @@ class Context:
 class Clues:
     people: list[str] = field(default_factory=list)
     titles: list[str] = field(default_factory=list)
-    active: bool | None = None
 
     @property
     def named(self) -> int:
@@ -112,8 +110,6 @@ def gather_clues(
     found: dict[str, tuple[set[str], set[str]]] = {}
     for candidate in candidates:
         catalog = spotify.catalog(candidate.id)
-        if catalog.latest:
-            clues[candidate.id].active = catalog.latest >= today - ACTIVE
         titles = {song_title(t) for t in catalog.titles}
         titles = {t for t in titles if len(t.split()) >= 2 and len(t) >= 8 and t not in GENERIC}
         people = {normalize(p) for p in catalog.people}
@@ -145,10 +141,13 @@ def _decide(result: ArtistMatch, candidates: tuple[Candidate, ...]) -> None:
     if len(named) > 1 and clues[named[0].id].named:
         result.status, result.how = "unsure", "the write-up names records of more than one"
         return None
-    active = [c for c in candidates if clues[c.id].active]
-    if len(active) == 1:
-        return pick(active[0].id, f"the only one of {len(candidates)} same names still releasing")
-    result.status, result.how = "unsure", f"{len(candidates)} same names; nothing tells them apart"
+    if len(candidates) == 1:
+        result.status, result.how = "unsure", "one-word name; nothing confirms it"
+    else:
+        result.status, result.how = (
+            "unsure",
+            f"{len(candidates)} same names; nothing tells them apart",
+        )
     return None
 
 
@@ -169,7 +168,7 @@ def match_act(
         return result
     candidates = match.candidates[:MOST_TIED]
     result.candidates = candidates
-    if len(candidates) == 1:
+    if len(candidates) == 1 and len(normalize(name).split()) > 1:
         result.status, result.artist, result.how = "matched", candidates[0], "name"
         return result
     result.clues = gather_clues(candidates, act, context, spotify, today)
