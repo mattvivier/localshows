@@ -1,5 +1,6 @@
 """Collect the next 12 months of shows from every venue."""
 
+import time
 from dataclasses import dataclass, field
 from datetime import date, timedelta
 
@@ -25,11 +26,25 @@ class Collected:
     no_write_up: dict[str, int] = field(default_factory=dict)
 
 
-def collect(venues: list[Venue], web: Web, today: date, write_ups: bool = False) -> Collected:
+RETRY_AFTER = 30.0
+
+
+def _read(venue: Venue, web: Web, today: date, sleep) -> list[Listing]:
+    """One retry for a site error, which is often a passing hiccup."""
+    try:
+        return READERS[venue.reader](venue, web, today)
+    except ReadError:
+        sleep(RETRY_AFTER)
+        return READERS[venue.reader](venue, web, today)
+
+
+def collect(
+    venues: list[Venue], web: Web, today: date, write_ups: bool = False, sleep=time.sleep
+) -> Collected:
     result, listings = Collected(), []
     for venue in venues:
         try:
-            found = READERS[venue.reader](venue, web, today)
+            found = _read(venue, web, today, sleep)
         except ReadError as error:
             result.failures[venue.id] = str(error)
         except Exception as error:  # one broken venue mustn't stop the others

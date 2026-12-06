@@ -254,3 +254,17 @@ def test_keegan_tempo_unicorn_and_rough_draft_cards():
         time(17, 30),
         "Blues.",
     )
+
+
+def test_a_site_error_gets_one_retry(monkeypatch):
+    calls, waits = [], []
+
+    def flaky(venue, web, today):
+        calls.append(1)
+        if len(calls) == 1:
+            raise ReadError("HTTP 503")
+        return [Listing(venue.id, TODAY, None, "Band", "")]
+
+    monkeypatch.setitem(READERS, "flaky", flaky)
+    result = listings.collect([Venue("f", "F", "T", "flaky", "")], None, TODAY, sleep=waits.append)
+    assert result.counts == {"f": 1} and waits == [listings.RETRY_AFTER]

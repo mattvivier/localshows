@@ -71,6 +71,7 @@ def run(
     for venue in venues:
         title = f"Can't read {venue.name}"
         if venue.id in result.failures:
+            out.append(f"not read: {venue.name}: {result.failures[venue.id]}")
             kept = [_listing_from_json(x) for x in saved.get(venue.id, [])]
             kept = [x for x in kept if x.day >= today]
             all_listings += kept

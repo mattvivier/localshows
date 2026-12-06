@@ -2,7 +2,7 @@ from datetime import date
 
 import pytest
 
-from localshows import pipeline, state
+from localshows import listings, pipeline, state
 from localshows.alerts import Alerts
 from localshows.config import Venue
 from localshows.fuzzy import Candidate
@@ -62,6 +62,7 @@ class FakeUser:
 
 @pytest.fixture
 def repo(tmp_path, monkeypatch):
+    monkeypatch.setattr(listings, "RETRY_AFTER", 0)
     (tmp_path / "config").mkdir()
     lineup = {"now": ["Big Band Theory w/ Small Fry"]}
 
@@ -99,6 +100,7 @@ def test_unreadable_site_keeps_last_good_shows_and_alerts(repo):
     alerts = Alerts()
     lines = pipeline.run(root, [VENUE], TODAY, None, FakeSpotify(), user, alerts)
     assert "ALERT: Can't read The Hall" in alerts.log
+    assert "not read: The Hall: site down" in lines
     assert "The Hall: 1 shows, 5 songs: unchanged" in lines
 
 

@@ -1,1 +1,2552 @@
-{}
+{
+  "assembly": [
+    {
+      "day": "2026-12-08",
+      "description": "MUSICAL GUEST: AL OLENDER Doors 7pm / Show 8pm Tickets + Info",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Welcome to Night Vale: Murder Night in Blood Forest",
+      "url": "https://www.assemblykingston.com/events/welcome-to-night-vale",
+      "venue": "assembly"
+    },
+    {
+      "day": "2026-12-09",
+      "description": "FROM LITTLE FEAT Doors 7pm / Show 8pm Presented by Radio Woodstock Tickets & Info",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Fred Tackett & Scott Sharrard",
+      "url": "https://www.assemblykingston.com/events/fred-tackett-amp-scott-sharrard",
+      "venue": "assembly"
+    },
+    {
+      "day": "2026-12-29",
+      "description": "MONA FREAKA Doors 7pm / Show 8pm Tickets + Info",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Low Cut Connie",
+      "url": "https://www.assemblykingston.com/events/low-cut-connie",
+      "venue": "assembly"
+    },
+    {
+      "day": "2026-12-31",
+      "description": "NEW YEAR’S EVE NIGHTCLUB PARTY Doors 9:30pm / Event 10:00pm 21+ Tickets + Info",
+      "lineup": [],
+      "start": "22:00",
+      "support": "",
+      "title": "Paper Dolls: Silver Lining",
+      "url": "https://www.assemblykingston.com/events/paper-dolls-silver-lining",
+      "venue": "assembly"
+    },
+    {
+      "day": "2027-01-02",
+      "description": "SARAH MESLER MARIKA AZOFF Doors 7pm / Show 8pm Tickets + Info",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Kevin Farley",
+      "url": "https://www.assemblykingston.com/events/kevin-farley",
+      "venue": "assembly"
+    },
+    {
+      "day": "2027-01-16",
+      "description": "ALL-FEMALE SPANISH NUEVO FLAMENCO Doors 7pm / Show 8pm Tickets + Info",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Las Migas",
+      "url": "https://www.assemblykingston.com/events/las-migas",
+      "venue": "assembly"
+    },
+    {
+      "day": "2027-02-15",
+      "description": "PROFANATICA VOID Doors 7pm / Show 8pm Tickets + Info",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Onslaught",
+      "url": "https://www.assemblykingston.com/events/onslaught",
+      "venue": "assembly"
+    },
+    {
+      "day": "2027-02-27",
+      "description": "GINGER WINN KAT JAMES Doors 7pm / Show 8pm Tickets + Info",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Sal Valentinetti",
+      "url": "https://www.assemblykingston.com/events/sal-valentinetti",
+      "venue": "assembly"
+    },
+    {
+      "day": "2027-03-05",
+      "description": "Doors 7pm / Show 8pm Tickets + Info",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Ladysmith Black Mambazo",
+      "url": "https://www.assemblykingston.com/events/ladysmith-black-mambazo-1",
+      "venue": "assembly"
+    },
+    {
+      "day": "2027-03-13",
+      "description": "Doors 7pm / Show 8pm Tickets + Info",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Land of Talk & Soak",
+      "url": "https://www.assemblykingston.com/events/land-of-talk-amp-soak",
+      "venue": "assembly"
+    },
+    {
+      "day": "2027-04-24",
+      "description": "OTTO BENSON Doors 7pm / Show 8pm Tickets + Info",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Dirty Projectors (solo)",
+      "url": "https://www.assemblykingston.com/events/dirty-projectors-solo",
+      "venue": "assembly"
+    }
+  ],
+  "bearsville": [
+    {
+      "day": "2026-12-08",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "with Tyler Ramsey",
+      "title": "The Wood Brothers",
+      "url": "https://bearsvilletheater.com/event/the-wood-brothers",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2026-12-09",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "with Stone Throwers",
+      "title": "Mihali presents: Mihalidaze",
+      "url": "https://bearsvilletheater.com/event/mihali-presents-mihalidaze",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2026-12-11",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "An Intimate Evening with Moe.",
+      "url": "https://bearsvilletheater.com/event/an-intimate-evening-with-moe",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2026-12-11",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "moe. 2-Day Pass",
+      "url": "https://bearsvilletheater.com/event/moe-2-day-pass-2",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2026-12-12",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "An Intimate Evening with Moe.",
+      "url": "https://bearsvilletheater.com/event/an-intimate-evening-with-moe-2",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2026-12-13",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Rickie Lee Jones",
+      "url": "https://bearsvilletheater.com/event/rickie-lee-jones",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2026-12-15",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Gillian Welch and David Rawlings Play Grateful Dead Acoustic Reckoning",
+      "url": "https://bearsvilletheater.com/event/gillian-welch-and-david-rawlings-play-grateful-dead-acoustic-reckoning",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2026-12-16",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Gillian Welch and David Rawlings Play Grateful Dead Acoustic Reckoning",
+      "url": "https://bearsvilletheater.com/event/gillian-welch-and-david-rawlings-play-grateful-dead-acoustic-reckoning-2",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2026-12-19",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "with Pete Mancini",
+      "title": "Rhett Miller & The All-Stars: Christmas All-Stars",
+      "url": "https://bearsvilletheater.com/event/rhett-miller-the-all-stars-christmas-all-stars",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2026-12-29",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Medeski, Martin, Metzger, Cline",
+      "url": "https://bearsvilletheater.com/event/medeski-martin-metzger-cline",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-01-14",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Eggy",
+      "url": "https://bearsvilletheater.com/event/eggy",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-01-15",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "*SOLD OUT* Claudio Sanchez The Very First Shows",
+      "url": "https://bearsvilletheater.com/event/sold-out-claudio-sanchez-the-very-first-shows",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-01-20",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "First Day Back + Rainer Maria",
+      "url": "https://bearsvilletheater.com/event/first-day-back-rainer-maria",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-01-23",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Harvest And Rust: A Tribute To Neil Young",
+      "url": "https://bearsvilletheater.com/event/harvest-and-rust-a-tribute-to-neil-young",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-01-29",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Larry Campbell & Teresa Williams",
+      "url": "https://bearsvilletheater.com/event/larry-campbell-teresa-williams-2",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-01-31",
+      "description": "",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "DakhaBrakha",
+      "url": "https://bearsvilletheater.com/event/dakhabrakha",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-02-05",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Don Was and the Pan-Detroit Ensemble",
+      "url": "https://bearsvilletheater.com/event/don-was-and-the-pan-detroit-ensemble-2",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-02-06",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Assembly Of Dust",
+      "url": "https://bearsvilletheater.com/event/assembly-of-dust",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-02-12",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "ft. former members of The Band & Levon Helm Band",
+      "title": "The Weight Band",
+      "url": "https://bearsvilletheater.com/event/the-weight-band-3",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-02-13",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "JUDY COLLINS – SWEET JUDY BLUE EYES: FAREWELL",
+      "url": "https://bearsvilletheater.com/event/judy-collins-sweet-judy-blue-eyes-farewell",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-02-14",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "JUDY COLLINS – SWEET JUDY BLUE EYES: FAREWELL",
+      "url": "https://bearsvilletheater.com/event/judy-collins-sweet-judy-blue-eyes-farewell-2",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-02-19",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "Featuring Jay Lane",
+      "title": "Jayski and the Dawn",
+      "url": "https://bearsvilletheater.com/event/jayski-and-the-dawn",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-02-26",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Muscle Shoals: The Music Of The Allman Brothers Band & Friends",
+      "url": "https://bearsvilletheater.com/event/muscle-shoals-the-music-of-the-allman-brothers-band-friends",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-03-05",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "A Tribute To Tom Petty and The Heartbreakers",
+      "title": "The Tom Prettys",
+      "url": "https://bearsvilletheater.com/event/the-tom-prettys-2",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-03-10",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Richy Mitch & The Coal Miners",
+      "url": "https://bearsvilletheater.com/event/richy-mitch-the-coal-miners",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-03-19",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Blackmore’s Night with Wizards Consort",
+      "url": "https://bearsvilletheater.com/event/blackmores-night-with-wizards-consort",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-04-03",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Todd Rundgren: DAMNED IF I DO TOUR",
+      "url": "https://bearsvilletheater.com/event/todd-rundgren-damned-if-i-do-tour",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-04-13",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Paul Thorn & Hayes Carll",
+      "url": "https://bearsvilletheater.com/event/paul-thorn-hayes-carll",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-04-17",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Sons Of Cream",
+      "url": "https://bearsvilletheater.com/event/sons-of-cream",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-04-21",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "with The Casket Lottery",
+      "title": "Cursive – Happy Hollow 20th Anniversary",
+      "url": "https://bearsvilletheater.com/event/cursive-happy-hollow-20th-anniversary",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-06-20",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "w/ Tyler Ballgame",
+      "title": "Whitney: Light Upon The Lake (10th Anniversary Tour)",
+      "url": "https://bearsvilletheater.com/event/whitney-light-upon-the-lake-10th-anniversary-tour",
+      "venue": "bearsville"
+    }
+  ],
+  "colony": [
+    {
+      "day": "2026-12-06",
+      "description": "Celebrate Jerry’s big 75th with The Shambles, Jay Collins, and Martee Lebow bringing the party fun live!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "The Shambles ft Jay Collins and Martee Lebow - Jerry’s 75th Birthday show",
+      "url": "https://www.eventbrite.com/e/the-shambles-ft-jay-collins-and-martee-lebow-jerrys-75th-birthday-show-tickets-2003778168442",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-07",
+      "description": "Every Monday from 8 - 11pm!",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "THE WORLD FAMOUS COLONY OPEN MIC!",
+      "url": "https://www.eventbrite.com/e/the-world-famous-colony-open-mic-tickets-2005432866689",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-09",
+      "description": "Blues supergroup set to take the stage by storm - Wednesday, December 9th!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "The Coryell/Butterfield Blues Project",
+      "url": "https://www.eventbrite.com/e/the-coryellbutterfield-blues-project-tickets-2003076884884",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-10",
+      "description": "New York Blues Hall of Fame artist Regina Bonelli returns to perform hits from her chart-topping albums and beloved blues/soul covers.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Regina Bonelli",
+      "url": "https://www.eventbrite.com/e/regina-bonelli-tickets-2003529127554",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-11",
+      "description": "A perfect excuse to get dressed up, get together, and celebrate Christmas through dazzling burlesque, pole and aerial arts, music, and more!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Strangehouse Presents: ✨ Seasons Shimmies: A Holiday Burlesque & Cabaret",
+      "url": "https://www.eventbrite.com/e/strangehouse-presents-seasons-shimmies-a-holiday-burlesque-cabaret-tickets-2003779866521",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-12",
+      "description": "Lez Zeppelin brings their powerful & authentic Led Zeppelin experience to celebrate the 50th anniversary of The Song Remains the Same!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Lez Zeppelin: The Song Remains The Same - 50th Anniversary Celebration",
+      "url": "https://www.eventbrite.com/e/lez-zeppelin-the-song-remains-the-same-50th-anniversary-celebration-tickets-1999884629763",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-13",
+      "description": "Get ready for some killer tunes with The Marc Black Band live and loud!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "The Marc Black Band",
+      "url": "https://www.eventbrite.com/e/the-marc-black-band-tickets-2003587196239",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-14",
+      "description": "Every Monday from 8 - 11pm!",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "THE WORLD FAMOUS COLONY OPEN MIC!",
+      "url": "https://www.eventbrite.com/e/the-world-famous-colony-open-mic-tickets-2005432888755",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-16",
+      "description": "All-Star Salute to Dylan",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "The Bob Cats",
+      "url": "https://www.eventbrite.com/e/the-bob-cats-tickets-2003683878418",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-17",
+      "description": "Jaw dropping guitar god Gary Lucas brings his rocking band God and Monsters to Colony Thursday, Dec 17th!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Gary Lucas & Gods and Monsters",
+      "url": "https://www.eventbrite.com/e/gary-lucas-gods-and-monsters-tickets-2003586325635",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-18",
+      "description": "Dead Man's Waltz returns to interweave the music of The Grateful Dead, The Allman Brothers Band and The Band on Friday, Dec 18th!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Dead Man's Waltz",
+      "url": "https://www.eventbrite.com/e/dead-mans-waltz-tickets-2003780966812",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-19",
+      "description": "The Bean Tones are redefining vocal jazz for a new generation and they're coming to Colony! Don't miss these dynamic harmonies!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "A Bean Tones Christmas",
+      "url": "https://www.eventbrite.com/e/a-bean-tones-christmas-tickets-2001394096619",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-20",
+      "description": "Gather round to celebrate the holiday season with a soulful tribute to the songs of John Prine!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "A John Prine Christmas!",
+      "url": "https://www.eventbrite.com/e/a-john-prine-christmas-tickets-2003237255557",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-21",
+      "description": "Every Monday from 8 - 11pm!",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "THE WORLD FAMOUS COLONY OPEN MIC!",
+      "url": "https://www.eventbrite.com/e/the-world-famous-colony-open-mic-tickets-2005432908815",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-23",
+      "description": "Holiday Benefit Concert",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "The Kids' Table Holiday Potluck",
+      "url": "https://www.eventbrite.com/e/the-kids-table-holiday-potluck-tickets-2005981856733",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-24",
+      "description": "A Woodstock Holiday Gathering!",
+      "lineup": [],
+      "start": "17:00",
+      "support": "",
+      "title": "A Colony Christmas Eve",
+      "url": "https://www.eventbrite.com/e/a-colony-christmas-eve-tickets-2005158334556",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-26",
+      "description": "Celebrate Rick Danko's birthday with a killer live performance from Prof. Louie & The Crowmatix Sat. Dec. 26th w/ The Woodstock Horns!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Rick Danko Birthday ft. Prof. Louie & The Crowmatix w/ The Woodstock Horns",
+      "url": "https://www.eventbrite.com/e/rick-danko-birthday-ft-prof-louie-the-crowmatix-w-the-woodstock-horns-tickets-2003780309847",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-27",
+      "description": "Two-step the night away at Colony's Last Sunday Honky Tonk with Hudson Valley Flyers!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Honky Tonk Last Sunday w/ Hudson Valley Flyers",
+      "url": "https://www.eventbrite.com/e/honky-tonk-last-sunday-w-hudson-valley-flyers-tickets-2003738227979",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-28",
+      "description": "Every Monday from 8 - 11pm!",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "THE WORLD FAMOUS COLONY OPEN MIC!",
+      "url": "https://www.eventbrite.com/e/the-world-famous-colony-open-mic-tickets-2005432930881",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-30",
+      "description": "Grateful Dead Tribute",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "'Dead Last Wednesday' with Gratefully Yours",
+      "url": "https://www.eventbrite.com/e/dead-last-wednesday-with-gratefully-yours-tickets-2004242489238",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-31",
+      "description": "Blast into the New Year on a cosmic dance ride ft. Chris Wells and The Silver Spaceship w/ Freek's Garage!",
+      "lineup": [],
+      "start": "21:00",
+      "support": "",
+      "title": "NYE PARTY ft. Chris Wells and The Silver Spaceship w/ Freek's Garage",
+      "url": "https://www.eventbrite.com/e/nye-party-ft-chris-wells-and-the-silver-spaceship-w-freeks-garage-tickets-1986041270904",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-01",
+      "description": "A feel-good band!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Five O'Clock Somewhere",
+      "url": "https://www.eventbrite.com/e/five-oclock-somewhere-tickets-2005159410775",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-02",
+      "description": "Start celebrating Mardi Gras, and drive winter blues away with an evening of Crescent City-themed music feat a ton of your local favorites!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Bruce Katz and Joel Harrison Present: A Night in New Orleans",
+      "url": "https://www.eventbrite.com/e/bruce-katz-and-joel-harrison-present-a-night-in-new-orleans-tickets-2004528195794",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-03",
+      "description": "Songbird: Halley Neal Sings Fleetwood Mac is a one-woman performance centered on voice, storytelling, musicianship & all Fleetwood Mac.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Songbird: Halley Neal sings Fleetwood Mac",
+      "url": "https://www.eventbrite.com/e/songbird-halley-neal-sings-fleetwood-mac-tickets-2005433744314",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-04",
+      "description": "Every Monday from 8 - 11pm!",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "THE WORLD FAMOUS COLONY OPEN MIC!",
+      "url": "https://www.eventbrite.com/e/the-world-famous-colony-open-mic-tickets-2005432988052",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-06",
+      "description": "Irish Folk",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Brendan O'Shea",
+      "url": "https://www.eventbrite.com/e/brendan-oshea-tickets-2005983585905",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-07",
+      "description": "C﻿olony Presents: Sonny Rock's Pro Jam #55! Be prepared for an amazing night of music, friends, food and more!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Sonny Rock's Pro Jam #55",
+      "url": "https://www.eventbrite.com/e/sonny-rocks-pro-jam-55-tickets-2004527544847",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-08",
+      "description": "GROOVE to the sounds of the 60's at ROADHOUSE 60's - Friday, Jan 8th - sing along to your favorite classic rock hits all night long!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "ROADHOUSE 60's - A Tribute to the Music of the 1960's",
+      "url": "https://www.eventbrite.com/e/roadhouse-60s-a-tribute-to-the-music-of-the-1960s-tickets-2004528793582",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-09",
+      "description": "Robert Burke Warren's much-beloved annual Bowie Birthday Bash returns to Colony Woodstock Saturday, Jan. 9th!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Robert Burke Warren's Bowie Birthday Bash '27",
+      "url": "https://www.eventbrite.com/e/robert-burke-warrens-bowie-birthday-bash-27-tickets-2002485635441",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-10",
+      "description": "Get ready to be serenaded by the soulful sounds of Lindsey Webster at Colony - prepare for an unforgettable night, Sunday, Jan 10th!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Lindsey Webster",
+      "url": "https://www.eventbrite.com/e/lindsey-webster-tickets-2004529047341",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-11",
+      "description": "Every Monday from 8 - 11pm!",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "THE WORLD FAMOUS COLONY OPEN MIC!",
+      "url": "https://www.eventbrite.com/e/the-world-famous-colony-open-mic-tickets-2005433439402",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-13",
+      "description": "Get ready to rock out and feel the energy with Jay Collins and the Northern Resistance at Colony Woodstock – Wednesday, January 13th!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Jay Collins and the Northern Resistance",
+      "url": "https://www.eventbrite.com/e/jay-collins-and-the-northern-resistance-tickets-2005987383263",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-14",
+      "description": "Get ready to drop anchor and drift away on a wave of nostalgia with New Yacht City - a Yacht Rock Tribute band - at Colony Jan 14th!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "New Yacht City - Yacht Rock Tribute",
+      "url": "https://www.eventbrite.com/e/new-yacht-city-yacht-rock-tribute-tickets-2005920456082",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-15",
+      "description": "Dive into high-octane progressive improvised rock quartet with Big Shrimp! Get ready for a night of funky jams!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Big Shrimp *Album Release* w/ What?",
+      "url": "https://www.eventbrite.com/e/big-shrimp-album-release-w-what-tickets-2004527639129",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-17",
+      "description": "Dive into a night of mysterious vibes and deep-sea grooves that’ll have you hooked from the first beat with Ominous Seapods!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Ominous Seapods",
+      "url": "https://www.eventbrite.com/e/ominous-seapods-tickets-2003925462001",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-18",
+      "description": "Every Monday from 8 - 11pm!",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "THE WORLD FAMOUS COLONY OPEN MIC!",
+      "url": "https://www.eventbrite.com/e/the-world-famous-colony-open-mic-tickets-2005433474507",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-21",
+      "description": "Performer, violinist, singer, songwriter and visual artist, Simi Stone returns to Colony Thursday, Jan. 21st",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Simi Stone",
+      "url": "https://www.eventbrite.com/e/simi-stone-tickets-2005921236416",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-22",
+      "description": "The hits keep coming with the Misty Mountain Ramblers playing ALL your favorites at Colony Friday, Jan. 22nd!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Misty Mountain Ramblers",
+      "url": "https://www.eventbrite.com/e/misty-mountain-ramblers-tickets-2005432544726",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-23",
+      "description": "Join The Pink Floyd Project at Colony Woodstock for a special 50th Anniversary celebration of Pink Floyd’s iconic 1977 album Animals.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "The Pink Floyd Project - 50th Anniversary of Animals",
+      "url": "https://www.eventbrite.com/e/the-pink-floyd-project-50th-anniversary-of-animals-tickets-2005099095370",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-25",
+      "description": "Every Monday from 8 - 11pm!",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "THE WORLD FAMOUS COLONY OPEN MIC!",
+      "url": "https://www.eventbrite.com/e/the-world-famous-colony-open-mic-tickets-2005433565780",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-02-05",
+      "description": "Pioneering Americana icons, The Felice Brothers host their Album Release Show at Colony!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "The Felice Brothers *Album Release Show*",
+      "url": "https://www.eventbrite.com/e/the-felice-brothers-album-release-show-tickets-2005725364558",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-02-06",
+      "description": "Jim Keller & Lost Leaders are coming to rock Colony with a collaborative mixing of talents - Grab a table early and get ready to rock!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Jim Keller & Lost Leaders",
+      "url": "https://www.eventbrite.com/e/jim-keller-lost-leaders-tickets-2005992951919",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-02-12",
+      "description": "Upstate Reggae's Bob Marley Love Jamaica Benefit is back ft. Talking Dreads with special guest Larry Packer!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Talking Dreads | Bob Marley Love Jamaica Benefit",
+      "url": "https://www.eventbrite.com/e/talking-dreads-bob-marley-love-jamaica-benefit-tickets-2005949118813",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-02-27",
+      "description": "The Smithereens bring their melodic punch of Brit Rock / raw energy of American garage rock tunes live w/ guest vocalist Marshall Crenshaw!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "The Smithereens w/ guest vocalist Marshall Crenshaw",
+      "url": "https://www.eventbrite.com/e/the-smithereens-w-guest-vocalist-marshall-crenshaw-tickets-2003587412887",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-03-03",
+      "description": "Welcome indie folk/pop group from Nashville, TN - The Arcadian Wild - to Colony March 3rd!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "The Arcadian Wild - Make It Out Alive Tour",
+      "url": "https://www.eventbrite.com/e/the-arcadian-wild-make-it-out-alive-tour-tickets-2003011061003",
+      "venue": "colony"
+    }
+  ],
+  "keegan-ales": [
+    {
+      "day": "2026-12-06",
+      "description": "Free Show",
+      "lineup": [],
+      "start": "14:00",
+      "support": "",
+      "title": "Nancy & the Re-Petes",
+      "url": "https://www.keeganales.com/event/nancy-donnelly-quartet/",
+      "venue": "keegan-ales"
+    },
+    {
+      "day": "2026-12-08",
+      "description": "Free Admission",
+      "lineup": [],
+      "start": "18:30",
+      "support": "",
+      "title": "Trivia Break Tuesdays with Andre",
+      "url": "https://www.keeganales.com/event/trivia-break-tuesdays-andre-10/",
+      "venue": "keegan-ales"
+    },
+    {
+      "day": "2026-12-10",
+      "description": "Free Admission 21+",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Open Mic Comedy",
+      "url": "https://www.keeganales.com/event/open-mic-comedy-blue-buffoon/",
+      "venue": "keegan-ales"
+    },
+    {
+      "day": "2026-12-12",
+      "description": "Free Show!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "DIY Kingston Presents: Syncope, Hide and Shine, Photon Beam",
+      "url": "https://www.keeganales.com/event/diy-kingston-presents-syncope-hide-and-shine-photon-beam/",
+      "venue": "keegan-ales"
+    },
+    {
+      "day": "2026-12-13",
+      "description": "Free Show!",
+      "lineup": [],
+      "start": "14:00",
+      "support": "",
+      "title": "Irish Music Sessions",
+      "url": "https://www.keeganales.com/event/irish-music-sessions-2/",
+      "venue": "keegan-ales"
+    },
+    {
+      "day": "2026-12-15",
+      "description": "Free Admission",
+      "lineup": [],
+      "start": "18:30",
+      "support": "",
+      "title": "Trivia Break Tuesdays with Andre",
+      "url": "https://www.keeganales.com/event/trivia-break-tuesdays-andre-11/",
+      "venue": "keegan-ales"
+    },
+    {
+      "day": "2026-12-17",
+      "description": "FREE Admission",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Mike & Pete – An Irish Christmas",
+      "url": "https://www.keeganales.com/event/mike-pete-irish-christmas/",
+      "venue": "keegan-ales"
+    },
+    {
+      "day": "2026-12-18",
+      "description": "Free Show",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Billy Riker & Ramona Lane Christmas Party",
+      "url": "https://www.keeganales.com/event/billy-riker-christmas-party/",
+      "venue": "keegan-ales"
+    },
+    {
+      "day": "2026-12-19",
+      "description": "Free Show!",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Soul Purpose",
+      "url": "https://www.keeganales.com/event/soul-purpose/",
+      "venue": "keegan-ales"
+    },
+    {
+      "day": "2026-12-22",
+      "description": "Free Admission",
+      "lineup": [],
+      "start": "18:30",
+      "support": "",
+      "title": "Trivia Break Tuesdays with Andre",
+      "url": "https://www.keeganales.com/event/trivia-break-tuesdays-andre-13/",
+      "venue": "keegan-ales"
+    }
+  ],
+  "pearl-moon": [
+    {
+      "day": "2026-12-06",
+      "description": "Make your Sunday a little more memorable with the Tillson Ensemble bringing an afternoon of captivating live music to Pearl Moon. Settle in for a leisurely brunch, savor delicious food and drinks, and enjoy an engaging musical experience that makes the perfect soundtrack to a Hudson Valley Sunday!",
+      "lineup": [],
+      "start": "11:00",
+      "support": "",
+      "title": "Sunday Brunch w/ Tillson Ensemble",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-09",
+      "description": "Wednesday evening live piano sessions series, featuring Brian Mitchell for a free dinner show.",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Wednesday Piano Sessions: Featuring Brian Mitchell",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-10",
+      "description": "Thursday evening live jazz sessions series, featuring Tree of Life for a free dinner show.",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Thursday Jazz Sessions: Featuring Tree of Life",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-11",
+      "description": "Kick off your weekend with THE CLASSICS at Pearl Moon for an evening of familiar sounds, timeless hits, and live music that brings people together. Whether you're looking to dance, sing along, or unwind with dinner and drinks, this is your invitation to leave the week behind and make Friday night something special! CLICK HERE to reserve your seats!",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Friday Night Favorites with THE CLASSICS!",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-12",
+      "description": "Saturday night calls for great music, good company, and a reason to get out on the town! SOUL PURPOSE brings the energy to Pearl Moon with a dynamic night of soulful sounds, irresistible rhythms, and live entertainment that sets the perfect mood for a memorable night out in Woodstock. Grab your friends, hit the town, and let the music take over! CLICK HERE to reserve your seats!",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "SOUL PURPOSE: Saturday Night Fever!",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-13",
+      "description": "Ease into your Sunday with a live music brunch featuring Nancy Donnelly and Peter Einhorn along with their fantastic band, together as The Donnelly & Einhorn Project. Enjoy their musical chemistry and captivating performances while indulging in Pearl Moon's delicious brunch, refreshing drinks, and relaxed atmosphere—the perfect way to spend a Sunday in Woodstock!",
+      "lineup": [],
+      "start": "11:00",
+      "support": "",
+      "title": "Sunday Brunch w/ The Donnelly & Einhorn Project",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-13",
+      "description": "Queerly is hosting an evening of live piano karaoke featuring pianist Paul Leschen, as well as a holiday gift drive benefitting Family of Woodstock.",
+      "lineup": [],
+      "start": "17:00",
+      "support": "",
+      "title": "Queerly: Piano Open Mic & Gift Drive",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-16",
+      "description": "Wednesday evening live piano sessions series, featuring Molly & Pep performing jazz standards & American classics for a free dinner show.",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Wednesday Piano Sessions: Featuring Molly & Pep",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-17",
+      "description": "Thursday evening live jazz sessions series, featuring Tree of Life for a free dinner show.",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Thursday Jazz Sessions: Featuring Tree of Life",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-18",
+      "description": "Dinner & a show featuring Brian Mitchell & Friends, performing gutbucket blues & New Orleans R&B.",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Brian Mitchell & Friends",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-18",
+      "description": "Make Pearl Moon part of your holiday celebration with an unforgettable evening of Christmas music, festive cheer, and dazzling live entertainment starring Brian Mitchell. Enjoy a special dinner-show experience filled with seasonal favorites, holiday magic, delicious food, and great drinks—the perfect way to celebrate the most wonderful time of the year! CLICK HERE to reserve your seats!",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "A Very Merry Christmas Spectacular with Brian Mitchell!",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-20",
+      "description": "Give your Sunday a beautiful soundtrack with Tree of Life Quartet, featuring Sasha Grin, bringing a live music brunch of inspired musicianship and captivating melodies to Pearl Moon. Enjoy a leisurely meal, delicious food, and refreshing drinks while taking in an engaging live performance in the relaxed, welcoming atmosphere of Woodstock's favorite musical gathering place!",
+      "lineup": [],
+      "start": "11:00",
+      "support": "",
+      "title": "Sunday Brunch with Tree of Life Quartet featuring Sasha Grin!",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-26",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Yukon Cornelius' Holiday Spectacular!",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-27",
+      "description": "Make your Sunday swing with Jay Collins' Gravy Train, bringing a lively afternoon of musical talent, awesome grooves, and feel-good sounds to Pearl Moon. Settle in for a delicious brunch, enjoy a drink, and let the music turn an ordinary Sunday into a memorable time of great food, great company, and outstanding live entertainment!",
+      "lineup": [],
+      "start": "11:00",
+      "support": "",
+      "title": "All Aboard the Gravy Train! Sunday Brunch with Jay Collins!",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-27",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Yukon Cornelius' Holiday Spectacular!",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-28",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Yukon Cornelius' Holiday Spectacular!",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-29",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Yukon Cornelius' Holiday Spectacular!",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-30",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Yukon Cornelius' Holiday Spectacular!",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-31",
+      "description": "Give 2027 a spectacular sendoff with an unforgettable New Year's Eve celebration featuring the Upstate Family Band at Pearl Moon! Enjoy a festive dinner-show experience filled with fantastic live music, delicious food, great drinks, and plenty of energy to carry you into the new year in style! CLICK HERE to reserve your seats!",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Ring in the New Year with Upstate Family Band!",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-31",
+      "description": "Ring in the New Year with DJ TRYST! 70s -80s and more! Disco - New Wave - Funk and everything in between! No cover!",
+      "lineup": [],
+      "start": "22:00",
+      "support": "",
+      "title": "NEW YEAR EVE with DJ TRYST!",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    }
+  ],
+  "rough-draft": [
+    {
+      "day": "2026-12-30",
+      "description": "Every other Wednesday, our communal table is reserved from 5:30 to 7:30 for folks to gather and socialize with board games. All are welcome, but space is limited and we ask that gaming stay confined to the communal table as to leave space elsewhere for our regular patrons. Purchase of food and/or drink is required for all those attending.",
+      "lineup": [],
+      "start": "17:30",
+      "support": "",
+      "title": "Game Night at the Communal Table",
+      "url": "https://www.roughdraftny.com/events/2026/06/17/gamenight-gtnkp-g5nmd-wstzt-a4ftf",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-28",
+      "description": "We’re delighted to host our friends from Rewind Vintage for their monthly book club! This group meets on the last Monday of every month at the communal table. This month’s book is Kin by Tayari Jones. You can purchase a copy at the shop for a 10% discount!",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Rewind Vintage Book Club: Kin by Tayari Jones",
+      "url": "https://www.roughdraftny.com/events/2026/dec-rewind-r4jdw-gcfhy",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-17",
+      "description": "Every 1st and 3rd Thursday of the month! 18 to play, 21 to drink. Please, no dogs or kids after 6 pm. (It can get very crowded!) 6 pm signups, with a 6:30 start. Teams of 6 or fewer. $50 RD gift card to the winning team, $25 to second place. Follow @triviamaster_maxwell for special bonus clues and chances at trivia immortality throughout the week.",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Trivia with DJ Maxwell",
+      "url": "https://www.roughdraftny.com/events/2026/06/04/trivia-pzjd3-8ey57",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-16",
+      "description": "Every other Wednesday, our communal table is reserved from 5:30 to 7:30 for folks to gather and socialize with board games. All are welcome, but space is limited and we ask that gaming stay confined to the communal table as to leave space elsewhere for our regular patrons. Purchase of food and/or drink is required for all those attending.",
+      "lineup": [],
+      "start": "17:30",
+      "support": "",
+      "title": "Game Night at the Communal Table",
+      "url": "https://www.roughdraftny.com/events/2026/06/17/gamenight-gtnkp-g5nmd-wstzt-rx47e",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-15",
+      "description": "",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "UPCO Writers Read",
+      "url": "https://www.roughdraftny.com/events/2026/12/15/upco-writers-read",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-12",
+      "description": "",
+      "lineup": [],
+      "start": "17:00",
+      "support": "",
+      "title": "Fundraiser for Hudson Valley Gay Soccer",
+      "url": "https://www.roughdraftny.com/events/2026/11/11/fundraiser-for-hudson-valley-gay-soccer",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-12",
+      "description": "",
+      "lineup": [],
+      "start": "15:00",
+      "support": "",
+      "title": "Offsite: Cook(ie) Book Social @ The Fuller Building",
+      "url": "https://www.roughdraftny.com/events/2026/12/13/offsite-cookie-book-social-the-fuller-building",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-11",
+      "description": "",
+      "lineup": [],
+      "start": "17:30",
+      "support": "",
+      "title": "Perry Foster Music",
+      "url": "https://www.roughdraftny.com/events/2026/12/11/perry-allen-music",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-10",
+      "description": "read like a writer",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Read Like a Writer Book Club: KATABASIS by R.F. Kuang",
+      "url": "https://www.roughdraftny.com/events/2026/rlaw-dec-zw3rw-48xhp",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-10",
+      "description": "",
+      "lineup": [],
+      "start": "13:30",
+      "support": "",
+      "title": "Last day for guaranteed holiday shipping!",
+      "url": "https://www.roughdraftny.com/events/2026/12/10/last-day-for-guaranteed-holiday-shipping",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-08",
+      "description": "The Usual Suspects Book Club is a mystery/thriller book club, hosted by Raya Dennis. This group meets the second Tuesday of every month at our communal table. December’s book is Murder Bimbo by Rebecca Novack.",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "The Usual Suspects Book Club: MURDER BIMBO by Rebecca Novack",
+      "url": "https://www.roughdraftny.com/events/2026/dec-tus-ghrcz-6bebm",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-07",
+      "description": "Organized by high school English teacher Lainie Boler, the Upstate Reads book club chooses a variety of genres to experience throughout the year, from thrillers, to lit fic, memoirs, and everything in between. The December book is How to Share an Egg by Bonny Reichert.",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Upstate Reads Book Club: How to Share an Egg",
+      "url": "https://www.roughdraftny.com/events/2026/dec-upstate-reads-6j8e2",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-06",
+      "description": "",
+      "lineup": [],
+      "start": "17:00",
+      "support": "",
+      "title": "Staged Reading: Thornton Wilder's 'The Long Christmas Dinner'",
+      "url": "https://www.roughdraftny.com/events/2026/12/lcd-festival",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-06",
+      "description": "Please join us for Kids’ Story Hour from 10:30 to 11:00. Singer, performer, and storyteller extraordinaire, Jason Vance will lead this fun and lively event for children of all ages. Be sure to arrive in plenty of time to get a delicious drink and snack from the bar before you settle in with your favorite little one(s) for some stories and music.",
+      "lineup": [],
+      "start": "10:30",
+      "support": "",
+      "title": "Kids' Story Hour With Jason Vance",
+      "url": "https://www.roughdraftny.com/events/2026/dec-vance",
+      "venue": "rough-draft"
+    }
+  ],
+  "tempo": [
+    {
+      "day": "2026-12-06",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Mr Sun Plays Duke Ellington’s Nutcracker Suite",
+      "url": "https://tempokingston.org/events/mr_sun_plays_nutcracker/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2026-12-08",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "TEMPO Uncharted: Opening With The Creative Music Studio Improvisers Orchestra",
+      "url": "https://tempokingston.org/events/tempo_uncharted_december_2026/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2026-12-10",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Hansel and Gretel Presented By Bard’s Graduate Vocal Arts Program",
+      "url": "https://tempokingston.org/events/hansel_and_gretel/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2026-12-11",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "BEREZA / BERYOZE with Zozulka Trio",
+      "url": "https://tempokingston.org/events/bereza_beryoze_zozulka_trio/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2026-12-12",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Rachael & Vilray with Taylor Ashton",
+      "url": "https://tempokingston.org/events/rachael_and_vilray/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2026-12-13",
+      "description": "",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "The Hot Club Sessions",
+      "url": "https://tempokingston.org/events/the_hot_club_sessions/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2026-12-16",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "The Sweetback Sisters Country Christmas Sing Along Spectacular",
+      "url": "https://tempokingston.org/events/the_sweetback_sisters/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2026-12-17",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Into the Ice with Seamus Egan and Maeve Gilchrist",
+      "url": "https://tempokingston.org/events/seamus_egan_maeve_gilcrest/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2026-12-18",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "WKZE Holiday Party with Brandi & The Alexanders and Professor Louie & the Crowmatix",
+      "url": "https://tempokingston.org/events/wzke_holiday_party/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2026-12-20",
+      "description": "",
+      "lineup": [],
+      "start": "16:00",
+      "support": "",
+      "title": "Threshold by Candlelight",
+      "url": "https://tempokingston.org/events/tbcsolstice/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2027-01-01",
+      "description": "",
+      "lineup": [],
+      "start": "15:00",
+      "support": "",
+      "title": "Medicine Disco",
+      "url": "https://tempokingston.org/events/medicine_disco/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2027-01-07",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Balkan Dance Night with Live Music & Instruction",
+      "url": "https://tempokingston.org/events/balkan_dance_night/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2027-01-20",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Ablaye Cissoko & Cyrille Brotto",
+      "url": "https://tempokingston.org/events/ablaye_cissoko_cyrille_brotto/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2027-01-28",
+      "description": "",
+      "lineup": [],
+      "start": "20:15",
+      "support": "",
+      "title": "Swing Social with Krisha & the Krew",
+      "url": "https://tempokingston.org/events/swing_social_with_krisha/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2027-04-06",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Rakesh Chaurasia & Salar Nader",
+      "url": "https://tempokingston.org/events/rakesh_chaurasia_salar_nader/",
+      "venue": "tempo"
+    }
+  ],
+  "the-local": [
+    {
+      "day": "2026-12-06",
+      "description": "An Evening with **Afropop Worldwide** includes the film ***Festival in the Desert: The Tent Sessions (Timbuktu, Mali)*** shown at The Orpheum's Mark Theater (around the corner) followed by a concert at The Local with the amazing **Mandingo Ambassadors** and **West African food** available to purchase by Cafe Drake.\n\nIn January, 2003, Afropop's Sean Barlow and Banning Eyre borrowed two movie cameras and headed to the Malian desert to attend the fourth Festival in the Desert. In the rolling white dunes outside Timbuktu, organizers constructed a sound stage and presented three nights of music from Ali Farka Touré, Oumou Sangaré, Lobi Traoré, Tartit, Lojo, Tinariwen and Robert Plant, among others. The Afropop team filmed intimate daytime performances in tents around the site, and spoke deeply with artists about that era’s newfound peace in northern Mali. The resulting film captures a moment of hope and solidarity not to be repeated in our time, not to mention spine-tingling performances by some of Mali’s greatest hidden talents.\n\nIn subsequent years, as security conditions deteriorated, the Festival was moved into Timbuktu. Its final edition came in 2012, just as Tuareg and Islamist rebels seized control of the region, igniting conflicts that continue to this day. This film stands today as a record of a poignant but perilous time in this fantastically rich musical country. Barlow and Eyre will deliver brief remarks before the screening.\n\n**The Mandingo Ambassadors,** led by veteran Guinean guitarist and maestro Mamady Kouyaté, capture the thrilling sound of Guinea's famous dance bands of the 1960s and '70s. Since 2007, the band has hosted Wednesday night residency at Barbes in Brooklyn, generally before a room full of dancers. Echoing legendary bands of Guinea, like Bembeya Jazz, Horoya Band and Bala et ses Baladins, Kouytaté and his musicians continue to inspire listeners and dancers with the spirit of Conakry, Guinea, where, incidentally, Ali Farka Touré first began playing guitar back in 1956. A dance set from the Mandingo Ambassadors will cap an evening of celebration and reflection of the West African past.\n\nPeabody Award-winning **Afropop Worldwide** promotes understanding and enjoyment of contemporary African and diaspora music on public radio, online (afropop.org) and social media. Launched by NPR in 1988 (airing locally on the WAMC network since then) and hosted by African broadcast personality Georges Collinet, Afropop was the first nationally distributed broadcast showcase for African music in the U.S. media. The program introduced American listeners to the greats—Youssou N’Dour, Angelique Kidjo, Oumou Sangare, Gilberto Gil, and others and took them to Lagos, Havana, Kinshasa, Cairo, Paris and other cultural capitals. Afropop Worldwide showcases artists and their work in cultural and historic context, across the generational spectrum, building community in support of artists’ narratives, live performances, album and video releases, and varied collaborative projects. In Afropop productions, music becomes a lens for exploring contemporary and traditional perspectives on women’s rights, climate change, governance and other issues that define our shared future.\n\n**4:30pm** doors open at The Orpheum's Mark Theater (around the corner at 156 Main St)  \n**5:00pm** talk with filmmakers followed by film  \n**6pm** doors open at The Local (around the corner); West African food is available to purchase  \n**7pm** concert with Mandingo Ambassadors at The Local\n\nTicket covers film and performance unless you purchased concert only tix.\n\nDue to capacity limitations of The Mark Theater at Upstate Films, everyone wishing to see the film (including children) must have a ticket in order to get into the film. If you are only coming for the West African food pop-up and music portion of the evening at The Local, the usual child ticket policy is in place and child tickets can be purchased at 6pm when the doors open at The Local.\n\nWest African food by Cafe Drake will be available to purchase at The Local plus beer, wine, sake, refreshments are available\n\nADA notes: The Mark Theater at The Orpheum is not wheelchair accessible. The Local is wheelchair accessible. If you require ADA access at The Local, please let us know 24 hours in advance by emailing: thelocalsaugerties@gmail.com or call us to coordinate 845-247-5078\n\n\\--- FAQ on tickets, seating, students, photography/video, parking, ADA and more can be found at TheLocalSaugerties.com\n\n*A collaboration between Upstate Films, Afropop Worldwide and The Local*",
+      "lineup": [],
+      "start": "17:00",
+      "support": "",
+      "title": "An Evening with Public Radio's Afropop Worldwide: Film, Music, Food",
+      "url": "https://dice.fm/event/2wap56-an-evening-with-public-radios-afropop-worldwide-film-music-food-6th-dec-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2026-12-09",
+      "description": "A free series at The Local curated by Mike Amari/Chosen Family in partnership with Wave Farm’s WGXC featuring Hudson Valley artists performing original music.\n\nThe trio consists of percussionist Booker Stardrum (SML, Photay, Lisel, Wendy Eisenberg, Jefre Cantu-Ledesma), saxophonist Will Epstein (Nicolás Jaar, Photay, DARKSIDE, Dave Harrington), and synth player Ben Vida (Marina Rosenfeld, YarnWire, Lea Bertucci, Tyondai Braxton).\n\nThe sound of Magic Object—a polymetric blend of improv and pulse minimalism for saxophone, drums, and Moog—doesn’t really sound anything like any of their many other ensembles or respective solo projects. It was only while making Magic Object that Play Time realized they were a band at all.\n\nThe roots of the trio date to 2020, when Will and then Booker moved to the Hudson Valley where Ben was already living. The three got into the habit of playing together and soon realized that their sessions felt fundamentally different from making music in Brooklyn. Where those experiences were rushed and cramped, a new sense of time and space now suggested itself. They were improvising, but it wasn’t just a free-for-all; they found themselves listening to each other in new ways.\n\n“We all have our painterly solo projects,” Will says—where, Booker adds, “we do a lot of studio arranging and thinking and composition that takes shape over a period of time.” Play Time, on the other hand, is all about being in the moment. That spontaneity was key to the process of recording the album. They booked two days in their friend’s studio, a converted wooden barn. They jammed for seven or eight hours each day. They then edited down the portions they liked best, and added very judicious overdubs designed to enhance the original recordings without fundamentally altering them, staying true to the spirit of the sessions.\n\nThe result is something like a snapshot and a mission statement all rolled into one. “You’re hearing us discover the voice of the band in real time,” Ben says. “We finished those sessions and we were like, ‘Oh, that’s what our band sounds like now.’” Now, with Magic Object, the rest of us get to find out too.\n\nhttps://balmat.bandcamp.com/album/magic-object\n\n  \nhttps://www.youtube.com/watch?v=lABsWsSyHag\n\n**About Local Waves:**\n\n\"*We need to think small. We need to think local. When all the music ever created is a swipe away on your phone, it's easy to miss the incredible original artists who are making and releasing music right here in the Hudson Valley. This series will serve as an expansion of the Local Waves radio show I co-created with WGXC (which plays all new, local music every Friday 8pm) to further highlight these acts with a free, monthly concert in a fantastic venue at The Local. I hope that folks will use this series as a way of discovering new artists, and getting to know their neighbors in the process.*\" - Mike Amari\n\n**This series is free, but you can support with a donation at the door. Bar and pierogi available.**\n\nRSVP recommended",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Local Waves: Play Time",
+      "url": "https://dice.fm/event/pybmkl-local-waves-play-time-9th-dec-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2026-12-18",
+      "description": "Celebrate the spirit, joy and wonder of the season with internationally acclaimed musician, conductor and producer Damien Sneed and special guests. This unforgettable evening will feature uplifting holiday classics, gospel favorites, jazz, soul, inspirational music and festive surprises performed by an all-star lineup of artists and musicians. Filled with warmth, elegance and holiday cheer, this celebration promises an unforgettable musical experience for audiences of all ages.\n\nDamien LeChateau Sneed is a pianist, vocalist, organist, composer, conductor, arranger, producer, and arts educator who has worked with jazz, classical, pop, and R&B legends, including the late Aretha Franklin and Jessye Norman, Wynton Marsalis, Stevie Wonder, Diana Ross, Ashford & Simpson, Denyce Graves, Lawrence Brownlee, and many others. Sneed has served as music director for several Grammy Award–winning gospel artists, including The Clark Sisters, Richard Smallwood, Donnie McClurkin, Hezekiah Walker, Marvin Sapp, Karen Clark Sheard, and Kim Burrell, among others, and BET’s hit gospel competition, *Sunday Best*. Sneed is a 2014 Sphinx Medal of Excellence recipient, a 2020 Dove Award winner, and a 2021 NAACP Image Award winner for his work as a featured producer and writer on the Clark Sisters’ project, *The Return*.\n\nSneed recently joined the esteemed faculty of Howard University and the Juilliard School. His other professional affiliations have included the faculties of the Manhattan School of Music, Berklee School of Music, Michigan State University, the Clive Davis Institute of Recorded Music at New York University, Nyack College, and the City University of New York (CUNY). In 2015, he established the Damien Sneed Foundation Performing Arts Institute. Sneed is the founder and artistic director of Chorale Le Chateau, that has gained a global reputation for vividly interpreting vocal literature, from Renaissance period pieces to art songs to jazz, spirituals, gospel, and avant-garde contemporary music. Sneed is featured in the award-winning PBS documentary *Everyone Has a Place* starring Wynton Marsalis, the Jazz at Lincoln Center Orchestra, and Sneed’s own Chorale Le Chateau, which captures Sneed’s journey as musical conductor of the historic tour performances of Marsalis’s *Abyssinian Mass*.\n\nAs conductor, he has debuted with the Flint Symphony Orchestra, Springfield Symphony Orchestra, Stockton Symphony Orchestra, Gateways Music Festival Chamber Players, Harlem Chamber Players Orchestra, and his own ensemble, Orchestra of Tomorrow. Sneed was featured as a vocal soloist on a new PBS documentary featuring Marsalis’ All Rise Symphony in 2025. He was recently signed to Apple Music Classical & Platoon Records (London). His newest recording project, Our Song Our Story, featuring Metropolitan Opera singers Jacqueline Echols McCarley and Justin Austin, along with the Griot String Quartet and Sneed on piano, was released in 2025 and his second project with Apple Music, Kaleidoscope, featuring the solo piano music of African American composers was released in Fall 2025.\n\n**VIDEO** https://youtu.be/UvG6ScN1lQs?si=mruHUcDHvaH1Tuxq\n\nBeer, wine, sake, food, snacks, refreshments are available\n\nIf you require ADA access, please let us know 24 hours in advance by emailing: thelocalsaugerties@gmail.com or calling 845-247-5078\n\n\\--- FAQ on tickets, seating, students, photography/video, parking, ADA and more can be found at TheLocalSaugerties.com",
+      "lineup": [
+        "Damien Sneed"
+      ],
+      "start": "20:00",
+      "support": "",
+      "title": "Gospel Holiday: Damien Sneed",
+      "url": "https://dice.fm/event/rykm55-gospel-holiday-damien-sneed-18th-dec-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2026-12-20",
+      "description": "Founded in 2009, Sirens of Brooklyn is an all-female choir of accomplished New York singers, songwriters, and musicians. Led by Joy Askew, Lauren Balthrop, and Elizabeth Ziman (Elizabeth & the Catapult), the ensemble is known for lush harmonies, inventive arrangements, and a wide-ranging repertoire, from Bulgarian mountain folk songs to beloved holiday classics and plenty in between. Most of all, the Sirens come together to celebrate the joy of harmony and community through song. At The Local, the choir will be joined by Amy Helm.\n\n**Proceeds from this event will be made to a local organization doing good work, announced soon!**",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Amy Helm & The Local Present: The Sirens of Brooklyn",
+      "url": "https://dice.fm/event/nylp53-amy-helm-the-local-present-the-sirens-of-brooklyn-20th-dec-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-01-13",
+      "description": "A free series at The Local curated by Mike Amari/Chosen Family in partnership with Wave Farm’s WGXC featuring Hudson Valley artists performing original music.\n\n**About Champagne Poneys:**\n\nThe Champagne Poneys are a captivating vocal trio featuring Holland Belle (Catskill, NY), Allison Godleski (Ghent, NY), and Helen Rose (Potter Hollow, NY). Their sound evokes the classic country trios of the 20th century, with rich, nuanced three-part harmonies and dynamic vocal ranges that highlight the distinct texture of each singer’s voice. Each member of the Poneys is a songwriter in her own right, bringing a delightful diversity to their original songs. They draw deep from the wells of country & western, folk, and honky-tonk traditions, with lyrics exploring themes of nature, love and classic storytelling.\n\nWATCH https://www.youtube.com/watch?v=yJ9AqFOJ-i8\n\n**About Local Waves:**\n\n\"*We need to think small. We need to think local. When all the music ever created is a swipe away on your phone, it's easy to miss the incredible original artists who are making and releasing music right here in the Hudson Valley. This series will serve as an expansion of the Local Waves radio show I co-created with WGXC (which plays all new, local music every Friday 8pm) to further highlight these acts with a free, monthly concert in a fantastic venue at The Local. I hope that folks will use this series as a way of discovering new artists, and getting to know their neighbors in the process.*\" - Mike Amari\n\n**This series is free, but you can support with a donation at the door. Bar and food available.**\n\nRSVP optional",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Local Waves: The Champagne Poneys",
+      "url": "https://dice.fm/event/oemg5r-local-waves-the-champagne-poneys-13th-jan-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-01-22",
+      "description": "The inspiration for Caamaño & Amexerias’ music is inextricably linked to the culture of their home Galicia, a lush rainy mountainous area of northern Spain which stands apart as a crossroads of Celtic, Balkan, Basque and Spanish traditions, including the Galician language – more like Portuguese than Spanish. Caamaño & Ameixeiras have been around as an accordion and fiddle duo since 2018 but their devotion to Galician music as individuals began when they were children. Sabela Caamaño picked up the accordion at seven. Antía Ameixeiras took up the violin at five. Their young lives were steeped in music, assimilating Galician traditions through their academic studies and a series of collaborations with the crème de la crème of fellow Galician virtuosos.\n\nEventually they found each other and fused their talents as a duo, releasing their first ground-breaking and award-winning album *Aire!* in 2021 and a second in 2023 – *Quitar o aire*.\n\nBoth comprise instrumental pyrotechnics with occasional energetic and other times ethereal vocal harmonies. Indeed, the music of Caamaño & Ameixeiras reflects the signature Galician mish mash of traditions while shaking things up with a Basque spin on a Bulgarian tune. They even inject a western pop theme or two because, well, why not? Caamaño & Amexerias manifest a vibrant musical universe where the old ways are also the new ways.",
+      "lineup": [
+        "Caamaño & Ameixeiras"
+      ],
+      "start": "20:00",
+      "support": "",
+      "title": "Music from Galicia, Spain: Caamaño & Ameixeiras",
+      "url": "https://dice.fm/event/wwneqp-music-from-galicia-spain-caamao-ameixeiras-22nd-jan-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-02-04",
+      "description": "A rare opportunity to experience Kayhan Kalhor in an intimate setting, joined by percussionist Behrouz Jamali.\n\nA Grammy Award-winning musician, composer, and teacher, Kayhan Kalhor is one of the world's most celebrated virtuosos of the *kamancheh* (Persian spiked fiddle) and *setar* (lute). An extraordinary musical innovator, he has played a pivotal role in bringing Persian music to international audiences while continually expanding its possibilities through collaborations across musical traditions. Yo-Yo Ma has called him “one of the great musicians I've ever had the privilege to know and to work with.”\n\nDeeply versed in the musical traditions of Iran's many regions, particularly Khorasan and Kurdistan, Kalhor is equally at home as a soloist, composer, and collaborator. He has performed around the world with leading ensembles and orchestras including the New York Philharmonic, NDR Elbphilharmonie Orchestra, and the Orchestre National de Lyon.\n\nHe is a co-founder of several influential ensembles and musical partnerships, including the Dastan Ensemble; Masters of Persian Music, with Mohammad Reza Shajarian, Hossein Alizadeh, and Homayoun Shajarian; and Ghazal, the pioneering Persian-Indian ensemble with Ustad Shujaat Hussain Khan. His wide-ranging collaborations have also brought him together with Yo-Yo Ma and the Silk Road Ensemble, string quartet Brooklyn Rider, Turkish master Erdal Erzincan, the Netherlands' renowned Rembrandt Ensemble, and West African kora virtuoso Toumani Diabaté.\n\nHis extensive body of compositions and recordings includes works written for Yo-Yo Ma, the Silk Road Ensemble, and some of Iran's most celebrated vocalists and instrumentalists. With more than two dozen albums to his name, his recordings span an extraordinary range of musical traditions. His most recent recording with Toumani Diabaté was released on the Real World Records label.\n\nHis recent composition, Venus in the Mirror, a double concerto for kamancheh, cello and orchestra written for Yo-Yo Ma and himself, received its world premiere at Hamburg's Elbphilharmonie on June 27, 2025, Alan Gilbert, conductor.\n\nAmong his many honors are the prestigious Isaac Stern Human Spirit Award, presented in Shanghai in 2018 in recognition of outstanding contributions to the understanding of humanity through music, the 2019 WOMEX Artist Award and 2020 globalFEST Artist Award.\n\nWatch Kayhan Kalhor's NPR Tiny Desk Concert:  \nhttps://www.youtube.com/watch?v=jMEjPKBvhzE\n\n***\"Kalhor is soulful, contemplative and beautifully moving.” — NPR Music***",
+      "lineup": [
+        "Kayhan Kalhor"
+      ],
+      "start": "19:00",
+      "support": "",
+      "title": "The Soul of Persian Music: Kayhan Kalhor",
+      "url": "https://dice.fm/event/m2bbvl-the-soul-of-persian-music-kayhan-kalhor-4th-feb-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-02-05",
+      "description": "A rare opportunity to experience Kayhan Kalhor in an intimate setting, joined by percussionist Behrouz Jamali.\n\nA Grammy Award-winning musician, composer, and teacher, Kayhan Kalhor is one of the world's most celebrated virtuosos of the kamancheh (Persian spiked fiddle) and setar (lute). An extraordinary musical innovator, he has played a pivotal role in bringing Persian music to international audiences while continually expanding its possibilities through collaborations across musical traditions. Yo-Yo Ma has called him “one of the great musicians I've ever had the privilege to know and to work with.”\n\nDeeply versed in the musical traditions of Iran's many regions, particularly Khorasan and Kurdistan, Kalhor is equally at home as a soloist, composer, and collaborator. He has performed around the world with leading ensembles and orchestras including the New York Philharmonic, NDR Elbphilharmonie Orchestra, and the Orchestre National de Lyon.\n\nHe is a co-founder of several influential ensembles and musical partnerships, including the Dastan Ensemble; Masters of Persian Music, with Mohammad Reza Shajarian, Hossein Alizadeh, and Homayoun Shajarian; and Ghazal, the pioneering Persian-Indian ensemble with Ustad Shujaat Hussain Khan. His wide-ranging collaborations have also brought him together with Yo-Yo Ma and the Silk Road Ensemble, string quartet Brooklyn Rider, Turkish master Erdal Erzincan, the Netherlands' renowned Rembrandt Ensemble, and West African kora virtuoso Toumani Diabaté.\n\nHis extensive body of compositions and recordings includes works written for Yo-Yo Ma, the Silk Road Ensemble, and some of Iran's most celebrated vocalists and instrumentalists. With more than two dozen albums to his name, his recordings span an extraordinary range of musical traditions. His most recent recording with Toumani Diabaté was released on the Real World Records label.\n\nHis recent composition, Venus in the Mirror, a double concerto for kamancheh, cello and orchestra written for Yo-Yo Ma and himself, received its world premiere at Hamburg's Elbphilharmonie on June 27, 2025, Alan Gilbert, conductor.\n\nAmong his many honors are the prestigious Isaac Stern Human Spirit Award, presented in Shanghai in 2018 in recognition of outstanding contributions to the understanding of humanity through music, the 2019 WOMEX Artist Award and 2020 globalFEST Artist Award.\n\nWatch Kayhan Kalhor's NPR Tiny Desk Concert:\n\nhttps://www.youtube.com/watch?v=jMEjPKBvhzE\n\n\"Kalhor is soulful, contemplative and beautifully moving.” — NPR Music",
+      "lineup": [
+        "Kayhan Kalhor"
+      ],
+      "start": "20:00",
+      "support": "",
+      "title": "The Soul of Persian Music: Kayhan Kalhor",
+      "url": "https://dice.fm/event/ekgg56-the-soul-of-persian-music-kayhan-kalhor-5th-feb-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-02-06",
+      "description": "Can an ethic of love — unconditional love for all of mankind — help to build the solidarity necessary to create a better world? This question sits at the root of Gabriel Kahane’s new solo work, Every love song is a protest, an impassioned cry aimed at the heart of America’s toxic political culture. Hailed as “one of the finest, most searching songwriters of the day” (The New Yorker), Kahane braids original songs of love, witness, and protest, for an evening animated by a belief in our inescapable interconnectedness.\n\nGabriel Kahane, vocals, piano, guitars, synthesizers, loops\n\n**VIDEO** https://www.youtube.com/watch?v=LyW_A-UmKxE\n\nBeer, wine, sake, food, snacks, refreshments are available\n\nIf you require ADA access, please let us know 24 hours in advance by emailing: thelocalsaugerties@gmail.com\n\nFAQ on tickets, seating, students, photography/video, parking, ADA and more can be found at TheLocalSaugerties.com",
+      "lineup": [
+        "Gabriel Kahane"
+      ],
+      "start": "20:00",
+      "support": "",
+      "title": "Gabriel Kahane: Every Love Song Is a Protest",
+      "url": "https://dice.fm/event/dkp336-gabriel-kahane-every-love-song-is-a-protest-6th-feb-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-02-10",
+      "description": "A free series at The Local curated by Mike Amari/Chosen Family in partnership with Wave Farm’s WGXC featuring Hudson Valley artists performing original music.\n\n**About Fascinating Chimera Project:**\n\nIn 2019, the group released their debut The Fascinating Chimera Project, which combined dream pop and ambient original songs, plus their take on an Irish trad tune recorded on penny whistle in the middle of the woods in Forest Park, Queens.\n\nAfter a decade of playing in various groups around the city, the trio relocated to the Catskills. This shift toward a quieter life while reckoning with the world’s chaos and suffering shaped their 2025 LP Songs for the Moon.\n\nMusician Liam Singer described Songs for the Moon as “unhurried, dreamy piano folk-pop meets Bossa Nova, Laurel Canyon, Enya, and a hint of whimsical Penguin Cafe Orchestra-esque experimentalism, all build around Alex Daud’s unaffected vocals.”\n\n**About Local Waves:**\n\n\"*We need to think small. We need to think local. When all the music ever created is a swipe away on your phone, it's easy to miss the incredible original artists who are making and releasing music right here in the Hudson Valley. This series will serve as an expansion of the Local Waves radio show I co-created with WGXC (which plays all new, local music every Friday 8pm) to further highlight these acts with a free, monthly concert in a fantastic venue at The Local. I hope that folks will use this series as a way of discovering new artists, and getting to know their neighbors in the process.*\" - Mike Amari\n\n**This series is free, but you can support with a donation at the door. Bar and food available.**\n\nRSVP optional",
+      "lineup": [
+        "The Fascinating Chimera Project"
+      ],
+      "start": "19:30",
+      "support": "",
+      "title": "Local Waves: Fascinating Chimera Project",
+      "url": "https://dice.fm/event/xe86be-local-waves-fascinating-chimera-project-10th-feb-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-02-13",
+      "description": "Trombonist Charlie Halloran seems to be everywhere at once in New Orleans. A fixture of the Crescent City's traditional jazz and Frenchmen Street scene, Charlie's 60’s-style Caribbean lounge band, the Tropicales, entertain regularly at Zony Mash, The Spotted Cat and DBA. He’s recorded prolifically, appearing on Jon Cleary’s Grammy winning Go-Go Juice and followup Dynamite and Maria Muldaur’s Grammy nominated Don’t You Feel My Leg. Charlie has released 5 albums under his own name, and made countless records alongside the Squirrel Nut Zippers, John Boutte, Rickie Lee Jones, U2, Meschiya Lake and the Little Big Horns, the Panorama Jazz Band, The Shotgun Jazz Band, the Palmetto Bug Stompers, Pokey Lafarge, Luke Winslow King, Alex McMurray, you name it. Additionally, Charlie’s horn is in the background on plenty of episodes of NCIS New Orleans, Treme, and other films and television programs produced in New Orleans. Twice named a rising star in Downbeat Magazine and recognized as one of New Orleans’ top trombonists in Offbeat Magazine numerous times, Charlie performs regularly with Meschiya Lake and the Little Big Horns, the Palmetto Bug Stompers, the Panorama Jazz Band and the Shotgun Jazz Band. Still Charlie can often be found bringing up the rear over at the Palm Court Cafe, with Tuba Skinny, the Preservation Hall Allstars, and occasionally with Jon Cleary or Anders Osborne.\n\nCharlie and the Tropicales mixes up traditional New Orleans Jazz, 1950s R&B, and various styles of islands music including *beguine* from the French Caribbean, calypso from Trinidad, and some Venezuelan waltzes - all with an only-in-New Orleans twist.\n\nVIDEO\n\nBA Miale",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Mardi Gras Celebration: Charlie & the Tropicales",
+      "url": "https://dice.fm/event/3kq9pg-mardi-gras-celebration-charlie-the-tropicales-13th-feb-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-02-18",
+      "description": "Martha Spencer is a singer-songwriter, mountain musician and dancer from the Blue Ridge Mountains of Virginia. She grew up in the musical Spencer family and learned to play several instruments (guitar, fiddle, banjo, bass, dulcimer, mandolin) and flatfoot/clog at a young age. She performs and has recorded with various groups and has been involved with several roots music projects. She has played shows, festivals and led workshops across the US, Australia, UK, Canada, and Europe. Martha’s first solo album 2018 and latest release “Wonderland” in 2022 have been featured in articles in Rolling Stone Country, No Depression, Holler, Wide Open Country, Bluegrass Situation, Americana Highways, PopMatters and more. She also has been included in articles in the NY Times, Austin Chronicle and Billboard and was a part of the Fiddlin’ documentary movie.\n\nVIDEO https://www.youtube.com/watch?v=aiZOKED0QlI&t=9s",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Martha Spencer & Wonderland Country Band",
+      "url": "https://dice.fm/event/rye9vr-martha-spencer-wonderland-country-band-18th-feb-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-02-20",
+      "description": "What if the 70s vibes of the cult *Ethiopiques* series collided with Saharan desert rock and West African blues… BUT with no guitar to lead the melodic way?… a record release party for Molly Tigre!\n\nMolly Tigre has been described as “Ethiopian funk drinks a progressive jazz cocktail at Miles Davis’ 1970’s loft party.” A polyrhythmic stew that marries the rhythms and melodies of African music– especially the entrancing styles from Ethiopia and Mali- with a uniquely progressive and exploratory jazz sound. Featuring the compositions of Mitch Marcus and bassist Ezra Gale (Super Hi-Fi, Aphrodesia), the band also features saxophonist Chris Hiatt (Japonize Elephants), drummer Joe Abba, and percussionist Kolipe Camara.\n\nMolly Tigre began life in New York City in 2012, marrying the rhythms and melodies of West and East African music– especially the entrancing styles from Ethiopia and Mali- with a uniquely progressive and exploratory jazz sound. Featuring saxophonists/flutists Mitch Marcus and Chris Hiatt, drummer Joe Abba, bassist Ezra Gale and percussionists Mamoudou Konate Simbo and Baba Traore, the band's roots stretch from the New York City area to Burkina Faso and Mali, West Africa.\n\nTheir widely acclaimed self-titled first album was released in 2018, and the incendiary \"Live at Love, Velma\" (recorded in Ellenville, NY), in 2023 and the band's long-awaited studio follow-up, \"Snake Hips,\" arrives in January 2027 and features more of the band's hard-hitting polyrhythmic stew. Over 7 original songs and one arresting Jimi Hendrix cover (\"Manic Depression\"), the band's irresistible rhythmic interplay is augmented by flourishes like farfisa organ (\"KITT \"), vibraphone and trumpet (\"Dur-Dur\") and electric guitar (\"Snake Hips\"), making the album a garden of delights for body and mind.\n\nBA Miale",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "West Africa meets Ethio-Jazz: Molly Tigre - Album release party",
+      "url": "https://dice.fm/event/dkyqwv-west-africa-meets-ethio-jazz-molly-tigre-album-release-party-20th-feb-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-02-22",
+      "description": "Beginner/Intermediate Slack Key Guitar workshop with Sonny Lim\n\nCover guitar open tunings, including slack key for singing; learn at least one song and how to use the unique voicing that slack key offers in the traditional and contemporary style.\n\n**For guitar players of all skill levels, you must know the basics of guitar playing to benefit from this workshop.**\n\n**All attendees must know how to tune their own guitar.**\n\nSlack Key Guitarist, Lap Steel Guitarist, vocalist, songwriter, and producer Sonny Lim is a member of Hawaii's musical Lim Family, esteemed Hawaiian cultural practitioners and descendants of Hawai‘i Island royalty. Sonny was born and raised in the heart of paniolo (cowboy) country on Hawai‘i Island. He was originally inspired to play Slack Key by the legendary Gabby Pahinui. At age 12 Uncle Fred Punahoa, also teacher to renowned Led Kaapana, recognized Sonny’s talent and began instructing him. His professional career was launched as steel guitarist for the renowned Makaha Sons of Ni'ihau with the famous Iz as a leading member. Sonny has since become a respected solo artist, studio musician, and collaborator with leading Hawaiian performers. A multiple Nā Hōkū Award winner, he performed on several Grammy Award winning Hawaiian CDs including Slack Key Guitar Vol. 2 (Palm Records) – he was the first person to deliver a Grammy acceptance speech in his Native Hawaiian language -- and Masters of Hawaiian Slack Key Guitar, Vol 2 (DHC). https://www.sonnylim.com/\n\nhttps://www.sonnylim.com/\n\n\\--\n\n**Please bring your guitar.**\n\n**Workshop will be 75min and will start on time at 5pm**",
+      "lineup": [],
+      "start": "17:00",
+      "support": "",
+      "title": "Workshop: Hawaiian Slack Key Guitar with Sonny Lim - Beginner/Intermediate",
+      "url": "https://dice.fm/event/l8p9vb-workshop-hawaiian-slack-key-guitar-with-sonny-lim-beginnerintermediate-22nd-feb-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-02-22",
+      "description": "Beginner/Intermediate Slack Key ‘Ukulele Workshop with George Kahumoku Jr.\n\nThis workshop covers the basics of ‘ukulele open tunings and use of all frets on the ‘ukulele fretboard with an emphasis on finger picking, harmonics, and chord shapings in the key of C.\n\n**For all skill levels. Attendees must know how to tune their own ‘ukulele and must be able to play at least one song on the 'ukulele.**\n\nHawaiian Slack Key 'Ukulele Workshop with George Kahumoku, Jr. (Beginner)\n\nGeorge Kahumoku Jr., called Hawai’i’s Renaissance Man, is a master slack key guitarist, songwriter, artist and sculptor, storyteller, and farmer. With over 25 solo, collaboration, and compilation CDs to his name, George celebrates over 20 years of his famed weekly Slack Key Show on Maui, which produced 4 Grammy-winning CDs. In 2022, he was honored with a Nā Hōkū Lifetime Achievement Award, the “Aloha Is...” Award, and in 2024, was recognized in the inaugural class of the Maui Nui Hall of Fame.\n\nHe founded the Hawaiian Music Institute at University of Hawai‘i-Maui College to preserve the legacy of Hawaiian music and to prepare the next generation for careers in music. A renowned storyteller, George collaborated on the books A Hawaiian Life (Vols. 1 & 2) with long-time friend Paul Konwiser to capture his hilarious, entertaining on-stage stories. This project led to his film biography Seeds of Aloha. For over 20 years, George Kahumoku Jr.’s Annual Maui Slack Key Guitar and ‘Ukulele Workshop has led one of the great musical learning experiences in the Islands today, and embodies George's belief in sharing, celebrating, and perpetuating the unique music and culture that is Hawai‘i.\n\nwww.kahumoku.com, www.slackkey.com\n\n\\---\n\n**Please bring your 'ukelele.**\n\n**Workshop is 75min and will start on time at 6:30pm**",
+      "lineup": [],
+      "start": "18:30",
+      "support": "",
+      "title": "Workshop: Hawaiian Slack Key ‘Ukulele with George Kahumoku, Jr. - Beginner/Intermediate",
+      "url": "https://dice.fm/event/l8p9vr-workshop-hawaiian-slack-key-ukulele-with-george-kahumoku-jr-beginnerintermediate-22nd-feb-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-02-23",
+      "description": "Intermediate to advanced 'Ukelele workshop with Herb Ohta\n\nTaking ‘ukulele to the next level, this workshop will cover improvising, mastery of major scales and your fingerboard.\n\nHerb Ohta Jr. Praised by the Honolulu Star-Advertiser for “his own instrumental style and an impressive resume as a musician, songwriter, recording artist, and record producer”, master ‘ukulele performer Herb Ohta Jr. has established himself in the company of leading musicians who promote Hawaiian ‘ukulele in the international music landscape today. It is Herb’s goal to share the beauty of Hawai’i’s music, its culture, and the ‘ukulele to people all over the world. Son of legendary ‘ukulele artist Ohta-san, his first formal teacher, Herb learned his first ‘ukulele song at age three from his grandmother, who recognized his natural talent. Now a multiple award-winner, with 7 Nā Hōkū Awards (including Best ‘Ukulele) and 4 Hawai‘i Music Awards, he creates original compositions and unique arrangements of familiar tunes and makes each song breathtakingly fresh and distinctively his own. Herb’s favorite songs are ballads and all types of Hawaiian melodies that enhance the natural sound of the instrument. Herb’s style stands out for his “delicate yet precise musicianship” (Honolulu Star-Advertiser) and his graceful “nahenahe” quality (gentle, melodious, emotionally serene), reflecting the inspirations of ‘ukulele greats who came before him.\n\n“Herb Ohta Jr. is the undisputed master 'ukulele instrumentalist of his generation.”  \nHonolulu Star-Advertiser\n\nhttps://www.herbohtajr.com\n\n**Please note this is for musicians who have intermediate to advanced skills on the ukulele.**\n\n**Please bring your instrument.**\n\n**This workshop is 75min and will start promptly at 4pm**",
+      "lineup": [],
+      "start": "16:00",
+      "support": "",
+      "title": "Workshop: Hawaiian 'Ukelele with Herb Ohta Jr. - Intermediate to Advanced",
+      "url": "https://dice.fm/event/av8pl7-workshop-hawaiian-ukelele-with-herb-ohta-jr-intermediate-to-advanced-23rd-feb-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-02-23",
+      "description": "In concert Slack Key Guitar and Ukelele Masters: Four-time Grammy-winner, master slack key guitarist **GEORGE KAHUMOKU JR**., known as “Hawai‘i’s Renaissance Man”, is a multiple NaHōkū Hanohano (Hawaiian Grammy) Award winner, a vocalist, storyteller, songwriter & author, teacher, sculptor, farmer, and chef, and honored with a Hawai‘i Academy of Recording Arts 2022 Lifetime Achievement Award and named to the Maui Nui Hall of Fame in 2024.\n\nSlack Key Guitarist, Hawaiian Steel Guitarist, vocalist, songwriter, and producer, **SONNY LIM** developed his guitar & vocal styles performing with his famous Lim Family of the Big Island. He was also one of the early members ofthe renowned Makaha Sons of Ni‘ihau for whom he played lap steel guitar beginning at age 15. He performed on the first Grammy-winning CD in Hawaiian music, and has won multiple Na Hoku Awards on his solo CDs\n\n‘Ukulele virtuoso **HERB OHTA JR**’S natural talent, knowledge, technique, and sprightliness are unsurpassed. Herb’s versatility, sensitivity, and verve captivates and transports, leaving audiences feeling both joyful and serene.\n\nThese three Masters, featured regularly at Maui’s renowned “Slack Key Show” share the uniquely Hawaiian styles of slack key guitar and ‘ukulele, with origins in the early 19th century when the ‘ukulele and the guitar were introduced to Hawai‘i by Portuguese immigrants and Mexican vaqueros, respectively. Ever since, Hawaiians have made these instruments their own.\n\n**“*Virtuosic keepers of a cultural flame...* NY Times**\n\nSonny Lim and Herb Ohta Jr are regular guest artists on George Kahumoku’s renowned Masters of Hawaiian Slack Key Guitar® series on Maui, and his Grammy award-winning CDs. Together, these Masters share the delightful experience of kī-hō‘alu (slack key guitar) – the distinctly Hawaiian style of open tunings, ‘ukulele, and Hawaiian vocals.\n\n**GEORGE KAHUMOKU JR**., called Hawai’I’s Renaissance Man, is a master slack key guitarist, songwriter, artist and sculptor, storyteller, and farmer. With over 25 solo, collaboration, and compilation CDs to his name, George celebrates over 20 years of his famed weekly Slack Key Show on Maui, which produced 4 Grammy-winning CDs. In 2022, he was honored with a Nā Hōkū Lifetime Achievement Award, the “Aloha Is...” Award, and in 2024, was recognized in the inaugural class of the Maui Nui Hall of Fame.\n\nHe founded the Hawaiian Music Institute at University of Hawai‘i-Maui College to preserve the legacy of Hawaiian music and to prepare the next generation for careers in music. A renowned storyteller, George collaborated on the books A Hawaiian Life (Vols. 1 & 2) with long-time friend Paul Konwiser to capture his hilarious, entertaining on-stage stories. This project led to his film biography *Seeds of Aloha*. For over 20 years, George Kahumoku Jr.’s Annual Maui Slack Key Guitar and ‘Ukulele Workshop has led one of the great musical learning experiences in the Islands today, and embodies George's belief in sharing, celebrating, and perpetuating the unique music and culture that is Hawai‘i.\n\n**SONNY LIM** Slack Key Guitarist, Lap Steel Guitarist, vocalist, songwriter, and producer. A member of Hawaii's musical Lim Family, esteemed Hawaiian cultural practitioners and descendants of Hawai‘i Island royalty, Sonny was born and raised in the heart of paniolo (cowboy) country on Hawai‘i Island. He was originally inspired to play Slack Key by the legendary Gabby Pahinui. At age 12 his Uncle Fred Punahoa, also teacher to renowned Led Kaapana, recognized Sonny’s talent and began instructing him. His professional career was launched as steel guitarist for the renowned Makaha Sons of Ni'ihau with the famous Iz as a leading member. Sonny has since become a respected solo artist, studio musician, and collaborator with leading Hawaiian performers. A multiple Nā Hōkū Award winner, he performed on several Grammy Award winning Hawaiian CDs including Slack Key Guitar Vol. 2 (Palm Records) – he was the first person to deliver a Grammy acceptance speech in his Native Hawaiian language -- and Masters of Hawaiian Slack Key Guitar, Vol 2 (DHC). https://www.sonnylim.com/\n\n**HERB OHTA JR.** Praised by the Honolulu Star-Advertiser for “his own instrumental style and an impressive resume as a musician, songwriter, recording artist, and record producer”, master ‘ukulele performer Herb Ohta Jr. has established himself in the company of leading musicians who promote Hawaiian ‘ukulele in the international music landscape today. It is Herb’s goal to share the beauty of Hawai’i’s music, its culture, and the ‘ukulele to people all over the world. Son of legendary ‘ukulele artist Ohta-san, his first formal teacher, Herb learned his first ‘ukulele song at age three from his grandmother, who recognized his natural talent. Now a multiple award-winner, with 7 Nā Hōkū Awards (including Best ‘Ukulele) and 4 Hawai‘i Music Awards, he creates original compositions and unique arrangements of familiar tunes and makes each song breathtakingly fresh and distinctively his own. Herb’s favorite songs are ballads and all types of Hawaiian melodies that enhance the natural sound of the instrument. Herb’s style stands out for his “delicate yet precise musicianship” (Honolulu Star-Advertiser) and his graceful “nahenahe” quality (gentle, melodious, emotionally serene), reflecting the inspirations of ‘ukulele greats who came before him. https://www.herbohtajr.com",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Concert - Masters of Hawaiian Music: George Kahumoku Jr, Herb Ohta Jr, Sonny Lim",
+      "url": "https://dice.fm/event/6dy2mq-concert-masters-of-hawaiian-music-george-kahumoku-jr-herb-ohta-jr-sonny-lim-23rd-feb-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-03-05",
+      "description": "Jenny Scheinman’s latest album, *One Hundred Years Today*, reunites her superb, sensitively attuned ensemble. The seven-track collection was inspired by Scheinman’s grandmother, a Jewish Palestinian pianist who eloped with her violinist husband in the late 1920s. Together, they traveled across Europe, teaching and performing before the deteriorating political landscape forced them to flee to Brooklyn, where she taught piano for the rest of her life. After recently discovering a box of postcards sent to her grandmother by friends during those years, Scheinman drew parallels to the rise of fascism around the world in 2026. Adding further tactile inspiration to the project, she wrote most of the album on her grandmother’s piano, which was brought over from Palestine and passed down to her after her grandmother’s death.\n\nScheinman, voted Violinist of the Year in the 2026 DownBeat Critics Poll, has collaborated with a cohort of stunningly inventive musicians over a two decade career. In addition to the members of her all-star band on One Hundred Years Today, she’s played alongside the likes of Jason Moran, Brian Blade, Jeff Parker and Nels Cline. Her previous album, All Species Parade, was preceded by acclaimed recordings like Here on Earth, which collects songs written for the documentary Kannapolis: A Moving Portrait; The Littlest Prisoner, a trio outing with Frisell and Blade; and Parlour Game, a co-led collaboration with drummer Allison Miller. She has also toured and recorded with songwriting legends such as Lucinda Williams, Bruce Cockburn, Robbie Fulks, Rodney Crowell, Lou Reed, Ani DiFranco and Joni Mitchell. She is featured on the original cast recording of Anais Mitchell’s hit musical Hadestown and has written the scores for several feature films.\n\nJenny will be joined by her stellar band: Carmen Staaf - piano; Keith Ganz - guitar; Tony Scherr - bass; Kenny Wollesen - drums",
+      "lineup": [
+        "Jenny Scheinman"
+      ],
+      "start": "20:00",
+      "support": "",
+      "title": "Jazz Upstate: Jenny Scheinman's One Hundred Years Today - an album release party",
+      "url": "https://dice.fm/event/dkyqpo-jazz-upstate-jenny-scheinmans-one-hundred-years-today-an-album-release-party-5th-mar-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-03-10",
+      "description": "A free series at The Local curated by Mike Amari/Chosen Family in partnership with Wave Farm’s WGXC featuring Hudson Valley artists performing original music.\n\nAbout Local Waves:\n\n\"We need to think small. We need to think local. When all the music ever created is a swipe away on your phone, it's easy to miss the incredible original artists who are making and releasing music right here in the Hudson Valley. This series will serve as an expansion of the Local Waves radio show I co-created with WGXC (which plays all new, local music every Friday 8pm) to further highlight these acts with a free, monthly concert in a fantastic venue at The Local. I hope that folks will use this series as a way of discovering new artists, and getting to know their neighbors in the process.\" - Mike Amari\n\nThis series is free, but you can support with a donation at the door. Bar and food available.\n\nRSVP optional",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Local Waves: TBD",
+      "url": "https://dice.fm/event/6dy283-local-waves-tbd-10th-mar-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-03-13",
+      "description": "Denitia is an American singer-songwriter and producer who has gained wide recognition for her soulful, genre-blending evolution into indie-country and Americana. Denitia's beguiling voice and eloquent wordplay has been steadily bringing her recognition over the last decade and multiple projects including 2024’s Sunset Drive. She first gained prominence as half of the futuristic electro-soul/R&B duo Denitia and Sene, which earned millions of streams and built a dedicated indie following.\n\nDenitia has been embraced in Nashville where she has made multiple appearances at the Grand Ole Opry and been named one of CMT’s 2024 *Next Women of Country* and an artist to watch by the Nashville Scene. She was also a featured vocalist in *Dolly Parton’s Threads: My Songs in Symphony*.\n\nHer latest album *Texas Angel (2027)* produced by Brad Allen Williams (Brittany Howard, Brandy), finds Denitia digging into her musical and familial roots to produce an album of classic country with a contemporary edge.\n\nRaised outside Houston, Texas, her sound is uniquely shaped by a diverse childhood palette: her father introduced her to classic country (George Strait, Reba McEntire), her mother played classic soul (Al Green, The Temptations), and her grandmother loved Patsy Cline and Charley Pride. Self-taught on the piano and guitar, she performed in church choirs before moving to Nashville for college and then spending a decade in Brooklyn’s indie scene.\n\nCritics describe her modern sound as an \"alt-country ramble\"—blending classic country landscapes, pedal steel, and acoustic guitar with a feathery, wistful, and dreamy vocal delivery. Her atmospheric, narrative songwriting has been heavily featured in television and film, including spots on FX's Better Things, Netflix's Dear White People, Apple TV+'s Shrinking, and Amazon's The Terminal List.\n\nVIDEO: https://www.youtube.com/watch?v=ehjea8XhxOA",
+      "lineup": [
+        "Denitia"
+      ],
+      "start": "20:00",
+      "support": "",
+      "title": "Denitia Texas Angel Tour 2027",
+      "url": "https://dice.fm/event/k679l8-denitia-texas-angel-tour-2027-13th-mar-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-03-18",
+      "description": "For most of the last decade, pianist and composer Aaron Parks has been building a world with Little Big. The band weaves together threads from jazz, rock, electronic textures, and folkloric traditions into a language of its own. Its name comes from John Crowley's fantasy novel Little, Big, whose refrain is that the further in you go, the bigger it gets. The music works the same way. Tunes that seem simple on the surface open into something vast once you step inside them.\n\nOn Little Big IV (Blue Note, 2027), that world opens wider than ever. After the focused, distilled sound of the band's previous album, Parks lets in a whole new range of harmonic color, with melodies that turn and shift like the view through a kaleidoscope. But the purpose remains: this is music meant to draw listeners out of distraction and back into their bodies, their emotions, and the room they're sharing with everyone else.\n\nThe band is Aaron Parks : Piano/keys; Vicente Archer: Bass; Jongkuk Kim: Drums; Greg Tuohey: Guitar\n\nTheir latest album *Little Big IV* will be out on Blue Note in 2027\n\n\"*I love this band. I was sleeping on them but not anymore*.\" — Brad Mehldau",
+      "lineup": [
+        "Aaron Parks Little Big"
+      ],
+      "start": "19:00",
+      "support": "",
+      "title": "Jazz Upstate: Aaron Parks Little Big",
+      "url": "https://dice.fm/event/8v3kkw-jazz-upstate-aaron-parks-little-big-18th-mar-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-03-21",
+      "description": "Mary Ocher makes a rare appearance in the Hudson Valley as part of her upcoming North American tour, presenting her new piano album \"Weimar\", her most intimate record yet. The album draws on early 20th-century minimalism, chamber pop, and contemporary classical influences. Its title alludes to our current era, evoking the fall of the Weimar Republic a century ago and the shadow of fascism that rose in its wake.\n\nBorn in Moscow to Jewish-Ukrainian parents and raised in Tel Aviv, she learned from a very young age that questioning authority came at a hefty price.\n\nAt 20, after refusing the military draft, she left for Berlin, where she became a central underground figure, known for her uncompromising politics and critical writing on nationalism and war, influenced by her background and an interest in history and debate.\n\nFollowing extensive international touring across four continents, collaborations with Mogwai, King Khan, and Felix Kubin, and a recent German Record Critics' Award, The album arrives at a pivotal moment; with nationalism, censorship, and cultural fragmentation on the rise, Ocher's examination of identity, fear, and belonging becomes an invitation to reconsider how we live together, and what kind of society we want to build.\n\n“Ocher is a multi-hyphenate outsider artist who wraps sharp geopolitical reflections in peerless avant-pop packaging” - Bandcamp\n\n\"Weimar is compelling in its starkness” - The Guardian\n\n\"Drawing parallels between our present day and the early 20th century rise of racism, Weimar eschews Ocher’s usual maximalism, revealing a starker kind of drama.” - The Wire\n\n\"Ocher is a striking presence\" - PopMatters\n\nVIDEO:  \nhttps://www.youtube.com/watch?v=yZbadHcy85g\n\nPhoto by Kasia Sekula",
+      "lineup": [
+        "Mary Ocher"
+      ],
+      "start": "17:00",
+      "support": "",
+      "title": "Weimar: Mary Ocher",
+      "url": "https://dice.fm/event/783aqv-weimar-mary-ocher-21st-mar-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-04-07",
+      "description": "Nik Bärtsch's Ronin returns to The Local!\n\nSwiss pianist-composer Nik Bärtsch has been fusing electronica and minimalism with soul, jazz, funk, Japanese ritual and new classical music with his ensemble Ronin since 2001.\n\nThe zen-funk quartet is Nik Bärtsch (piano), Kaspar Rast (drums), Jeremias Keller (Bass) and Sha (reeds). Bärtsch says “Our music is somewhere between jazz and modern composition, progressive pop, ritual music, groove music in general.\"\n\nNik, born in Zurich in 1971, is an internationally renowned pianist, composer, producer and founder of the label Ronin Rhythm Records, the Zurich music club EXIL and the indie classical festival Currents Zurich. He records exclusively for ECM records, the internationally renowned German jazz and classical label and his own label and has performed in over 50 countries in clubs, venues and festivals like the Big Ears Festival in Knoxville; San Francisco, London, Berlin, Shanghai and Cape Town Jazz Festivals. His compositions are played by renowned ensembles like The Bang On A Can Ensemble New York, The Third Coast Percussion Group Chicago, The RIAS chamber choir Berlin and the Zurich Chamber Orchestra. And he performed with music legend Laurie Anderson in the UK and Germany at classical music festivals.\n\nRonin's recordings include the ECM albums Stoa (2006), Holon (2008), Llyrìa (2010), Ronin Live (2012), Awase (2018) and Spin (2024).\n\nMy favorite set from the entire four-day event (Big Ears Festival 2024) – and probably one of my top shows ever – came Thursday evening with Nik Bärtsch’s Ronin – SPIN MAGAZINE\n\nBeer, wine, sake, food, snacks, food, refreshments are available\n\nIf you require ADA access, please let us know 24 hours in advance by emailing: thelocalsaugerties@gmail.com or call us to coordinate 845-247-5078\n\n\\--- FAQ on tickets, seating, students, photography/video, parking, ADA and more can be found at TheLocalSaugerties.com",
+      "lineup": [
+        "Nik Bärtsch"
+      ],
+      "start": "19:00",
+      "support": "",
+      "title": "Nik Bärtsch & Ronin",
+      "url": "https://dice.fm/event/oemp2y-nik-brtsch-ronin-7th-apr-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-04-09",
+      "description": "We Belong, is the eighth studio album from Sinkane, a band led by multi-instrumentalist Ahmed Gallab. And like much of Sinkane’s previous releases, it resists genre. It’s pop. It’s funk. It’s electronic. It blends the gritty punk newness of a 70s and 80s New York with the steady, foundational soul of the rhythms of his native Sudan. Though We Belong comes deep into the catalog of a long career, it also resists stagnation. It moves and travels—through words and eras, through emotion and healing. Gallab calls this album his “love letter to Black music,” and each track pulses with the energy of different eras and forms: the gospel-soaked “Everything Is Everything,” the dreamy, Quiet Storm-influenced Afro-beats of “Rise Above,” the 70s-funk of “We Belong” and its Sly Stone influence, the Stevie Wonder-edged “Another Day”—they tell a story about Black music and Black people.  \n  \nThe album itself also reveals Gallab’s desire to create a work that not only reflected a community, but was made by one, too. We Belong assembles this community, makes it visible, to anyone willing to see, to hear, to feel. Gallab and Amanda Khiri, co-lyricist on most of the songs, passed notes across the digital divide. Audre Lorde, Toni Morrison, Ismael Reed, scraps of poetry. The pair turned these late-night ideas into fully realized compositions. Casey Benjamin, a multi-instrumentalist who has worked with jazz pianist Robert Glasper, left his touch on several tracks. Jazz trumpeter Kenyatta Beasley soared across three songs. Soul singer Bilal lent his voice. Rising artists like vocalists Ifedayo Gatling, of the Harlem Gospel Travelers, Tru Osbourne, Hollie Cook, and STOUT, joined this community as well.",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Sinkane: Pop, Punk, Funk and Sudan",
+      "url": "https://dice.fm/event/m2xvkl-sinkane-pop-punk-funk-and-sudan-9th-apr-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-04-10",
+      "description": "Alexis P. Suter is an American blues and soul singer-songwriter with a voice ranging from pained passion to explosive and soul bearing. Raised in Brooklyn, NY by a musically gifted family, Alexis was infused with the passion and belief that music is should be an emotional and spiritual experience. She and her backing band have released six albums to date. The Alexis P. Suter Band, a powerful and unique six-piece ensemble, artfully blends the lines between Blues, Soul and Rock music. The band burst on to the music scene with regular performances at Levon Helm’s legendary Midnight Rambles in Woodstock, NY and she and her band opened for Levon nearly 100 times.\n\nAlexis is a three-time Blues Music Award nominee including the ‘Koko Taylor’ and ‘Best Soul Blues Female Artist’ award categories. Alexis and her core band, fellow Brooklyn natives Jimmy Bennett (guitar), Peter Bennett (bass) and Vicki Bell, (producer, vocals and percussion) have been making music together for almost three decades.\n\n*This event was rescheduled from September 2026.*\n\n*\"Have you seen Alexis in action yet? If you haven't, you have been depriving yourself of one of the most powerful voices, dominating stage presences and engaging music happenings that fall under our beloved 'blues umbrella.\"* - Guy Powell, Big City Rhythm & Blues Magazine\n\n**VIDEO: https://youtu.be/ytDERK1EGgI?si=SsEQNdFe0aET59Xv**\n\nBeer, wine, sake, food, snacks, refreshments are available\n\nIf you require ADA access, please let us know 24 hours in advance by emailing: thelocalsaugerties@gmail.com\n\n\\--- FAQ on tickets, seating, students, photography/video, parking, ADA and more can be found at TheLocalSaugerties.com",
+      "lineup": [
+        "Alexis P. Suter"
+      ],
+      "start": "20:00",
+      "support": "",
+      "title": "The Blues: Alexis P. Suter Band",
+      "url": "https://dice.fm/event/dkpgwq-the-blues-alexis-p-suter-band-10th-apr-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-04-11",
+      "description": "The sonically adventurous House of Waters brings together elements of West-African, jazz, psychedelic, and indie music allowing ideas to emerge, dissolve, and transform in real time.\n\n“A sight to behold.” Time Out NY\n\n“A rare and beautiful gem.” -All About Jazz\n\n**Max ZT** has been called the \"Jimi Hendrix of the Hammered Dulcimer\" (NPR). Max is an innovator of an instrument rarely heard in contemporary music. With roots in Irish folk music, Max studied in Senegal, where he trained with the Cissoko Griot family, and India, where he studied under the santoor master Pandit Shivkumar Sharma. His unorthodox playing style has been a pioneering force in revolutionizing dulcimer techniques.\n\n**Moto Fukushima** is a recognized master of the six-string bass. With a background in jazz improvisation, Western classical music and the music of South America, Moto's playing is a combination of finesse, subtlety, and power that leaves audiences “slack-jawed in awe.” (Jazz Wise).\n\nThey will be joined by Franco Pinna on percussion.\n\nNominated for a Grammy in 2024 for the Best Contemporary Instrumental album, House of Waters is at the forefront of musical innovation. Having shared the stage with influential musicians including Pandit Ravi Shankar, Victor Wooten, Tinariwen, Snarky Puppy, Karsh Kale, and more: “House of Waters is a band that is bending the very fabric of the musical universe as we know it.” (Onstage Review)\n\nTheir new album **On Becoming** on GroundUp Music (the record label founded by Michael League of Snarky Puppy) features Max ZT and Moto Fukushima joined by drummer Antonio Sanchez, guitarist Mike Stern and vocalist Priya Darshini.\n\nOne of the most unique groups you will ever come across . . . I can only describe their sound as being a sound which one has longed to hear without truly realising it.” (The Bubble)\n\nVIDEO: https://youtu.be/CW342aOklTg?si=Uwly3NTIhdtJl5m_",
+      "lineup": [
+        "House of Waters"
+      ],
+      "start": "17:00",
+      "support": "",
+      "title": "House of Waters",
+      "url": "https://dice.fm/event/g5vao2-house-of-waters-11th-apr-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-04-17",
+      "description": "NYC-based, award winning drummer/composer/educator Allison Miller engages her deep roots in improvisation as a vehicle to explore all music. Described by Paste magazine as a “Modern Jazz Icon in the Making,” Miller has released six albums with her long time band, BOOM TIC BOOM. Their current release, Get Some Good Dreams, is her most thrilling, immersive and ambitious release yet.\n\nThe music composed for this album stands apart as a major creative breakthrough for the drummer. Written during the most trying period of her life, Get Some Good Dreams, finds her turning personal and societal upheaval into music that engages and, more importantly, heals. Miller explains, “This music is hard-hitting but also very tender and vulnerable at times. The true message of this music is that through all that pain, I’ve acknowledged it and I’m searching for the good. And I’m willing to do the work to find the good, to be the good, and actually grieve instead of continuing to run from my grief.” The music ranges from feisty, angular post-bop to melodic, ethereal delights and intrepid free improvisation.\n\nDeparting from previous BOOM TIC BOOM efforts, it elevates a trumpet-and-alto frontline of real bop-rooted firepower, and it manages to feel flowing and grooving even when it’s deeply cerebral. Joining Miller are some of the finest players and improvisers of their respective generations.\n\nBOOM TIC BOOM is Caroline Davis - alto, Jason Palmer - trumpet, Shamie Royston - piano, and Aidan Taylor- bass.\n\n“Miller…a player of extraordinary power and imagination.” - The New York Times “\n\n“...Miller's craftiness as a percussionist is met by her ingenuity as a composer and group conceptualist.” -The New Yorker.",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Jazz Upstate: Allison Miller's Boom Tic Boom - Album release party",
+      "url": "https://dice.fm/event/7d9kvb-jazz-upstate-allison-millers-boom-tic-boom-album-release-party-17th-apr-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-04-23",
+      "description": "Marc Ribot was born in Newark, NJ in 1954. As a teen, he played guitar in various garage bands while studying with his mentor, Haitian classical guitarist and composer Frantz Casseus. After moving to New York City in 1978, Ribot was a member of the soul/punk Realtones, and from 1984 - 1989, of John Lurie's Lounge Lizards. Between 1979 and 1985, Ribot also worked as a side musician with Brother Jack McDuff, Wilson Pickett, Carla Thomas, Rufus Thomas, Chuck Berry, and many others.\n\nRolling Stone points out that “Guitarist Marc Ribot helped Tom Waits refine a new, weird Americana on 1985's “Rain Dogs”, and since then he's become the go-to guitar guy for all kinds of roots-music adventurers: Robert Plant and Alison Krauss, Elvis Costello, John Mellencamp.” Additional recording credits include Soloman Burke, Neko Case, Diana Krall, Beth Orton, Marianne Faithful, Arto Lindsay, Caetano Veloso, Laurie Anderson, Susana Baca, McCoy Tyner, The Jazz Passengers, Medeski, Martin & Wood, Cibo Matto, Jamaaladeen Tacuma, James Carter, Vinicio Capposella (Italy), Auktyon (Russia), Vinicius Cantuaria, Sierra Maestra (Cuba), Alain Bashung (France), Marisa Monte, Allen Ginsburg, Madeleine Peyroux, Sam Phillips, and more recently Laurie Anderson, Joe Henry, Allen Toussaint, Norah Jones, Akiko Yano, The Black Keys, Jeff Bridges, Jolie Holland, Elton John/Leon Russell, Ceu and many others. Ribot frequently collaborates with producer T Bone Burnett, most notably on Alison Krauss and Robert Plant's Grammy Award winning \"Raising Sand\" and regularly works with composer John Zorn.Marc has released over 25 albums under his own name over a 40-year career, exploring everything from the pioneering jazz of Albert Ayler with his group “Spiritual Unity” (Pi Recordings), to the Cuban son of Arsenio Rodríguez with two critically acclaimed releases on Atlantic Records under “Marc Ribot Y Los Cubanos Postizos”. His avant power trio/post-rock band, Marc Ribot’s Ceramic Dog, continues the lineage of his earlier experimental no-wave/punk/noise groups Rootless Cosmopolitans. Ribot’s post-rock/noise trio Ceramic Dog, and “Songs of Resistance 1942-2018” (featuring guest vocalists Tom Waits, Steve Earle, Meshell Ndegeocello and more on Anti- Records) voicing anger and outrage during turbulent times.\n\n\"a deceptively articulate artist who uses inarticulateness as an expressive device\" NY Times\n\nWatch Marc on KEXP  \nhttps://www.youtube.com/watch?v=tD24LoF5ID8",
+      "lineup": [
+        "Marc Ribot"
+      ],
+      "start": "20:00",
+      "support": "",
+      "title": "Guitar Master Marc Ribot",
+      "url": "https://dice.fm/event/g5vvn2-guitar-master-marc-ribot-23rd-apr-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-04-25",
+      "description": "Founded in 2014, Country Gongbang is South Korea’s first and only bluegrass band, blending the traditions of American bluegrass with Korean musical influences and original songwriting. Performing in both English and Korean, the quintet has become a global representative of Korean bluegrass, creating a sound that bridges cultures while remaining deeply rooted in the genre.\n\nRecognized by the International Bluegrass Music Association (IBMA) with an International Band Performance Grant, Country Gongbang has earned international acclaim for its artistry and groundbreaking work. Their landmark U.S. tour included a historic debut at the Grand Ole Opry in Nashville, making them the first Korean band ever to perform on the legendary stage. The band was also nominated for the IBMA Momentum Awards for Band of the Year and Vocalist of the Year, further cementing their place in the global bluegrass community.\n\nThrough dynamic performances, exceptional musicianship, and heartfelt storytelling, Country Gongbang continues to introduce audiences around the world to a fresh and distinctive vision of bluegrass.\n\nThe band features Yebin Kim (mandolin, lead vocals), Hyunho Jang (banjo), Jongsu Yoon (fiddle), Sunjae Won (guitar), and Keeha Song (bass).\n\nWATCH  \nhttps://www.youtube.com/watch?v=L7-TgDdanow&t=1s\n\n“South Korea’s Country Gongbang demonstrates that the basics of bluegrass aren’t limited exclusively to the realms of the western world.” — Bluegrass Today",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Korean Bluegrass: Country Gongbang",
+      "url": "https://dice.fm/event/532b6w-korean-bluegrass-country-gongbang-25th-apr-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
+      "day": "2027-05-08",
+      "description": "With roots in Woodstock, New York, and Athens, Greece, singer-songwriter Layla moves freely between genres, drawing inspiration from the folk and rock traditions of her hometown and the mysticism and tonalities of traditional Greek music. With a foundation in classical music and a degree from The School for Jazz and Contemporary Music at The New School, she shapes these varied influences into a distinctive and powerful blend of alternative folk, Americana, and jazz. Layla has performed at renowned venues and festivals, both international and domestic, including the Bern International Jazz Festival, Levon Helm Studios, Mercury Lounge, and The Bearsville Theater. Her debut project released this year was co-produced by GRAMMY-winning vocalist Catherine Russell and acclaimed guitarist Gerry Leonard, known for his work with David Bowie and Suzanne Vega.",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Layla",
+      "url": "https://dice.fm/event/aabgqv-layla-8th-may-the-local-saugerties-tickets",
+      "venue": "the-local"
+    }
+  ],
+  "tubbys": [
+    {
+      "day": "2026-12-08",
+      "description": "TICKETS DOORS 7 / MUSIC 8 “Sometimes life gets so dark, it starts to feel like a bad trip,” at least that’s how Lily Seabird reflects on the seasons that led to the making of her new record, Lightspheres on Their Way. Seabird’s third record in as many years for Lame-O Records deals in mortality and reverence for the innately human, piecing her troubadour-ish folk to a grungy rock sentimentality. Though born from a period of reckoning and renewal, Seabird orients Lightspheres on Their Way around a holistic realism that buoys the spirit, with loose, earthy arrangements that meet intensity and depth with both twangy spaciousness and searing drive.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "LILY SEABIRD + ELIZA NIEMI",
+      "url": "https://www.tubbyskingston.com/calendar/lily-seabird-eliza-niemi",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2026-12-09",
+      "description": "TICKETS DOORS 7 / MUSIC 8 BCMC ’s groove-based understanding/space-based alignment of purpose is two-headed (four-handed) intuition in music, aurally forming whenever playing, composing, improvising, or all the above. Cooper Crain (Bitchin Bajas) on organ & synth and Bill MacKay on guitar. Gift Horse : Now a trio, guitarist Ryley Walker joins electronic experimentalists Matthew Hord and Jonathan Schenke for an album that re-contextualizes and expands the group’s early sound. The dusted digital beat framework and expansive FM tones remain, now reinforced by a deep dive into self-sampling and Walker’s intricate guitar work immersed within the sine waves",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "BCMC + GIFT HORSE",
+      "url": "https://www.tubbyskingston.com/calendar/bcmc",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2026-12-11",
+      "description": "TICKETS DOORS 7 / MUSIC 8 MANAS Tashi Dorji: guitar Thom Nguyen: drums Che Chen: guitar, percussion, homemade instruments Formed in 2012 in Asheville, NC by guitarist Tashi Dorji and drummer Thom Nguyen. The intensity of their live shows, characterized by Dorji’s angular guitar preparations and Nguyen’s multi-limbed maelstroms exploding outwards in parallel, immediately caught the ear of the underground. Originally from Bhutan, where he absorbed American and UK hard rock and heavy metal via bootleg cassettes while surrounded by a family full of folk musicians, Dorji arrived stateside for college and immersed himself in Asheville’s DIY punk scene and formative listening sessions with records by Albert Ayler, John Coltrane and Derek Bailey. It was there that he met Nguyen, a Vietnamese-Mississippian transplant who had been playing in local free rock outfits Nest Egg and Mendocino. The two hit the ground running, funneling their love of grindcore, black metal, free jazz, noise and other extreme sonics, and burgeoning anarchist/mutual-aid politics into their newfound freedom in improvisation. Relentless woodshedding and touring on both sides of the Atlantic has long since solidified their reputation as an undeniable live act, and their post-hardcore take on improvised music has found them space on bills and collabs with Nepali grindcore band Chepang, heavy music headliners SUMAC and Godspeed You! Black Emperor, and free improv musicians like Joe McPhee, Susie Ibarra, Zoh Amba, Audrey Chen and countless others. Multi-instrumentalist Che Chen (of 75 Dollar Bill) has been a longtime friend of the band and frequent collaborator over the years, and now joins MANAS as second guitarist/aux percussionist. His guitar can be foil or twin to Dorji’s own, while his battery of small percussion and homemade instruments is able to refract Nguyen's multi-directional rhythms, or create wholly other textures.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "MANAS + M WING",
+      "url": "https://www.tubbyskingston.com/calendar/manas",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2026-12-12",
+      "description": "This show is sold out DOORS 7 / MUSIC 8",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "TAPERS CHOICE",
+      "url": "https://www.tubbyskingston.com/calendar/tapers-choice-1",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2026-12-15",
+      "description": "TICKETS DOORS 7 / MUSIC 8 Noele Flowers : is a Germantown-based singer-songwriter and producer who is thrilled to have released their first album, \"Historically Close Friends,\" this year. Come for: love songs about friendship, alt country and soft rock, humor, and sincerity Jesse in Grey: Hudson Valley based multi-instrumentalist and songwriter Jesse in Grey stewards the curious space between two nodes. His songs bridge the seemingly disconnected worlds of science & magic, heaven & earth, the poetic & the mundane",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "NOELE FLOWERS + JESSE IN GREY",
+      "url": "https://www.tubbyskingston.com/calendar/noele-flowers-jesse-in-grey",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2026-12-18",
+      "description": "",
+      "lineup": [],
+      "start": "15:00",
+      "support": "",
+      "title": "SPIRAL EDITIONS ZINE FAIR! + DREAMHOUSE RELEASE",
+      "url": "https://www.tubbyskingston.com/calendar/spiral-editions-zine-fair-dreamhouse-release",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2026-12-19",
+      "description": "THIS SHOW IS SOLD OUT DOORS 7 / MUSIC 8 Spencer Zahn , Zach Tenorio & Ray Belli interpret Vince Guaraldi's A Charlie Brown Christmas. Come vibe for the holiday",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Spencer Zahn presents Vince Guaraldi's A Charlie Brown Christmas",
+      "url": "https://www.tubbyskingston.com/calendar/spencer-zahn-presents-vince-guaraldis-a-charlie-brown-christmas",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2026-12-20",
+      "description": "HOLIDAY BREAK",
+      "lineup": [],
+      "start": "03:00",
+      "support": "",
+      "title": "CLOSED",
+      "url": "https://www.tubbyskingston.com/calendar/f493h3erwkzpghts2khxjgxkpxlcdt",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2026-12-29",
+      "description": "TICKETS Back Room DJs B2B: Photay and Sam O.B.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "BACKROOM DJ NIGHT: PHOTAY + SAM O.B.",
+      "url": "https://www.tubbyskingston.com/calendar/backroom-dj-night-photay-sam-ob",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2026-12-30",
+      "description": "",
+      "lineup": [],
+      "start": "16:00",
+      "support": "",
+      "title": "BEL & STEPHEN BIRTHDAY DJ EXTRAVAGANZA (FREE)",
+      "url": "https://www.tubbyskingston.com/calendar/bel-amp-stephen-birthday-dj-extravaganza-free",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2026-12-31",
+      "description": "TICKETS DOORS 7 Join us tonight as Velvet Underground tribute act LOADED (from Deep Thoughts // Owsley's Owls) play two sets of VU, including rarities and live-only cuts…. Plus a little solo Lou. Skronky jams, great vocals and harmonies, Andy Warhol projections… the whole 9 yards! Doors 7 Set 1 8:30 Set 2 11:00 SPECIAL GUEST DJ: STEVE SHELLEY Shots at midnight!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Velvet Underground New Year's Eve with LOADED",
+      "url": "https://www.tubbyskingston.com/calendar/velvet-underground-new-years-eve-with-loaded",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-01-07",
+      "description": "DOORS 7 / MUSIC 8 M0NOGAMY is a project comprised of NY-based songwriter Storey Littleton, and Dublin-based songwriter Livia Reiner featuring Matthew Danger Lippman on guitar. In 2023, after years of playing together with their solo projects, Livia and Storey began co-writing songs and founded M0NOGAMY. Their songs are simple, meandering, layered, and eerie- observing the world with a skeptical eye and a beating heart. Elsa is from Atlanta. She began writing and recording during the Covid-19 Pandemic, while she was hunkered down in her dorm room at Bard College. Her major influences include Vic Chesnutt, The Lemon Twigs, the Velvet Underground, and her parents -- delinquent members of the Athens, GA alternative music scene -- She really, really loves The Beatles, too. Of course. Here Jenny: a young local band who just won Assembly’s battle of the bands, first EP “She’s a Lab” came out this summer",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "M0NOGAMY + ELSA JOINER + HERE JENNY",
+      "url": "https://www.tubbyskingston.com/calendar/m0nogamy-elsa-joiner-here-jenny",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-01-08",
+      "description": "TICKETS DOORS 7 / MUSIC 8 TV SLEEP Spontaneous and eclectic, TV SLEEP blend a variety of influences across post punk, hardcore, noise, and improv sensibilities. Longtime friends through the Hudson Valley music scene, TV Sleep came together out of a shared love for dissonant and driving music, with the goal of creating an amorphous sonic atmosphere. Bruise Bath “Philadelphia’s Bruise Bath make heavy rock music in a catch-all sense, but tune to a brutal earnestness that abandons any pidgeon-holing genre platitudes…“This year I will finally be myself / What have I done to my beautiful body?” Krone laments on “Blood on My Tongue,” a line part of a poem up for personal interpretation. It’s a sober first taste of the Bruise Bath’s best record yet.” – Post-Trash (Pat Pilch) Spain \"Unhinged, needling, vicious screamo that somehow leaves a surprising amount of room for slower passages, mostly so it can build something properly horrible before drilling back into your skull like that scene in the legendary Pi movie. Then it loosens its grip for a second, gives you some air, and goes straight back into the spasms and all that raw nerve damage that fierce 90s and 00s screamo was built on.\" -Karol Kamiński, idioteq.com",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "SPAIN + TV SLEEP + BRUISE BATH",
+      "url": "https://www.tubbyskingston.com/calendar/spain-tv-sleep-bruise-bath",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-01-09",
+      "description": "TICKETS DOORS 7 / MUSIC 8 The New York Review of C0cksucking (Michael Foster & Richard Kamerman duo) are also something to look forward to. I'd go so far as to say that experiencing their work live around a decade ago was truly pivotal for me in terms of opening up my expectations and allowing a strong degree of surreality (okay, let's just call it what it is: queerness) into my broader listening perspective and I've not been the same since. Bill Nace (guitar and taishogoto) has been active in the experimental and free-improv scene since the mid-00s. Maybe best known as one half of Body/Head, the majority of Bill’s album credits are collaborative, with players including Paul Flaherty, Thurston Moore, Chris Corsano, Evan Parker, Samara Lubelski, Joe McPhee, Sakina Abdou, and Steve Baczkowski, many of which have seen release on his own Open Mouth label. He's also recorded for Drag City, Ecstatic Peace!, Otoroku, and Three Lobed. Samara Lubelski is a violinist, guitarist/bassist, vocalist, and composer. She has been a member of numerous bands, including Of a Mesh, Metabolismus, Salmon Skin, the Sonora Pine, Hall of Fame, the Tower Recordings, MV & EE and the Bummer Road, and Chelsea Light Moving. Since 2003, she has released thirteen solo albums as well as several collaborations with Nace, Marcia Bassett, and Thurston Moore. PST = (Plump, Sargent, Turco) Cory Plump (Winged Wheel, Spray Paint) and Chris Turco (Wilde Vier, Oswego, Kukim) co-founded Rider/Horse over the pandemic and while both have moved on to other projects, they are reuniting for this occasion and bringing guitarist-composer Matt Sargent into the fold. Look out.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "CLIFFORD TURNS 50 with SAMARA LUBELSKI / BILL NACE (DUO) and PST Trio (Plump / Sargent / Turco)",
+      "url": "https://www.tubbyskingston.com/calendar/clifford-turns-50-with-samara-lubelski-bill-nace-duo-and-pst-trio-plump-sargent-turco",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-01-13",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "DAVE SCANLON + MICHAEL BEHARIE + NICHOLAS MERZ",
+      "url": "https://www.tubbyskingston.com/calendar/dave-scanlon",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-01-14",
+      "description": "TICKETS DOORS 7 / MUSIC 8 Back in 2008, Chicha Libre launched the first psychedelic cumbia and chicha wave in North America with its debut album Sonido Amazonico (Barbès Records). After a long break, the band has been back on the road. with a flurry of live dates in Mexico, Europe, Peru, the US and Canada as well as live and studio collaborations with friends new and old - From Los Mirlos, to Jovanotti and Los Bitchos. With members from Venezuela, Puerto Rico, the US, France and Mexico, the band's music is more cosmopolitan than ever but still just as tropical and psychedelic. A new album is due out in the summer of 2027",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "CUMBIA NIGHT: CHICHA LIBRE",
+      "url": "https://www.tubbyskingston.com/calendar/cumbia-night-chicha-libre-1",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-01-15",
+      "description": "TICKETS DOORS 7 / MUSIC 8 Caithlin De Marrais Rainer Maria’s Caithlin De Marrais will perform songs from her forthcoming album VOWES (Skeletal Lightning, March 2027), backed by a full band including David Nuss (No-Neck Blues Band / Sabbath Assembly) on drums, Dave Esterman (Holotypes) on bass, and Kaia F (Rainer Maria) on guitar. Holotypes The Philadelphia quintet blends progressive post-hardcore, angular guitars, and melodic ambition into a restless examination of modern disillusionment. Datachoir Datachoir's Cathy Begien and Summer Mastous are joined by their new purveyors of rhythm: Kaia Fischer (bass) and Sofia Peeters (drums). Together, the group brings you their sonic explorations in shoegaze laced with crashing waves and punk sounds.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "CAITHLIN DE MARRAIS + HOLOTYPES + DATACHOIR",
+      "url": "https://www.tubbyskingston.com/calendar/datachoir-caithlin-de-marrais-holotypes",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-01-16",
+      "description": "TICKETS DOORS 7 / MUSIC 8 Hailing from Lomé, Togo, Dogo du Togo & The Alagaa Beat Band fuse traditional Togolese rhythms, hypnotic Vodún melodies, psychedelic rock, and Afrobeat into a sound Dogo calls the “Alagaa Beat,” meaning “trance” in Ewe. Led by singer and guitarist Massama Dogo, whose musical journey took him from the streets of Lomé to Washington, DC, where he founded the Afro-pop band Elikeh, the group draws deeply from Togo’s musical traditions, including the pentatonic scales and ritual rhythms of Vodún culture. Dogo returned to his roots in 2017, reconnecting with musicians he grew up playing alongside and eventually assembling the Alagaa Beat Band for their 2024 album Avoudé.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "DOGO DU TOGO AND THE ALAGAA BEAT BAND",
+      "url": "https://www.tubbyskingston.com/calendar/dogo-du-togo-and-the-alagaa-beat-band",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-01-22",
+      "description": "TICKETS DOORS 7 / MUSIC 8 An evening of Darkwave, Goth, Post-punk, Electronic music with... ANCIENT MY ENEMY (Woodstock NY) - Dark Psych/Post Punk/Darkwave Ancient My Enemy features Ti-Ti (vocals), Tommy Grenas (guitar/bass) and Scott Harris (percussion/keys/programming). The band draws on influences such as Killing Joke, Bow Wow Wow, Alien Sex Fiend, Siouxsie and the Banshees and Christian Death. With a sound of their own, driven by pounding electronic primal beats, ethereal guitars, driving fuzz bass, new wave/blitz club period-sounding synths and the magic of Ti-Ti's vocal stylings. ICEBLYNK (Queens NY) - Dreampop with a Y Iceblynk was formed in the Summer of 2019 by guitarist Martin Newman, vocalist Andrea Lynn and bassist James Newman. Rachel Fischer (of Phantom Wave) later joined on drums in 2024. Their sound is described as ethereal dreampop and shoegaze, with Andrea Lynn’s distinctive, elfin vocals layered over swirling guitars, post‑punk rhythms, and atmospheric production. The band’s aesthetic blends dreamy, cinematic textures with indie rock energy, often evoking a “glorious indecision” between dream pop and shoegaze. DJ MIDNA MAYHEM (Confession/Shadow Realm/The Wyrd) curates chaos through a blend of post punk, darkwave & industrial for the dance floor and the void. Joining MIDNA is the official debut of DJ ADORE ME, ready for her first night of dark revelry.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Goth Night: ANCIENT MY ENEMY + ICEBLYNK with DJs MIDNA MAYHEM & ADORE ME",
+      "url": "https://www.tubbyskingston.com/calendar/goth-night-ancient-my-enemy-iceblynk-with-djs-midna-mayhem-amp-adore-me",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-01-23",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "SALSA NIGHT: CHEO Y LOS CONSENTIDOS DE LA CASA",
+      "url": "https://www.tubbyskingston.com/calendar/salsa-night-cheo-y-los-consentidos-de-la-casa",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-01-29",
+      "description": "TICKETS DOORS 7 / MUSIC 8 WYGALATOR Through separate myriad guises, Wygalator’s core members, Janet Wygal and Tedd Prudhomme, acquired their musical checkered pasts from within the early East Village and Hoboken music scenes and, more recently, in the Hudson Valley. For the past several years, they’ve been huddling in their Rosendale attic, writing and recording atmospheric, quirky guitar-and-organ-centric songs whose moods range from the forlorn and bittersweet to the cautiously cheerful. In the past, both Janet and Tedd have been fortunate enough to collaborate with a number of indie-rock luminaries who just happened to be their friends. And you may know Janet from the theme songs she wrote and recorded with her band Splendora for the animated series Daria —but those won’t tell you a lot about Wygalator. So come find out more and, while you’re at it, help them celebrate the recently ripened vinyl fruits of their labor. Joining them onstage will be the fab and fun Sammi Niss, Mark Lerner, and Jon Blackstone Steele. JEM VIOLET Jem loves listening. She is grateful for the inspiration she draws from her many teachers, including Pauline Oliveros, John Luther Adams, the Hudson River, cicadas, rocks, and mushrooms. Her electric piano music uses elements of minimalist music and psychoacoustics to encourage an intimate experience of listening.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "WYGALATOR (RECORD RELEASE) + JEM VIOLET",
+      "url": "https://www.tubbyskingston.com/calendar/wygalator-record-release",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-01-30",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "HUSH WOODS + EASY SWEETHEART",
+      "url": "https://www.tubbyskingston.com/calendar/hush-woods-easy-sweetheart",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-02-04",
+      "description": "This show is sold out DOORS 7 / MUSIC 8 Somewhere Good is the first new music from the Bristol three-piece - Tara Clerkin, Sunny Joe Paradisos, and Patrick Benjamin – since their acclaimed 2023 mini album, On The Turning Ground. Described by Pitchfork as an “amble through blissful psych-pop and washed-out breakbeats, harpsichord interludes and dubby balladry”, it’s already on its fourth repress, as are previous releases In Spring and the 2019 self-titled debut. Musician Ryan Davis (of Ryan Davis and the Roundhouse Band) was inspired to write about the album: If – in some parallel universe (or perhaps a not-so-distant-future version of the one we’re already sentenced to living in) – the evil overloads of artificial intelligence were actually successful in their attempts to create convincingly enjoyable “original music,” more specifically tasked with wholly encapsulating my own personal tastes by data-chugging some cocktail of – oh, I don’t know – the posters on my wall, the records in my “most listened to” pile, the mixtapes I made for others, intensive physical scans of my auditory cortex, amygdala, hippocampus, heart strings, whatever else they have splayed out on their autopsy table with the intention of generating one all-encompassing “perfect band” based on the fruitful sum of their findings – that band, for me, would be (or would at least sound exactly like) the Tara Clerkin Trio. It is, quite simply, without exception, the music I wish to hear.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "TARA CLERKIN TRIO",
+      "url": "https://www.tubbyskingston.com/calendar/tara-clerkin-trio-1",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-02-09",
+      "description": "TICKETS DOORS 7 / MUSIC 8 The Black Lips return with their 10th studio effort Apocalypse Love, scorched with their trademark menace, it cryogenically mutates all recognized musical bases; it spins yarns about vintage Soviet synths, Benzedrine stupors, coup de’ tats, stolen valor and certified destruction, all set against a black setting sun. Since the turn of the decade the band have transformed from austere country pioneers, into a set of Lynchian surrealists, hellbent on recalibrating the history of rock ‘n’ roll. Singer and saxophonist Zumi Rosow muses, “It’s a weird dance record, one that reflects the moment that the world’s in right now…” Apocalypse Love is an album that emanates from a dive bar jukebox in the back of your mind; with a playlist that bends between tub thumping doom-glam, Plastic Ono singalongs, cocktail-shaken space age pop, Morricone reverberations and lo-fi outsider acoustic-punk, with mariachi horns, theremins, drum machines and harmonies filtering through the infectious melodies. “It’s a mix of all the influences that we’ve accumulated over the years,” says Jared Swilley, “Whether we’re doing an electronic song or a country song, it’s all filtered through us, there’s a distinctive way that we do stuff, so every song has our mark on it.”",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "BLACK LIPS + DREAM PONY",
+      "url": "https://www.tubbyskingston.com/calendar/black-lips-pleasure-dome-1",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-02-10",
+      "description": "This show is sold out DOORS 7 / MUSIC 8 The Black Lips return with their 10th studio effort Apocalypse Love, scorched with their trademark menace, it cryogenically mutates all recognized musical bases; it spins yarns about vintage Soviet synths, Benzedrine stupors, coup de’ tats, stolen valor and certified destruction, all set against a black setting sun. Since the turn of the decade the band have transformed from austere country pioneers, into a set of Lynchian surrealists, hellbent on recalibrating the history of rock ‘n’ roll. Singer and saxophonist Zumi Rosow muses, “It’s a weird dance record, one that reflects the moment that the world’s in right now…” Apocalypse Love is an album that emanates from a dive bar jukebox in the back of your mind; with a playlist that bends between tub thumping doom-glam, Plastic Ono singalongs, cocktail-shaken space age pop, Morricone reverberations and lo-fi outsider acoustic-punk, with mariachi horns, theremins, drum machines and harmonies filtering through the infectious melodies. “It’s a mix of all the influences that we’ve accumulated over the years,” says Jared Swilley, “Whether we’re doing an electronic song or a country song, it’s all filtered through us, there’s a distinctive way that we do stuff, so every song has our mark on it.”",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "BLACK LIPS + PLEASURE DOME",
+      "url": "https://www.tubbyskingston.com/calendar/black-lips-pleasure-dome",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-02-11",
+      "description": "TICKETS DOORS 7 MUSIC 8 When the members of Adult DVD first started experimenting with synths the Leeds-based band had zero expectations as to where it would take them. Now signed to Fat Possum Records, their debut album Adult DVD, establishes their landing point, an irreverent new voice existing in the space between electronic euphoria and spiky hardcore energy. Both unique in their approach and thrilling in impact, the band’s music has been shown love by Stereogum, Rolling Stone UK and The Line of Best Fit among others. Their breakout moment came with the single “Bill Murray,” an incessantly catchy distillation of people on the internet believing Tom Hanks and Bill Murray are the same person. More recently, the glitchy and anthemic “Real Tree Lee” was an A-list record at BBC 6Music and had support from BBC Radio 1. At both Brighton’s The Great Escape and SXSW in Austin this year the band were championed as one of the buzziest acts of the festival with snaking queues of people waiting hours to see them perform . A relentless touring schedule in 2025 saw them hone their status as festival headliners in waiting, picking up a global army of new fans and playing to huge crowds at Glastonbury, Green Man, End Of The Road and more. The band recently toured Japan where they were greeted by fans in homemade Adult DVD merch, played a series of sold-out shows and saw posts about their performances go viral with millions of views.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Adult DVD",
+      "url": "https://www.tubbyskingston.com/calendar/adult-dvd",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-02-19",
+      "description": "TICKETS DOORS 7 / MUSIC 8 Tension, contradiction, curiosity, animosity and aƯection; these are all as essential to the collaboration between The Body and Cel Genesis as are the drummers, the sounds of Trance music, of Distortion and of Electronica. Sonics delivered by voice, that carry the weight of experience and emotion, whose meaning bends to the vocalist’s intent. The idea to collaborate and make Whole Wide World was hatched on tour, with few parameters other than to use friendship, humility and each artist distinct processes to create music. Cel Genesis’ creative practice tends towards maximalist writing- coupled with aggressive editing and removal, whilst the Body’s process as explorative sound shape-shifting, open. Improvisational and inclined to take ideas to their outermost limits. Recorded at Machines with Magnets by Seth Manchester with additional recording in California by Andrew Oswald, Whole Wide World evolved over a period of two years several recording sessions and meticulous editing. Tracks were built of from either beds of electronic tracks generated by Cel Genesis that were served to the group to be edited and arranged or directed by beds of live drumming by Lee Buford and Nick Cowman that were similarly edited and arranged by the group in service of a song, sound or lyric. This intensely collaborative approach was liberating and joyful a giddiness born of boundless exploration. This contrasted with an elemental tension as the Body and Cel Genesis individual methods of creation were forcibly altered by compromise and revision. The inherent contradictions in process, and emotion compliment the themes addressed in the album- a reckoning with the past, nostalgia and lost hope. Whole Wide World music is both heavy and dense as well as joyful and fresh, an uncategorizable ode to the egoless inventiveness. A work born of artists whose disparate approaches, sound sources, and egos are surrendered to the work. Its musical contractions mirror the thematic contradictions of joy in the making on an album whose themes confront todays harsher realities. Unrelenting optimists processing the death of possibilities.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "THE BODY & CEL GENESIS",
+      "url": "https://www.tubbyskingston.com/calendar/the-body-amp-cel-genesis",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-03-15",
+      "description": "THIS SHOW IS SOLD OUT DOORS 7 / MUSIC 8 Rose City Band ’s music is sun-kissed timeless country rock whose seemingly effortless momentum carries the joy of its creation without ignoring the darkness pervading our consciousness. Led by guitarist/vocalist Ripley Johnson, the music of Rose City Band is rooted in his love of private press records of the mid to late 70’s. The band, in addition to Johnson, features pedal steel guitarist Barry Walker, keyboardist Paul Hasenberg and drummer John Jeffrey who enmesh a keen sense of rhythmic drive and melody with gentler, sumptuous atmospheres. Sol Y Sombra digs its heels into insatiable grooves, its parade of catchy songs conjuring a sunset drive through an open desert, both a celebration of a sojourn and a reach for the warmth of home.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "ROSE CITY BAND + GLYDERS",
+      "url": "https://www.tubbyskingston.com/calendar/rose-city-band-glyders",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-03-19",
+      "description": "TICKETS DOORS 7 / MUSIC 8 There’s a natural magnetism to DUG’s folk brew. The duo, made up of Conor (Lorkin) O’Reilly and Jonny Pickett, are gearing up for the release of their debut album, having formed in 2023–but you’d be forgiven for believing that they’ve been writing together for a lifetime. Their music stems from roots in musical traditions spanning both sides of the pond. In one breath, echoing the great American folk troubadours, and in another, comfortably channelling the elder statesmen of Irish folk. This is no accident. DUG have a shared musical heritage, with members having been born in America and Scotland before arriving in Ireland. O’Reilly himself spent almost a decade making and releasing music in upstate New York, having picked up sticks from his native Edinburgh, (Irish mother and Scottish father) before moving to Ireland in 2022 to start a new musical chapter.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "DUG",
+      "url": "https://www.tubbyskingston.com/calendar/dug",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-03-23",
+      "description": "TICKETS DOORS 7 / MUSIC 8 In today's fast-paced, mid-apocalyptic world, it can feel like a waste of time to speak about time at all. Why dwell on the past when we could just live in the present because the future won't shut up about how bad it's going to be? But with This is the Kit aka Kate Stables (songwriter/banjo strummer/pinhole camera lover /Winchester UK born Parisdweller), we're going to have to give time just a modicum of consideration. Because not only is Kate still here and making albums of cataclysmic honesty and welcoming tonal embraces, they are continuing to grow, which is probably the only smart way to move forward through time. This is The Kit's music places companionship at a premium, so being welcomed into its space feels like an obvious privilege, on record and in concert hall with her stellar supporting cast of Rozi Plain(bass), Jamie Whitby-Coles (drums), and Neil Smith (guitar). And at this current point in our confusing history, continuing to be here at all, to stand tall and make music to gather to, that's a heroic act. Joyful survival as an act oftime-wasting, I'll take that any day of the week. Look to ThisIsThe Kit to spend at least one day of your week this year; I guarantee it will be time well wasted.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "THIS IS THE KIT",
+      "url": "https://www.tubbyskingston.com/calendar/this-is-the-kit",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-03-24",
+      "description": "TICKETS DOORS 7 / MUSIC 8 For a long time, Ryley Walker has occupied a particular place in the public imagination: an acclaimed songwriter and guitarist associated with folk music and one of the defining voices of a new generation of American songwriting. Yet the records themselves always hinted at a broader set of influences stemming from Walker’s background in Chicago’s noise and improvisational underground. Following years of relentless recording and touring, Walker found himself at a creative impasse. Looking for a way forward, he turned towards digital synthesis, laptop composition and Max/MSP, pulling apart old guitar recordings and unfinished sketches. Songs were detuned, resampled and rebuilt. Melodies dissolved into texture. Fragments became the foundation for something new.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "RYLEY WALKER",
+      "url": "https://www.tubbyskingston.com/calendar/ryley-walker",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-04-08",
+      "description": "TICKETS DOORS 7 / MUSIC 8 Oruã, a child of downtown Rio de Janeiro, Brazil, was born at night and attends parties at dawn. A poor man’s jazz. Working-class’ krautrock. Formed during one of the most turbulent periods in recent Brazilian history (which has seen a coup d’état, political imprisonment, and the rise of the extreme right), Oruã was idealized by Lê Almeida, a cultural agitator in Rio de Janeiro’s independent scene, through his label Transfusão Noise Records. Based around the meeting point that became the Escritório, a space of collective creation which fosters an artistic community and a music scene that dialogues with the Brazilian underground from a unique place, Oruã emerged in improvisation sessions that mixed repetitive bass lines, electric phrases and indie guitar solos, doses of feedback and wall of noise to afrobeat and Brazilian references that ranged from Luiz Gonzaga’s primal Pernambuco sound to Brazilian guitar references. Oruã is lead by critically-acclaimed guitarist and producer Lê Almeida and is joined by long-time collaborators João Casaes (synths), Bigu Medine (bass) and Ana Zumpano (drums). Together they blend lo-fi indipendent rock, krautrock, noise, afrobeat, and Brazilian references that range from Luiz Gonzaga’s primal Pernambuco sound to classic Brazilian psych rock. In 2019 their sound was discovered by indie rock legend Doug Martsch of Built to Spill, which led to him inviting Lê and João to become temporary members of the 90’s indie rock band. Later they recorded, co-produced, and co-mixed Built to Spill’s most recent album, When the Wind Forgets Your Name (Sub Pop Records). After touring extensively with Built to Spill and showcasing their high-energy shows in the US and Europe throughout the years, Oruã returned to the US in 2024 in support of the album PASSE on their own Transfusão Noise Records. Their sound continues to mix the electric pulses of deconstructed guitars over a mesmerizing groove, taking both audience and band into a collective trance.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "ORUÃ",
+      "url": "https://www.tubbyskingston.com/calendar/oru",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-04-11",
+      "description": "TICKETS DOORS 7 / MUSIC 8 In January 2025 Alex Cameron exploded his life in a controlled detonation largely ignored by the universe. No one was safe. And nobody noticed. The charred remains of Cameron’s life fragmented and reassembled into 9 synthetic rock songs detailing his world’s deep confusion and regret. He continues to find pieces of his own reflection in the shattered characters he creates and embodies. Their yearnings and their humiliations. The promised Messiah. Agamemnon’s appetite for war. Mel Gibson’s ransom note. Humanity’s Pro-War destiny. A cold war breakup. This is the sound of a man walking out on somebody else’s family. Into a new world afraid to remember what it used to be. These are songs of protest against life itself. This is the world our fathers feared. And here is its soundtrack.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "ALEX CAMERON",
+      "url": "https://www.tubbyskingston.com/calendar/alex-cameron-1",
+      "venue": "tubbys"
+    }
+  ],
+  "unicorn-bar": [
+    {
+      "day": "2026-12-09",
+      "description": "Join us at the next Poly/ENM Salon Mixer Topic: Dating with Dependents Wednesday December 9 from 7:00-9:00 p.m. Location:...",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "PolyTalk HV: Poly/ENM Salon & Mixer",
+      "url": "https://www.viewcy.com/event/polytalk_hv_polyenm_1",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-09",
+      "description": "Gracie Allen are throwing a holiday party, and you're invited! Grab a drink and get cozy while they share...",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Gracie & Allen Celebrate the Holidays: A Comedy Improv Show",
+      "url": "https://www.viewcy.com/event/gracie__allen_celebr",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-10",
+      "description": "Our next selection for Unicorn Bar’s Queer Classics Book Club is Lucky Red by local author Claudia Cravens! Lucky...",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Queer Classics Book Club: \"Lucky Red\" by Claudia Cravens",
+      "url": "https://www.viewcy.com/event/queer_classics_book_c_16",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-10",
+      "description": "Mic Mother is Thursday, December 10th, and no, we’re not pulling your leg. Come trauma dump fresh off of...",
+      "lineup": [],
+      "start": "18:30",
+      "support": "",
+      "title": "MIC MOTHER: A Queer Comedy Open Mic!",
+      "url": "https://www.viewcy.com/event/mic_mother_a_queer_c_18",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-10",
+      "description": "It's your newest holiday tradition! On Thursday, December 10th , don your gay apparel and cozy up next to...",
+      "lineup": [],
+      "start": "20:30",
+      "support": "",
+      "title": "Unicorn Bar presents: Make the Yuletide Gay!",
+      "url": "https://www.viewcy.com/event/unicorn_bar_presents_35",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-11",
+      "description": "Hosted by Monica visiting from NYC - IG: @queerfriending Make new queer friends and connections! - Sticker table and...",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Hudson Valley Queer Speed Friending",
+      "url": "https://www.viewcy.com/event/hudson_valley_queer_s",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-11",
+      "description": "Kink Night Kingston is back! This December we’re getting into the holiday spirit, and YOU can be one of...",
+      "lineup": [],
+      "start": "21:00",
+      "support": "",
+      "title": "KNK Night Kingston",
+      "url": "https://www.viewcy.com/event/knk_night_kingston",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-12",
+      "description": "GOOD NEWS!!! We’ve officially established the T4T mixers as a regularly scheduled program :D The next one coming up...",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "T4T Mixer",
+      "url": "https://www.viewcy.com/event/t4t_mixer_2",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-12",
+      "description": "Dyketactics is a new concept party by @marigmd , a lesbian DJ born in Rio de Janeiro, Brasil, and...",
+      "lineup": [],
+      "start": "21:00",
+      "support": "",
+      "title": "DYKETACTICS: All Vinyl Brazilian, House, Electronic Dance Party",
+      "url": "https://www.viewcy.com/event/dyketactics_all_viny",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-16",
+      "description": "Season’s Greetings! Our next community gathering will be a cozy PAW-liday hang and movie watch! Get cozy with us...",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Hudson Valley Kennel Club's Very Cozy Pawliday!",
+      "url": "https://www.viewcy.com/event/hudson_valley_kennel_1",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-16",
+      "description": "You know what time it is!! Kingston’s only open stage for local performers is coming up. If you do...",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Unicorn Bar presents: OPEN STAGE 6.0",
+      "url": "https://www.viewcy.com/event/unicorn_bar_presents_38",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-17",
+      "description": "Join us on Thursday, December 17th for A Holiday Edition of OUTLAW COUNTRY KINGSTON: A Pop-Up Dance Party! What...",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "OUTLAW COUNTRY KINGSTON: A Pop-Up Dance Party!",
+      "url": "https://www.viewcy.com/event/outlaw_country_kingst",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-18",
+      "description": "Join singer, pianist, and Provincetown favorite Todd Alsup for an all-new monthly queer piano bar singalong event! TODD ALSUP’S...",
+      "lineup": [],
+      "start": "18:30",
+      "support": "",
+      "title": "TODD ALSUP’S Piano Bar",
+      "url": "https://www.viewcy.com/event/todd_alsups_piano_ba_4",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-18",
+      "description": "Step into NIGHTWAVE! Strangehouse Presents' monthly celebration of the best in '80s, 90s and more! New Wave, Post-Punk, Classic...",
+      "lineup": [],
+      "start": "21:00",
+      "support": "",
+      "title": "Strangehouse presents: NIGHTWAVE with DJ TRYST",
+      "url": "https://www.viewcy.com/event/strangehouse_presents_16",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-19",
+      "description": "⛓️🖤LEATHER FETISH NIGHT🖤⛓️ Lace this boots, buckle those harnesses, and shine those chaps. Join for the inaugural Leather Bar...",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Leather Fetish Night",
+      "url": "https://www.viewcy.com/event/leather_fetish_night",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-19",
+      "description": "DIRTY DISCO is hitting @unicornkingston! 🦄 Bring Your Sexy Looks! Underwear, Gear! Dress to Sweat! • Saturday, December 19...",
+      "lineup": [],
+      "start": "21:00",
+      "support": "",
+      "title": "Unicorn Bar presents: DJ Patrick Kyle's DIRTY DISCO",
+      "url": "https://www.viewcy.com/event/unicorn_bar_presents_37",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-20",
+      "description": "From the creator of other Golden Girls inspired musicals like “Thank YULE for Being a Friend” and “Hot Flashbacks,”...",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "A Golden Girls Drag Show: Sophia Got Run Over by a Reindeer!",
+      "url": "https://www.viewcy.com/event/a_golden_girls_drag_s",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-31",
+      "description": "✨🪩 MIRRORBALL NYE: REFLECT. REVEL. RISE. 🪩✨ We're going out with a little more shine this year. This NYE...",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "MIRRORBALL NYE featuring DJ Jams Bond, Unicorn Brass Band, Marvin the Professor & more!",
+      "url": "https://www.viewcy.com/event/mirrorball_nye_featur",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-03-02",
+      "description": "The Legendary Jonathan Richman featuring Tommy Larkins on the drums will return to their favorite haunt: Unicorn Bar in...",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "JONATHAN RICHMAN featuring TOMMY LARKINS on the drums at Unicorn Bar - 3 Nights!",
+      "url": "https://www.viewcy.com/event/jonathanrichmanunicorn",
+      "venue": "unicorn-bar"
+    }
+  ],
+  "upac": [
+    {
+      "day": "2026-12-06",
+      "description": "",
+      "lineup": [],
+      "start": "14:00",
+      "support": "Ulster Dance Company Presents",
+      "title": "A Christmas Carol",
+      "url": "https://www.bardavon.org/shows/a-christmas-carol-sun-dec-6/",
+      "venue": "upac"
+    },
+    {
+      "day": "2026-12-11",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "Catskill Ballet Theatre Presents",
+      "title": "The Nutcracker",
+      "url": "https://www.bardavon.org/shows/cbt-nutcracker-12-11-26-7pm/",
+      "venue": "upac"
+    },
+    {
+      "day": "2026-12-12",
+      "description": "",
+      "lineup": [],
+      "start": "16:00",
+      "support": "Catskill Ballet Theatre Presents",
+      "title": "The Nutcracker",
+      "url": "https://www.bardavon.org/shows/cbt-nutcracker-12-12-26-4pm/",
+      "venue": "upac"
+    },
+    {
+      "day": "2026-12-13",
+      "description": "",
+      "lineup": [],
+      "start": "14:00",
+      "support": "Catskill Ballet Theatre Presents",
+      "title": "The Nutcracker",
+      "url": "https://www.bardavon.org/shows/cbt-nutcracker-12-13-26-2pm/",
+      "venue": "upac"
+    },
+    {
+      "day": "2026-12-19",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "Daydreamer Productions Inc. Presents",
+      "title": "Jessica Lynn’s – A Very Merry Classic Christmas",
+      "url": "https://www.bardavon.org/shows/jessica-lynns-a-very-merry-classic-christmas/",
+      "venue": "upac"
+    },
+    {
+      "day": "2026-12-20",
+      "description": "",
+      "lineup": [],
+      "start": "12:30",
+      "support": "¡CELEBRACIÓN NAVIDEÑA GRATIS PARA TODO LA FAMILIA!",
+      "title": "FREE FAMILY HOLIDAY CELEBRATION",
+      "url": "https://www.bardavon.org/shows/free-family-holiday-celebration/",
+      "venue": "upac"
+    },
+    {
+      "day": "2026-12-20",
+      "description": "",
+      "lineup": [],
+      "start": "13:00",
+      "support": "Bardavon Presents en colaboración con Radio Kingston en Español.",
+      "title": "PELÍCULA GRATUITA: The Polar Express (2004) en Español",
+      "url": "https://www.bardavon.org/shows/pelicula-gratuita-the-polar-express-2004-en-espanol/",
+      "venue": "upac"
+    },
+    {
+      "day": "2026-12-20",
+      "description": "",
+      "lineup": [],
+      "start": "16:00",
+      "support": "Bardavon Presents in collaboration with Radio Kingston en Español",
+      "title": "FREE FILM: The Polar Express (2004) in English",
+      "url": "https://www.bardavon.org/shows/free-film-the-polar-express-2004-in-english/",
+      "venue": "upac"
+    },
+    {
+      "day": "2027-01-20",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "Presented by Classical Arts Entertainment",
+      "title": "Swan Lake by The United European Ballet Company",
+      "url": "https://www.bardavon.org/shows/swan-lake-presented-by-classical-arts-entertainment/",
+      "venue": "upac"
+    },
+    {
+      "day": "2027-01-24",
+      "description": "",
+      "lineup": [],
+      "start": "15:00",
+      "support": "Bardavon Presents",
+      "title": "BORED TEACHERS: “IS IT FRIDAY YET?!” COMEDY TOUR",
+      "url": "https://www.bardavon.org/shows/bored-teachers-is-it-friday-yet-comedy-tour/",
+      "venue": "upac"
+    },
+    {
+      "day": "2027-02-04",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "dir. Richard Fleischer",
+      "title": "FREE FILM: 20,000 Leagues Under the Sea (1954)",
+      "url": "https://www.bardavon.org/shows/free-film-20000-leagues-under-the-sea-1954/",
+      "venue": "upac"
+    },
+    {
+      "day": "2027-02-13",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "Bardavon Presents with Impact Concerts",
+      "title": "Al Olender Presents: Alentine’s Day",
+      "url": "https://www.bardavon.org/shows/al-olender-presents-alentines-day/",
+      "venue": "upac"
+    },
+    {
+      "day": "2027-02-25",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Temple Grandin Live",
+      "url": "https://www.bardavon.org/shows/temple-grandin-live/",
+      "venue": "upac"
+    },
+    {
+      "day": "2027-02-26",
+      "description": "",
+      "lineup": [],
+      "start": "12:00",
+      "support": "Bardavon Presents",
+      "title": "EDUCATION: Shanghai Acrobats Present Shanghai Circus",
+      "url": "https://www.bardavon.org/shows/education-shanghai-acrobats-present-shanghai-circus/",
+      "venue": "upac"
+    },
+    {
+      "day": "2027-02-26",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "Bardavon Presents",
+      "title": "Shanghai Acrobats Present Shanghai Circus",
+      "url": "https://www.bardavon.org/shows/shanghai-acrobats-present-shanghai-circus/",
+      "venue": "upac"
+    },
+    {
+      "day": "2027-03-04",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "dir. Alfred Hitchcock",
+      "title": "FREE FILM: Psycho (1960)",
+      "url": "https://www.bardavon.org/shows/free-film-psycho-1960/",
+      "venue": "upac"
+    },
+    {
+      "day": "2027-03-14",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "Bowery Presents",
+      "title": "Lake Street Dive – What About Flamingos? 2027 Tour",
+      "url": "https://www.bardavon.org/shows/lake-street-dive-what-about-flamingos-2027-tour/",
+      "venue": "upac"
+    },
+    {
+      "day": "2027-03-16",
+      "description": "",
+      "lineup": [],
+      "start": "10:00",
+      "support": "",
+      "title": "EDUCATION: Ocean Blue",
+      "url": "https://www.bardavon.org/shows/education-ocean-blue-3-16-27-10am/",
+      "venue": "upac"
+    },
+    {
+      "day": "2027-03-29",
+      "description": "",
+      "lineup": [],
+      "start": "10:00",
+      "support": "",
+      "title": "EDUCATION: Dino-Light",
+      "url": "https://www.bardavon.org/shows/education-dino-light-3-24-27-10am/",
+      "venue": "upac"
+    },
+    {
+      "day": "2027-04-15",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "dir. Randal Kleiser",
+      "title": "FREE FILM: Grease (1978)",
+      "url": "https://www.bardavon.org/shows/free-film-grease-1978/",
+      "venue": "upac"
+    },
+    {
+      "day": "2027-04-23",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "Martin Media Presents",
+      "title": "Whose Live Anyway?",
+      "url": "https://www.bardavon.org/shows/whose-live-anyway/",
+      "venue": "upac"
+    },
+    {
+      "day": "2027-04-24",
+      "description": "",
+      "lineup": [],
+      "start": "13:00",
+      "support": "The Met: Live in HD Presents",
+      "title": "MET: Otello (Verdi)",
+      "url": "https://www.bardavon.org/shows/met-otello-verdi/",
+      "venue": "upac"
+    }
+  ]
+}
