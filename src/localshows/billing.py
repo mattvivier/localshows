@@ -19,8 +19,24 @@ _NOT_A_SHOW = {
     "karaoke": r"\bkaraoke\b",
     "jam session": r"\b(?:pro|open|community|john st\.?|blues) jam\b",
     "multi-day pass": r"\b(?:\d|two|three|weekend)[ -]?(?:day|night)? pass\b",
-    "not a concert": r"\b(?:trivia|burlesque|comedy night|bingo|private event)\b",
+    "not a concert": (
+        r"\b(?:trivia|burlesque|comedy night|bingo|private event|dj night|dance party)\b"
+        r"|^\W*closed\W*$"
+    ),
+    "film": r"\b(?:free film|film screening|movie night|pel[ií]cula|live in hd)\b|\(\d{4}\)",
+    "school or family show": r"^\W*education\b|\b(?:circus|acrobats?)\b",
     "workshop": r"\b(?:workshop|master ?class|clinic)\b",
+    "comedy": r"\bcomedy\b",
+    "talk or reading": (
+        r"\b(?:book club|book social|staged reading|writers read|story ?hour|salon)\b"
+    ),
+    "social event": (
+        r"\b(?:game night|mixer|speed friending|fetish night|kennel club|holiday shipping)\b"
+        r"|\b(?:zine|record|craft|book) fair\b"
+    ),
+    "dance or theater": (
+        r"\b(?:ballet|dance company|drag show|musical theat(?:er|re)|open stage)\b"
+    ),
 }
 # Ticket status, not part of the name: "SOLD OUT - Martin Sexton".
 _STATUS = re.compile(
@@ -40,7 +56,16 @@ _STYLE = re.compile(
     r"|country|soul|funk|reggae|salsa|cumbia|classical|opera|guitar master)\b",
     re.I,
 )
-_NO_ONE = re.compile(r"^(?:tbd|tba|to be (?:announced|determined)|special guests?)$", re.I)
+_NO_ONE = re.compile(
+    r"^(?:tbd|tba|to be (?:announced|determined)|(?:and |& )?(?:special guests?|more|friends)"
+    r"|live music(?: (?:&|and) instruction)?|instruction|djs?)$",
+    re.I,
+)
+# "Tommy Larkins on the drums at Unicorn Bar" is Tommy Larkins.
+_ROLE_TAIL = re.compile(
+    r"\s+on (?:the )?(?:drums|bass|guitar|keys|piano|vocals|sax(?:ophone)?|fiddle)\b.*$"
+    r"|\s+at (?:the )?[A-Z][\w']*(?: [A-Z][\w']*)*$"
+)
 _CANCELED = re.compile(r"^\W*(?:cancel+ed|postponed)\b", re.I)
 
 # Words that mark a phrase as the name of an event instead of an act.
@@ -51,7 +76,8 @@ _EVENT = re.compile(
     | thanksgiving | halloween | dinner\ show | album\ release | tour | anniversary
     | get\ ready | ring\ in | all\ aboard | kick\ off
     | last\ {_DAYS} | {_DAYS}\ night
-    | (?:punk|jazz|blues|dance|metal|folk|country|latin|reggae|funk|soul|game)\ night
+    | (?:punk|jazz|blues|dance|metal|folk|country|latin|reggae|funk|soul|game|goth)\ night
+    | piano\ bar | turns\ \d+ | sessions?
     | night\ (?:in|of) | evening\ (?:of|with)
     )\b""",
     re.I | re.X,
@@ -63,7 +89,9 @@ _EVENING_WITH = re.compile(
 _PRESENTED_BY = re.compile(r"^.+?\s+[-–—]\s+presented by\s+(.+)$", re.I)
 _PRESENTS = re.compile(r"^(.+?)\s+presents?:\s*(.+)$", re.I)
 _PROMOTER = re.compile(
-    r"\b(?:relix|productions|promotions|live|colony|records|house)\b|house$", re.I
+    r"\b(?:relix|productions|promotions|live|colony|records|house|bar|club|bardavon|media)\b"
+    r"|house$",
+    re.I,
 )
 _WITH = re.compile(r"\s+w/\s*|\s+with\s+", re.I)
 _FEATURING = re.compile(r"\s+(?:ft\.?|feat\.?|featuring)\s+", re.I)
@@ -194,8 +222,9 @@ def parse(listing: Listing, series: set[str] = frozenset()) -> Show:
     if _CANCELED.search(listing.title):
         show.skipped = "canceled or postponed"
         return show
+    # The support line can carry a presenter that gives it away: "Catskill Ballet Theatre".
     for reason, pattern in _NOT_A_SHOW.items():
-        if re.search(pattern, listing.title, re.I):
+        if re.search(pattern, listing.title, re.I) or re.search(pattern, listing.support, re.I):
             show.skipped = reason
             return show
 
@@ -207,6 +236,8 @@ def parse(listing: Listing, series: set[str] = frozenset()) -> Show:
         plural = re.search(r"\bpresent:", title, re.I) and not _EVENT.search(found[2])
         title = found[2] if plural or _PROMOTER.search(found[1]) else found[1]
     title = _EVENING_WITH.sub("", title)
+    # "Thursday Jazz Sessions: Featuring Tree of Life": a series, then who's playing.
+    title = re.sub(r":\s+(?=(?:ft\.?|feat\.?|featuring)\s)", " ", title, flags=re.I)
 
     main, *after_with = _WITH.split(title, maxsplit=1)
     main, *featured = _FEATURING.split(main, maxsplit=1)
@@ -264,7 +295,9 @@ def parse(listing: Listing, series: set[str] = frozenset()) -> Show:
     tribute = bool(_TRIBUTE.search(f"{listing.title} {listing.support} {description[:250]}"))
     for role, names in (("headliner", leads), ("opener", openers), ("guest", guests)):
         for name in names:
-            if _MEMBERS.match(name) or _NO_ONE.match(name.strip(" .!")):
+            # "Jessica Lynn's" is Jessica Lynn; "Roadhouse 60's" is a decade, left alone.
+            name = re.sub(r"(?<=[^\d\s])['’]s$", "", _ROLE_TAIL.sub("", name)).strip()
+            if not name or _MEMBERS.match(name) or _NO_ONE.match(name.strip(" .!")):
                 continue
             is_tribute = tribute and role == "headliner"
             # A tribute gets no fallbacks: "Dead Man's Waltz" mustn't become "Dead Man".

@@ -12,6 +12,8 @@ class Venue:
     town: str
     reader: str
     url: str
+    # For a site that lists several stages: the one this venue is ("UPAC" on Bardavon's).
+    location: str = ""
 
 
 def load_venues(root: Path) -> list[Venue]:

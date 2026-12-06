@@ -245,3 +245,48 @@ def test_an_act_to_be_announced_is_no_act():
 def test_workshops_are_not_shows():
     title = "Workshop: Hawaiian Slack Key Guitar with Sonny Lim - Beginner/Intermediate"
     assert parse(listing(title)).skipped == "workshop"
+
+
+@pytest.mark.parametrize(
+    "title, support, expected",
+    [
+        ("Thursday Jazz Sessions: Featuring Tree of Life", "", ["Tree of Life"]),
+        ("ROADHOUSE 60's", "", ["ROADHOUSE 60's"]),
+        ("Jessica Lynn’s – A Very Merry Classic Christmas", "", ["Jessica Lynn"]),
+        ("Unicorn Bar presents: Jonathan Richman", "", ["Jonathan Richman"]),
+        (
+            "JONATHAN RICHMAN featuring TOMMY LARKINS on the drums at Unicorn Bar",
+            "",
+            ["JONATHAN RICHMAN", "ft TOMMY LARKINS"],
+        ),
+        ("TODD ALSUP’S Piano Bar", "", ["TODD ALSUP"]),
+        ("Balkan Dance Night with Live Music & Instruction", "", []),
+        (
+            "Lake Street Dive – What About Flamingos? 2027 Tour",
+            "Bowery Presents",
+            ["Lake Street Dive"],
+        ),
+        ("CLIFFORD TURNS 50 w/ PST Trio", "", ["PST Trio"]),
+    ],
+)
+def test_kingston_title_styles(title, support, expected):
+    assert billed(parse(listing(title, support=support))) == expected
+
+
+@pytest.mark.parametrize(
+    "title, support",
+    [
+        ("The Nutcracker", "Catskill Ballet Theatre Presents"),
+        ("FREE FILM: Psycho (1960)", ""),
+        ("PELÍCULA GRATUITA: The Polar Express (2004) en Español", ""),
+        ("EDUCATION: Dino-Light", ""),
+        ("MET: Otello (Verdi)", "The Met: Live in HD Presents"),
+        ("CLOSED", ""),
+        ("SPIRAL EDITIONS ZINE FAIR! + DREAMHOUSE RELEASE", ""),
+        ("Upstate Reads Book Club: How to Share an Egg", ""),
+        ("Game Night at the Communal Table", ""),
+        ("A Golden Girls Drag Show: Sophia Got Run Over by a Reindeer!", ""),
+    ],
+)
+def test_kingston_non_shows(title, support):
+    assert parse(listing(title, support=support)).skipped

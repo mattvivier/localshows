@@ -6,7 +6,19 @@ import pytest
 from localshows import listings
 from localshows.config import Venue
 from localshows.models import Listing
-from localshows.readers import READERS, bearsville, colony, dice, pearl_moon
+from localshows.readers import (
+    READERS,
+    bardavon,
+    bearsville,
+    colony,
+    dice,
+    keegan,
+    pearl_moon,
+    rough_draft,
+    squarespace,
+    tempo,
+    unicorn,
+)
 from localshows.readers.common import clock, date_without_year
 from localshows.web import ReadError
 
@@ -115,6 +127,12 @@ def test_dice_listing_uses_local_date():
         lambda page: bearsville.extract(page, VENUE, TODAY),
         lambda page: pearl_moon.extract(page, VENUE),
         lambda page: colony.extract(page, VENUE),
+        lambda page: squarespace.extract(page, VENUE),
+        lambda page: bardavon.extract(page, VENUE, TODAY),
+        lambda page: keegan.extract(page, VENUE, TODAY),
+        lambda page: tempo.extract(page, VENUE),
+        lambda page: unicorn.extract(page, VENUE, TODAY),
+        lambda page: rough_draft.extract(page, VENUE),
         dice.extract_events,
     ],
 )
@@ -161,3 +179,78 @@ def test_a_partial_calendar_is_reported_with_its_cutoff(monkeypatch):
     result = listings.collect(venues, None, TODAY)
     assert result.through == {"c": date(2027, 4, 25)}
     assert "only through Apr 25 2027" in report.render(result, venues)
+
+
+def test_squarespace_reads_only_upcoming_events():
+    page = """
+    <div class="eventlist eventlist--upcoming">
+      <article class="eventlist-event"><h1 class="eventlist-title">
+        <a class="eventlist-title-link" href="/events/low-cut-connie">Low Cut Connie</a></h1>
+        <time class="event-date" datetime="2026-12-29">Tue</time>
+        <time class="event-time-24hr">20:00</time>
+        <div class="eventlist-description">Doors 7pm</div></article>
+    </div>
+    <div class="eventlist eventlist--past">
+      <article class="eventlist-event"><h1 class="eventlist-title">Old Show</h1>
+        <time class="event-date" datetime="2026-01-01">Thu</time></article>
+    </div>"""
+    [found] = squarespace.extract(page, VENUE)
+    assert (found.title, found.day, found.start) == ("Low Cut Connie", date(2026, 12, 29), time(20))
+    assert found.url == "https://example.com/events/low-cut-connie"
+    assert squarespace.extract('<div class="eventlist--upcoming"></div>', VENUE) == []
+
+
+def test_bardavon_keeps_this_stage_once_and_marks_cancellations():
+    def event(title, where, extra=""):
+        return f"""<div class="bard-home-page__event">
+          <h3 class="bard-home-page__event-title">{title}</h3>
+          <h4 class="bard-home-page__event-subtitle">Bowery Presents</h4>
+          <p class="bard-home-page__event-time-and-location">
+            <span class="bard-home-page__event-time">Sunday, Mar 14 at 8:00 pm</span>
+            <span class="bard-home-page__event-location"> @ {where} </span>{extra}</p></div>"""
+
+    upac = Venue("upac", "UPAC", "Kingston", "bardavon", "https://www.bardavon.org/", "UPAC")
+    page = (
+        event("Lake Street Dive", "UPAC") * 2
+        + event("Elsewhere", "Bardavon")
+        + event("Gone", "UPAC", "Canceled due to unforeseen circumstances.")
+    )
+    found = bardavon.extract(page, upac, TODAY)
+    assert [(f.title, f.day, f.support) for f in found] == [
+        ("Lake Street Dive", date(2027, 3, 14), "Bowery Presents"),
+        ("CANCELED - Gone", date(2027, 3, 14), "Bowery Presents"),
+    ]
+
+
+def test_keegan_tempo_unicorn_and_rough_draft_cards():
+    keegan_page = """<div class="events-listing"><div class="event-item"><header>
+      <div class="date"><span class="month">Dec</span><span class="number">5</span>
+      <span class="time">8:00pm</span></div><div class="heading"><h1>Gratefully Yours</h1></div>
+      </header><footer><a href="https://k/e/1">View</a></footer></div></div>"""
+    [k] = keegan.extract(keegan_page, VENUE, TODAY)
+    assert (k.title, k.day, k.start) == ("Gratefully Yours", date(2026, 12, 5), time(20))
+
+    tempo_page = """<div class="vc-card" data-date="2027-01-20"><a href="https://t/e/1">x</a>
+      <h3 class="vc-title">Ablaye Cissoko</h3>
+      <h4 class="vc-date">Wednesday, January 20 | 7:30 PM</h4>
+      </div>"""
+    [t] = tempo.extract(tempo_page, VENUE)
+    assert (t.title, t.day, t.start) == ("Ablaye Cissoko", date(2027, 1, 20), time(19, 30))
+
+    unicorn_page = """<div class="calendar-month-group"><div class="calendar-item">
+      <div class="calendar-item-panel"><div><h3>JONATHAN RICHMAN</h3>
+      <p>Tuesday, Mar 2 | 8:00 PM</p></div><p>Legend. <a class="read-more" href="https://v/1">
+      Read More</a></p></div></div></div>"""
+    [u] = unicorn.extract(unicorn_page, VENUE, TODAY)
+    assert (u.title, u.day, u.description) == ("JONATHAN RICHMAN", date(2027, 3, 2), "Legend.")
+
+    rough_page = """<noscript><ul><li><h1><a href="/events/x">Perry Foster Music</a></h1>
+      <div><img/></div><div>Friday, December 11, 2026, 5:30 PM – 7:30 PM</div>
+      <div><ul><li>Rough Draft</li></ul></div><div><p>Blues.</p></div></li></ul></noscript>"""
+    [r] = rough_draft.extract(rough_page, VENUE)
+    assert (r.title, r.day, r.start, r.description) == (
+        "Perry Foster Music",
+        date(2026, 12, 11),
+        time(17, 30),
+        "Blues.",
+    )

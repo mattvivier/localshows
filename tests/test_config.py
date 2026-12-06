@@ -15,6 +15,13 @@ def test_repo_venue_list():
         "bearsville",
         "pearl-moon",
         "the-local",
+        "assembly",
+        "tubbys",
+        "upac",
+        "tempo",
+        "keegan-ales",
+        "unicorn-bar",
+        "rough-draft",
     }
 
 

@@ -17,6 +17,10 @@ from localshows.web import ReadError, Web
 WRITE_UP = {
     "bearsville": ".et_pb_post_content",
     "colony": "[data-testid=section-wrapper-overview]",
+    "squarespace": ".eventitem-column-content",
+    "bardavon": ".bard-event-page__content",
+    "keegan": "main article",
+    "tempo": ".vc-landing-description",
 }
 LIMIT = 6000
 

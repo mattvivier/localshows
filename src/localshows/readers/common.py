@@ -30,6 +30,21 @@ def clock(text: str) -> time | None:
     return time(hour, int(found[2]))
 
 
+def nearest_date(month_day: str, today: date) -> date:
+    """Resolve "Dec 5" (no weekday given) to the nearest such date that isn't long past."""
+    options = []
+    for year in (today.year - 1, today.year, today.year + 1):
+        try:
+            day = datetime.strptime(f"{month_day[:3]} {month_day.split()[-1]} {year}", "%b %d %Y")
+        except (ValueError, IndexError):
+            continue
+        if -60 <= (day.date() - today).days <= 300:
+            options.append(day.date())
+    if not options:
+        raise ReadError(f"can't place the date {month_day}")
+    return min(options, key=lambda day: abs((day - today).days))
+
+
 def date_without_year(weekday: str, month_day: str, today: date) -> date:
     """Resolve "Wednesday", "Jan 20" to the nearest such date that isn't long past."""
     options = []

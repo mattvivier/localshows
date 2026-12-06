@@ -26,5 +26,55 @@
     "town": "Saugerties",
     "reader": "dice",
     "url": "https://dice.fm/venue/the-local-gx3p"
+  },
+  {
+    "id": "assembly",
+    "name": "Assembly",
+    "town": "Kingston",
+    "reader": "squarespace",
+    "url": "https://www.assemblykingston.com/events"
+  },
+  {
+    "id": "tubbys",
+    "name": "Tubby's",
+    "town": "Kingston",
+    "reader": "squarespace",
+    "url": "https://www.tubbyskingston.com/calendar"
+  },
+  {
+    "id": "upac",
+    "name": "UPAC",
+    "town": "Kingston",
+    "reader": "bardavon",
+    "url": "https://www.bardavon.org/",
+    "location": "UPAC"
+  },
+  {
+    "id": "tempo",
+    "name": "Tempo",
+    "town": "Kingston",
+    "reader": "tempo",
+    "url": "https://tempokingston.org/events-list/upcoming-events/"
+  },
+  {
+    "id": "keegan-ales",
+    "name": "Keegan Ales",
+    "town": "Kingston",
+    "reader": "keegan",
+    "url": "https://www.keeganales.com/events/"
+  },
+  {
+    "id": "unicorn-bar",
+    "name": "Unicorn Bar",
+    "town": "Kingston",
+    "reader": "unicorn",
+    "url": "https://www.unicornkingston.com/calendar"
+  },
+  {
+    "id": "rough-draft",
+    "name": "Rough Draft",
+    "town": "Kingston",
+    "reader": "rough_draft",
+    "url": "https://www.roughdraftny.com/events"
   }
 ]
