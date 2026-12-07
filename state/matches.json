@@ -95,6 +95,12 @@
     "how": "2 same names; nothing tells them apart",
     "status": "unsure"
   },
+  "bob dylan entire studio discography dj nights vol 3": {
+    "artist": null,
+    "checked": "2026-12-07",
+    "how": "not found",
+    "status": "none"
+  },
   "body and cel genesis": {
     "artist": "1VFYpTpgmp7ANXqok2dTg3",
     "checked": "2026-12-06",
@@ -1000,6 +1006,12 @@
     "checked": "2026-12-06",
     "how": "2 same names; nothing tells them apart",
     "status": "unsure"
+  },
+  "sean schulich": {
+    "artist": "5ZkHZSTBVvuZw4PWbzsT3G",
+    "checked": "2026-12-07",
+    "how": "name",
+    "status": "matched"
   },
   "shambles": {
     "artist": null,
