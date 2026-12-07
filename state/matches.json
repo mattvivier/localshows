@@ -167,6 +167,12 @@
     "how": "name",
     "status": "matched"
   },
+  "charlie thurmans tinker street blues": {
+    "artist": null,
+    "checked": "2026-12-07",
+    "how": "2 same names; nothing tells them apart",
+    "status": "unsure"
+  },
   "cheo y los consentidos de la casa": {
     "artist": null,
     "checked": "2026-12-06",
@@ -659,6 +665,12 @@
     "how": "name",
     "status": "matched"
   },
+  "major mayhem": {
+    "artist": null,
+    "checked": "2026-12-07",
+    "how": "only look-alikes",
+    "status": "unsure"
+  },
   "make the yuletide gay": {
     "artist": null,
     "checked": "2026-12-06",
@@ -887,6 +899,18 @@
     "how": "the venue's write-up names their people or records",
     "status": "matched"
   },
+  "queer line dancing": {
+    "artist": null,
+    "checked": "2026-12-07",
+    "how": "not found",
+    "status": "none"
+  },
+  "queeraoke": {
+    "artist": null,
+    "checked": "2026-12-07",
+    "how": "not found",
+    "status": "none"
+  },
   "rachael and vilray": {
     "artist": "3UHyuBA5qay3xcxFr3Z1Y9",
     "checked": "2026-12-06",
@@ -1091,6 +1115,12 @@
     "how": "not found",
     "status": "none"
   },
+  "teresa": {
+    "artist": null,
+    "checked": "2026-12-07",
+    "how": "one-word name; nothing confirms it",
+    "status": "unsure"
+  },
   "this is the kit": {
     "artist": "0ZUyFEafMwocvApBjTXvdo",
     "checked": "2026-12-06",
@@ -1222,6 +1252,12 @@
     "checked": "2026-12-06",
     "how": "name",
     "status": "matched"
+  },
+  "writing group": {
+    "artist": null,
+    "checked": "2026-12-07",
+    "how": "only look-alikes",
+    "status": "unsure"
   },
   "wygalator record release": {
     "artist": null,

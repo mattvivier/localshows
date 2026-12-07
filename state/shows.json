@@ -425,16 +425,6 @@
   ],
   "colony": [
     {
-      "day": "2026-12-06",
-      "description": "Celebrate Jerry’s big 75th with The Shambles, Jay Collins, and Martee Lebow bringing the party fun live!",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "The Shambles ft Jay Collins and Martee Lebow - Jerry’s 75th Birthday show",
-      "url": "https://www.eventbrite.com/e/the-shambles-ft-jay-collins-and-martee-lebow-jerrys-75th-birthday-show-tickets-2003778168442",
-      "venue": "colony"
-    },
-    {
       "day": "2026-12-07",
       "description": "Every Monday from 8 - 11pm!",
       "lineup": [],
@@ -877,16 +867,6 @@
   ],
   "keegan-ales": [
     {
-      "day": "2026-12-06",
-      "description": "Free Show",
-      "lineup": [],
-      "start": "14:00",
-      "support": "",
-      "title": "Nancy & the Re-Petes",
-      "url": "https://www.keeganales.com/event/nancy-donnelly-quartet/",
-      "venue": "keegan-ales"
-    },
-    {
       "day": "2026-12-08",
       "description": "Free Admission",
       "lineup": [],
@@ -975,19 +955,19 @@
       "title": "Trivia Break Tuesdays with Andre",
       "url": "https://www.keeganales.com/event/trivia-break-tuesdays-andre-13/",
       "venue": "keegan-ales"
+    },
+    {
+      "day": "2026-12-24",
+      "description": "",
+      "lineup": [],
+      "start": "12:00",
+      "support": "",
+      "title": "Merry Christmas Eve! Open 12pm – 5pm",
+      "url": "https://www.keeganales.com/event/christmas-eve-saturday/",
+      "venue": "keegan-ales"
     }
   ],
   "pearl-moon": [
-    {
-      "day": "2026-12-06",
-      "description": "Make your Sunday a little more memorable with the Tillson Ensemble bringing an afternoon of captivating live music to Pearl Moon. Settle in for a leisurely brunch, savor delicious food and drinks, and enjoy an engaging musical experience that makes the perfect soundtrack to a Hudson Valley Sunday!",
-      "lineup": [],
-      "start": "11:00",
-      "support": "",
-      "title": "Sunday Brunch w/ Tillson Ensemble",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
     {
       "day": "2026-12-09",
       "description": "Wednesday evening live piano sessions series, featuring Brian Mitchell for a free dinner show.",
@@ -1070,21 +1050,21 @@
     },
     {
       "day": "2026-12-18",
-      "description": "Dinner & a show featuring Brian Mitchell & Friends, performing gutbucket blues & New Orleans R&B.",
-      "lineup": [],
-      "start": "19:30",
-      "support": "",
-      "title": "Brian Mitchell & Friends",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
-    {
-      "day": "2026-12-18",
       "description": "Make Pearl Moon part of your holiday celebration with an unforgettable evening of Christmas music, festive cheer, and dazzling live entertainment starring Brian Mitchell. Enjoy a special dinner-show experience filled with seasonal favorites, holiday magic, delicious food, and great drinks—the perfect way to celebrate the most wonderful time of the year! CLICK HERE to reserve your seats!",
       "lineup": [],
       "start": "19:30",
       "support": "",
       "title": "A Very Merry Christmas Spectacular with Brian Mitchell!",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-19",
+      "description": "Local talent Charlie Thurman's blues dinner show",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Charlie Thurman's Tinker Street Blues",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     },
@@ -1299,39 +1279,9 @@
       "title": "Upstate Reads Book Club: How to Share an Egg",
       "url": "https://www.roughdraftny.com/events/2026/dec-upstate-reads-6j8e2",
       "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-06",
-      "description": "",
-      "lineup": [],
-      "start": "17:00",
-      "support": "",
-      "title": "Staged Reading: Thornton Wilder's 'The Long Christmas Dinner'",
-      "url": "https://www.roughdraftny.com/events/2026/12/lcd-festival",
-      "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-06",
-      "description": "Please join us for Kids’ Story Hour from 10:30 to 11:00. Singer, performer, and storyteller extraordinaire, Jason Vance will lead this fun and lively event for children of all ages. Be sure to arrive in plenty of time to get a delicious drink and snack from the bar before you settle in with your favorite little one(s) for some stories and music.",
-      "lineup": [],
-      "start": "10:30",
-      "support": "",
-      "title": "Kids' Story Hour With Jason Vance",
-      "url": "https://www.roughdraftny.com/events/2026/dec-vance",
-      "venue": "rough-draft"
     }
   ],
   "tempo": [
-    {
-      "day": "2026-12-06",
-      "description": "",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "Mr Sun Plays Duke Ellington’s Nutcracker Suite",
-      "url": "https://tempokingston.org/events/mr_sun_plays_nutcracker/",
-      "venue": "tempo"
-    },
     {
       "day": "2026-12-08",
       "description": "",
@@ -1474,16 +1424,6 @@
     }
   ],
   "the-local": [
-    {
-      "day": "2026-12-06",
-      "description": "An Evening with **Afropop Worldwide** includes the film ***Festival in the Desert: The Tent Sessions (Timbuktu, Mali)*** shown at The Orpheum's Mark Theater (around the corner) followed by a concert at The Local with the amazing **Mandingo Ambassadors** and **West African food** available to purchase by Cafe Drake.\n\nIn January, 2003, Afropop's Sean Barlow and Banning Eyre borrowed two movie cameras and headed to the Malian desert to attend the fourth Festival in the Desert. In the rolling white dunes outside Timbuktu, organizers constructed a sound stage and presented three nights of music from Ali Farka Touré, Oumou Sangaré, Lobi Traoré, Tartit, Lojo, Tinariwen and Robert Plant, among others. The Afropop team filmed intimate daytime performances in tents around the site, and spoke deeply with artists about that era’s newfound peace in northern Mali. The resulting film captures a moment of hope and solidarity not to be repeated in our time, not to mention spine-tingling performances by some of Mali’s greatest hidden talents.\n\nIn subsequent years, as security conditions deteriorated, the Festival was moved into Timbuktu. Its final edition came in 2012, just as Tuareg and Islamist rebels seized control of the region, igniting conflicts that continue to this day. This film stands today as a record of a poignant but perilous time in this fantastically rich musical country. Barlow and Eyre will deliver brief remarks before the screening.\n\n**The Mandingo Ambassadors,** led by veteran Guinean guitarist and maestro Mamady Kouyaté, capture the thrilling sound of Guinea's famous dance bands of the 1960s and '70s. Since 2007, the band has hosted Wednesday night residency at Barbes in Brooklyn, generally before a room full of dancers. Echoing legendary bands of Guinea, like Bembeya Jazz, Horoya Band and Bala et ses Baladins, Kouytaté and his musicians continue to inspire listeners and dancers with the spirit of Conakry, Guinea, where, incidentally, Ali Farka Touré first began playing guitar back in 1956. A dance set from the Mandingo Ambassadors will cap an evening of celebration and reflection of the West African past.\n\nPeabody Award-winning **Afropop Worldwide** promotes understanding and enjoyment of contemporary African and diaspora music on public radio, online (afropop.org) and social media. Launched by NPR in 1988 (airing locally on the WAMC network since then) and hosted by African broadcast personality Georges Collinet, Afropop was the first nationally distributed broadcast showcase for African music in the U.S. media. The program introduced American listeners to the greats—Youssou N’Dour, Angelique Kidjo, Oumou Sangare, Gilberto Gil, and others and took them to Lagos, Havana, Kinshasa, Cairo, Paris and other cultural capitals. Afropop Worldwide showcases artists and their work in cultural and historic context, across the generational spectrum, building community in support of artists’ narratives, live performances, album and video releases, and varied collaborative projects. In Afropop productions, music becomes a lens for exploring contemporary and traditional perspectives on women’s rights, climate change, governance and other issues that define our shared future.\n\n**4:30pm** doors open at The Orpheum's Mark Theater (around the corner at 156 Main St)  \n**5:00pm** talk with filmmakers followed by film  \n**6pm** doors open at The Local (around the corner); West African food is available to purchase  \n**7pm** concert with Mandingo Ambassadors at The Local\n\nTicket covers film and performance unless you purchased concert only tix.\n\nDue to capacity limitations of The Mark Theater at Upstate Films, everyone wishing to see the film (including children) must have a ticket in order to get into the film. If you are only coming for the West African food pop-up and music portion of the evening at The Local, the usual child ticket policy is in place and child tickets can be purchased at 6pm when the doors open at The Local.\n\nWest African food by Cafe Drake will be available to purchase at The Local plus beer, wine, sake, refreshments are available\n\nADA notes: The Mark Theater at The Orpheum is not wheelchair accessible. The Local is wheelchair accessible. If you require ADA access at The Local, please let us know 24 hours in advance by emailing: thelocalsaugerties@gmail.com or call us to coordinate 845-247-5078\n\n\\--- FAQ on tickets, seating, students, photography/video, parking, ADA and more can be found at TheLocalSaugerties.com\n\n*A collaboration between Upstate Films, Afropop Worldwide and The Local*",
-      "lineup": [],
-      "start": "17:00",
-      "support": "",
-      "title": "An Evening with Public Radio's Afropop Worldwide: Film, Music, Food",
-      "url": "https://dice.fm/event/2wap56-an-evening-with-public-radios-afropop-worldwide-film-music-food-6th-dec-the-local-saugerties-tickets",
-      "venue": "the-local"
-    },
     {
       "day": "2026-12-09",
       "description": "A free series at The Local curated by Mike Amari/Chosen Family in partnership with Wave Farm’s WGXC featuring Hudson Valley artists performing original music.\n\nThe trio consists of percussionist Booker Stardrum (SML, Photay, Lisel, Wendy Eisenberg, Jefre Cantu-Ledesma), saxophonist Will Epstein (Nicolás Jaar, Photay, DARKSIDE, Dave Harrington), and synth player Ben Vida (Marina Rosenfeld, YarnWire, Lea Bertucci, Tyondai Braxton).\n\nThe sound of Magic Object—a polymetric blend of improv and pulse minimalism for saxophone, drums, and Moog—doesn’t really sound anything like any of their many other ensembles or respective solo projects. It was only while making Magic Object that Play Time realized they were a band at all.\n\nThe roots of the trio date to 2020, when Will and then Booker moved to the Hudson Valley where Ben was already living. The three got into the habit of playing together and soon realized that their sessions felt fundamentally different from making music in Brooklyn. Where those experiences were rushed and cramped, a new sense of time and space now suggested itself. They were improvising, but it wasn’t just a free-for-all; they found themselves listening to each other in new ways.\n\n“We all have our painterly solo projects,” Will says—where, Booker adds, “we do a lot of studio arranging and thinking and composition that takes shape over a period of time.” Play Time, on the other hand, is all about being in the moment. That spontaneity was key to the process of recording the album. They booked two days in their friend’s studio, a converted wooden barn. They jammed for seven or eight hours each day. They then edited down the portions they liked best, and added very judicious overdubs designed to enhance the original recordings without fundamentally altering them, staying true to the spirit of the sessions.\n\nThe result is something like a snapshot and a mission statement all rolled into one. “You’re hearing us discover the voice of the band in real time,” Ben says. “We finished those sessions and we were like, ‘Oh, that’s what our band sounds like now.’” Now, with Magic Object, the rest of us get to find out too.\n\nhttps://balmat.bandcamp.com/album/magic-object\n\n  \nhttps://www.youtube.com/watch?v=lABsWsSyHag\n\n**About Local Waves:**\n\n\"*We need to think small. We need to think local. When all the music ever created is a swipe away on your phone, it's easy to miss the incredible original artists who are making and releasing music right here in the Hudson Valley. This series will serve as an expansion of the Local Waves radio show I co-created with WGXC (which plays all new, local music every Friday 8pm) to further highlight these acts with a free, monthly concert in a fantastic venue at The Local. I hope that folks will use this series as a way of discovering new artists, and getting to know their neighbors in the process.*\" - Mike Amari\n\n**This series is free, but you can support with a donation at the door. Bar and pierogi available.**\n\nRSVP recommended",
@@ -2317,6 +2257,46 @@
       "venue": "unicorn-bar"
     },
     {
+      "day": "2027-01-06",
+      "description": "On Wednesday, January 6th , join us for first Queer Trivia of 2027 with Diana Dysentery! Come with your...",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Queer Trivia Wednesdays with Diana Dysentery",
+      "url": "https://www.viewcy.com/event/queer_trivia_wednesda_30",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-01-07",
+      "description": "Join us on Thursday, January 7th for the next edition of our monthly event: Queer Line Dancing 💃🪩 Come...",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Queer Line Dancing - First Thursdays",
+      "url": "https://www.viewcy.com/event/queer_line_dancing__22",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-01-08",
+      "description": "Join us for the next edition of our Writing Group, hosted by Teresa! ✨ This guided and structured event...",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Writing Group with Teresa",
+      "url": "https://www.viewcy.com/event/writing_group_with_te_12",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-01-08",
+      "description": "Join us on Friday, January 8th , for QUEERAOKE with Major Mayhem! 🤩 Start 2027 loud and proud on...",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Queeraoke with Major Mayhem",
+      "url": "https://www.viewcy.com/event/queeraoke_with_major_28",
+      "venue": "unicorn-bar"
+    },
+    {
       "day": "2027-03-02",
       "description": "The Legendary Jonathan Richman featuring Tommy Larkins on the drums will return to their favorite haunt: Unicorn Bar in...",
       "lineup": [],
@@ -2328,16 +2308,6 @@
     }
   ],
   "upac": [
-    {
-      "day": "2026-12-06",
-      "description": "",
-      "lineup": [],
-      "start": "14:00",
-      "support": "Ulster Dance Company Presents",
-      "title": "A Christmas Carol",
-      "url": "https://www.bardavon.org/shows/a-christmas-carol-sun-dec-6/",
-      "venue": "upac"
-    },
     {
       "day": "2026-12-11",
       "description": "",
