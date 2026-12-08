@@ -1,4 +1,16 @@
 {
+  "a weekly queer community hang": {
+    "artist": null,
+    "checked": "2026-12-08",
+    "how": "not found",
+    "status": "none"
+  },
+  "a weekly queer community hangout": {
+    "artist": null,
+    "checked": "2026-12-08",
+    "how": "not found",
+    "status": "none"
+  },
   "aaron parks little big": {
     "artist": null,
     "checked": "2026-12-06",
@@ -62,6 +74,12 @@
   "bean tones": {
     "artist": "6Wxb4Zhq1Q5WEuwEntvCIZ",
     "checked": "2026-12-06",
+    "how": "name",
+    "status": "matched"
+  },
+  "bela fleck edmar castaneda and antonio sanchez": {
+    "artist": "2ka8z2lwkcp13fG8Wyv3xU",
+    "checked": "2026-12-08",
     "how": "name",
     "status": "matched"
   },
@@ -329,6 +347,12 @@
     "how": "one-word name; nothing confirms it",
     "status": "unsure"
   },
+  "dylan doyle band": {
+    "artist": null,
+    "checked": "2026-12-08",
+    "how": "3 same names; nothing tells them apart",
+    "status": "unsure"
+  },
   "easy sweetheart": {
     "artist": "4UgiSvGmDx346FIIAhMDzu",
     "checked": "2026-12-06",
@@ -567,6 +591,12 @@
     "artist": null,
     "checked": "2026-12-06",
     "how": "3 same names; nothing tells them apart",
+    "status": "unsure"
+  },
+  "kingston high school jazz ensemble": {
+    "artist": null,
+    "checked": "2026-12-08",
+    "how": "only look-alikes",
     "status": "unsure"
   },
   "knk night kingston": {
@@ -838,6 +868,12 @@
     "checked": "2026-12-06",
     "how": "name",
     "status": "matched"
+  },
+  "old gods of appalachia": {
+    "artist": null,
+    "checked": "2026-12-08",
+    "how": "not found",
+    "status": "none"
   },
   "ominous seapods": {
     "artist": "3jqiTNj4gloRrr3i323tim",
