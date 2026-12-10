@@ -83,43 +83,11 @@
         "2NKwgVIIXyBQT6wt5l58K7"
       ]
     ],
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   "bearsville": {
     "playlist": "79KbaMeGHEuq6Wm2ihProT",
     "tracks": [
-      [
-        "2026-12-08",
-        "26uHwSHlaK5mskSMhbRod3"
-      ],
-      [
-        "2026-12-08",
-        "72i7dwVrHdfDnr3qmINh5U"
-      ],
-      [
-        "2026-12-08",
-        "2eEj2cIxdU4wm47z7UBMIC"
-      ],
-      [
-        "2026-12-08",
-        "6taF1d0EWzWtwXp0laNBoR"
-      ],
-      [
-        "2026-12-08",
-        "4vYyJZNWs75ksQahPgcMcB"
-      ],
-      [
-        "2026-12-08",
-        "1gus1NMkhoa9HqHflUh4f0"
-      ],
-      [
-        "2026-12-08",
-        "6tvjxeSpnf2VDL5XBSoEMh"
-      ],
-      [
-        "2026-12-08",
-        "5vJZmjVGfEBNAEwaEv3xTl"
-      ],
       [
         "2026-12-09",
         "2rcXD6VbiH3QPrGvqoMfy9"
@@ -529,7 +497,7 @@
         "5ELh2Z5kTNCWqa3OgzClpT"
       ]
     ],
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   "colony": {
     "playlist": "2A1BlXHneZdJUmklEk9qk9",
@@ -823,7 +791,7 @@
         "7MkTQjk66d8yfyCD98uMIF"
       ]
     ],
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   "pearl-moon": {
     "playlist": "4Wg3uBhWLIbkyZZdTKwChs",
@@ -853,7 +821,7 @@
         "65kfn5WESLBgfTq0C1Efsq"
       ]
     ],
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   "tempo": {
     "playlist": "2XXBRp0wpQmy8eWinRAtwi",
@@ -939,7 +907,7 @@
         "7viBGl9bK51l8JokQ6nhP4"
       ]
     ],
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   "the-local": {
     "playlist": "44mvudYR7EzEAd8EMa7k2G",
@@ -1269,6 +1237,26 @@
         "3irZR0M4ZavReOzWC2S3KY"
       ],
       [
+        "2027-04-16",
+        "3YLqvI4mIynHBm5oZd3kcp"
+      ],
+      [
+        "2027-04-16",
+        "1jQrEqbsOc7k3pW8MIoLSs"
+      ],
+      [
+        "2027-04-16",
+        "5sUsgc1pSTachbzqX4hF85"
+      ],
+      [
+        "2027-04-16",
+        "2PJwWNB33suaiOHw4AaJ6Z"
+      ],
+      [
+        "2027-04-16",
+        "0C6ufbH50Xb6ZiKHqJocIT"
+      ],
+      [
         "2027-04-17",
         "1xvhK48sWLpp2sFdgl3Sxr"
       ],
@@ -1309,43 +1297,11 @@
         "6FrnS1Hb0mp7dLwvu3zNlV"
       ]
     ],
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   "tubbys": {
     "playlist": "1nudszUmTVqpHm3b1rz32B",
     "tracks": [
-      [
-        "2026-12-08",
-        "5ISZ5PHuaHMbRTLdwden0M"
-      ],
-      [
-        "2026-12-08",
-        "7ad52mxZvLQHaCLTA4afX9"
-      ],
-      [
-        "2026-12-08",
-        "4uvanSNfNlCdryYPm3DZWs"
-      ],
-      [
-        "2026-12-08",
-        "3RxcuWdAvtCBgbO84P4cc2"
-      ],
-      [
-        "2026-12-08",
-        "6Pn02SExfeFCs3Mitaoow2"
-      ],
-      [
-        "2026-12-08",
-        "4oTBfntnFxgG4Gx6wwsfLR"
-      ],
-      [
-        "2026-12-08",
-        "3kDLl2y0m4sDzYVc19t8Ar"
-      ],
-      [
-        "2026-12-08",
-        "5wNOMMQRqYORYMM004Ix9c"
-      ],
       [
         "2026-12-09",
         "4gBREBTvzMr5Ui2XcFdDao"
@@ -1719,7 +1675,7 @@
         "5y18LY00HqyudK4a0erVDj"
       ]
     ],
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   "unicorn-bar": {
     "playlist": "0J1wfsbg3h70WCqZc6INKr",
@@ -1737,7 +1693,7 @@
         "5QGSH7lU62QaD1eZ35EbcM"
       ]
     ],
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   "upac": {
     "playlist": "1TnIaqR4vhMqLQu9BwYAxt",
@@ -1803,6 +1759,6 @@
         "1zumEs025EDentPEdXZ8rq"
       ]
     ],
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   }
 }

@@ -209,6 +209,12 @@
     "how": "name",
     "status": "matched"
   },
+  "chimera": {
+    "artist": null,
+    "checked": "2026-12-09",
+    "how": "4 same names; nothing tells them apart",
+    "status": "unsure"
+  },
   "chris wells and the silver spaceship": {
     "artist": null,
     "checked": "2026-12-06",
@@ -272,6 +278,12 @@
   "dead mans waltz": {
     "artist": "2LDSbmXlRK6MC1uSeVfXdt",
     "checked": "2026-12-06",
+    "how": "name",
+    "status": "matched"
+  },
+  "debashish bhattacharya": {
+    "artist": "1gluErp8xTWWbjs6kh3Qjb",
+    "checked": "2026-12-09",
     "how": "name",
     "status": "matched"
   },
@@ -933,6 +945,12 @@
     "artist": null,
     "checked": "2026-12-06",
     "how": "6 same names; nothing tells them apart",
+    "status": "unsure"
+  },
+  "pro wrestling": {
+    "artist": null,
+    "checked": "2026-12-09",
+    "how": "only look-alikes",
     "status": "unsure"
   },
   "prof louie and the crowmatix": {

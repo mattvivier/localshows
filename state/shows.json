@@ -1,16 +1,6 @@
 {
   "assembly": [
     {
-      "day": "2026-12-08",
-      "description": "MUSICAL GUEST: AL OLENDER Doors 7pm / Show 8pm Tickets + Info",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "Welcome to Night Vale: Murder Night in Blood Forest",
-      "url": "https://www.assemblykingston.com/events/welcome-to-night-vale",
-      "venue": "assembly"
-    },
-    {
       "day": "2026-12-09",
       "description": "FROM LITTLE FEAT Doors 7pm / Show 8pm Presented by Radio Woodstock Tickets & Info",
       "lineup": [],
@@ -68,6 +58,16 @@
       "support": "",
       "title": "Squalid Gold: Stand-Up Comedy Showcase",
       "url": "https://www.assemblykingston.com/events/squalid-gold-stand-up-comedy-showcase-2",
+      "venue": "assembly"
+    },
+    {
+      "day": "2027-01-29",
+      "description": "ORANGE CRUSH PRESENTS: PRODUCE FRESH LIVE MUSIC BY GRAMPFATHER Tickets + Info",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "PRO WRESTLING + LIVE MUSIC",
+      "url": "https://www.assemblykingston.com/events/pro-wrestling-live-music-1",
       "venue": "assembly"
     },
     {
@@ -132,16 +132,6 @@
     }
   ],
   "bearsville": [
-    {
-      "day": "2026-12-08",
-      "description": "",
-      "lineup": [],
-      "start": "19:00",
-      "support": "with Tyler Ramsey",
-      "title": "The Wood Brothers",
-      "url": "https://bearsvilletheater.com/event/the-wood-brothers",
-      "venue": "bearsville"
-    },
     {
       "day": "2026-12-09",
       "description": "",
@@ -907,16 +897,6 @@
   ],
   "keegan-ales": [
     {
-      "day": "2026-12-08",
-      "description": "Free Admission",
-      "lineup": [],
-      "start": "18:30",
-      "support": "",
-      "title": "Trivia Break Tuesdays with Andre",
-      "url": "https://www.keeganales.com/event/trivia-break-tuesdays-andre-10/",
-      "venue": "keegan-ales"
-    },
-    {
       "day": "2026-12-10",
       "description": "Free Admission 21+",
       "lineup": [],
@@ -1004,6 +984,26 @@
       "support": "",
       "title": "Merry Christmas Eve! Open 12pm – 5pm",
       "url": "https://www.keeganales.com/event/christmas-eve-saturday/",
+      "venue": "keegan-ales"
+    },
+    {
+      "day": "2026-12-25",
+      "description": "Closed all day",
+      "lineup": [],
+      "start": "07:00",
+      "support": "",
+      "title": "Closed for Christmas!",
+      "url": "https://www.keeganales.com/event/merry-christmas/",
+      "venue": "keegan-ales"
+    },
+    {
+      "day": "2026-12-29",
+      "description": "Free Admission",
+      "lineup": [],
+      "start": "18:30",
+      "support": "",
+      "title": "Trivia Break Tuesdays with Andre",
+      "url": "https://www.keeganales.com/event/trivia-break-tuesdays-andre-2/",
       "venue": "keegan-ales"
     }
   ],
@@ -1299,29 +1299,9 @@
       "title": "Last day for guaranteed holiday shipping!",
       "url": "https://www.roughdraftny.com/events/2026/12/10/last-day-for-guaranteed-holiday-shipping",
       "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-08",
-      "description": "The Usual Suspects Book Club is a mystery/thriller book club, hosted by Raya Dennis. This group meets the second Tuesday of every month at our communal table. December’s book is Murder Bimbo by Rebecca Novack.",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "The Usual Suspects Book Club: MURDER BIMBO by Rebecca Novack",
-      "url": "https://www.roughdraftny.com/events/2026/dec-tus-ghrcz-6bebm",
-      "venue": "rough-draft"
     }
   ],
   "tempo": [
-    {
-      "day": "2026-12-08",
-      "description": "",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "TEMPO Uncharted: Opening With The Creative Music Studio Improvisers Orchestra",
-      "url": "https://tempokingston.org/events/tempo_uncharted_december_2026/",
-      "venue": "tempo"
-    },
     {
       "day": "2026-12-10",
       "description": "",
@@ -1450,6 +1430,16 @@
       "support": "",
       "title": "Swing Social with Krisha & the Krew",
       "url": "https://tempokingston.org/events/swing_social_with_krisha/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2027-02-03",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "TEMPO Uncharted Featuring Chimera",
+      "url": "https://tempokingston.org/events/tempo_uncharted_chimera/",
       "venue": "tempo"
     },
     {
@@ -1741,6 +1731,18 @@
       "venue": "the-local"
     },
     {
+      "day": "2027-04-16",
+      "description": "World renowned virtuoso **Pandit Debashish Bhattacharya** has pioneered the Hindustani slide guitar and is the undisputed master of this demanding technique. With a career spanning over 45 years, Debashish has performed live and recorded with Ustad Zakir Hussain, Pandit Ravi Shankar, John McLaughlin (who said that Debashish “has no equal” among slide guitarists), Jerry Douglas, Derek Trucks and many other renowned musicians.\n\nDebashish made his first radio performance at the age of four, and has been winning accolades and mesmerizing audiences ever since. He studied with some of the great gurus of Indian music, including Brij Bhushan Kabra and Ustad Ali Akbar Khan, and has recorded and performed with other modern masters from around the world including Ustad Zakir Hussain, John McLaughlin, U. Srinivas, Jerry Douglas, Ballake Sissoko, and Driss el Maloumi.\n\nThrough exhaustive research and experience, he has designed and patented four guitars for *raga* music all played lap style, with a small steel bar and finger picks: Chaturangui, a 24-string hollow-neck lap steel guitar that blends the features of a *sitar, sarod*, and *veena;* Gandharvi, a 14-string slide instrument; Anandi, a 4-string lap steel ukulele/mandolin and Pushpa Veena, a 25-string slide instrument featuring an animal-skin top.\n\nIn the venerable Indian tradition of families passing artistic skill down through generations, Debashish's son **Suryadipta** has developed impressive musicianship under his father’s tutelage and will join his father for this event.\n\nThey will be joined by tabla (percussion) player **Ehren Hanson** who began learning *tabla* at age 15 and in 2000 became a disciple of legendary *tabla* maestro Pandit Anindo Chatterjee, with whom he has been a dedicated disciple ever since.\n\nIndian food will be available for purchase.",
+      "lineup": [
+        "Debashish Bhattacharya"
+      ],
+      "start": "20:00",
+      "support": "",
+      "title": "Indian Slide Guitar: Pandit Debashish Bhattacharya & Suryadipta Bhattacharya",
+      "url": "https://dice.fm/event/bb99av-indian-slide-guitar-pandit-debashish-bhattacharya-suryadipta-bhattacharya-16th-apr-the-local-saugerties-tickets",
+      "venue": "the-local"
+    },
+    {
       "day": "2027-04-17",
       "description": "NYC-based, award winning drummer/composer/educator Allison Miller engages her deep roots in improvisation as a vehicle to explore all music. Described by Paste magazine as a “Modern Jazz Icon in the Making,” Miller has released six albums with her long time band, BOOM TIC BOOM. Their current release, Get Some Good Dreams, is her most thrilling, immersive and ambitious release yet.\n\nThe music composed for this album stands apart as a major creative breakthrough for the drummer. Written during the most trying period of her life, Get Some Good Dreams, finds her turning personal and societal upheaval into music that engages and, more importantly, heals. Miller explains, “This music is hard-hitting but also very tender and vulnerable at times. The true message of this music is that through all that pain, I’ve acknowledged it and I’m searching for the good. And I’m willing to do the work to find the good, to be the good, and actually grieve instead of continuing to run from my grief.” The music ranges from feisty, angular post-bop to melodic, ethereal delights and intrepid free improvisation.\n\nDeparting from previous BOOM TIC BOOM efforts, it elevates a trumpet-and-alto frontline of real bop-rooted firepower, and it manages to feel flowing and grooving even when it’s deeply cerebral. Joining Miller are some of the finest players and improvisers of their respective generations.\n\nBOOM TIC BOOM is Caroline Davis - alto, Jason Palmer - trumpet, Shamie Royston - piano, and Aidan Taylor- bass.\n\n“Miller…a player of extraordinary power and imagination.” - The New York Times “\n\n“...Miller's craftiness as a percussionist is met by her ingenuity as a composer and group conceptualist.” -The New Yorker.",
       "lineup": [],
@@ -1785,18 +1787,8 @@
   ],
   "tubbys": [
     {
-      "day": "2026-12-08",
-      "description": "We’ll have some tickets for sale at the door DOORS 7 / MUSIC 8 “Sometimes life gets so dark, it starts to feel like a bad trip,” at least that’s how Lily Seabird reflects on the seasons that led to the making of her new record, Lightspheres on Their Way. Seabird’s third record in as many years for Lame-O Records deals in mortality and reverence for the innately human, piecing her troubadour-ish folk to a grungy rock sentimentality. Though born from a period of reckoning and renewal, Seabird orients Lightspheres on Their Way around a holistic realism that buoys the spirit, with loose, earthy arrangements that meet intensity and depth with both twangy spaciousness and searing drive.",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "LILY SEABIRD + ELIZA NIEMI",
-      "url": "https://www.tubbyskingston.com/calendar/lily-seabird-eliza-niemi",
-      "venue": "tubbys"
-    },
-    {
       "day": "2026-12-09",
-      "description": "TICKETS DOORS 7 / MUSIC 8 BCMC ’s groove-based understanding/space-based alignment of purpose is two-headed (four-handed) intuition in music, aurally forming whenever playing, composing, improvising, or all the above. Cooper Crain (Bitchin Bajas) on organ & synth and Bill MacKay on guitar. Gift Horse : Now a trio, guitarist Ryley Walker joins electronic experimentalists Matthew Hord and Jonathan Schenke for an album that re-contextualizes and expands the group’s early sound. The dusted digital beat framework and expansive FM tones remain, now reinforced by a deep dive into self-sampling and Walker’s intricate guitar work immersed within the sine waves",
+      "description": "Tickets available at the door DOORS 7 / MUSIC 8 BCMC ’s groove-based understanding/space-based alignment of purpose is two-headed (four-handed) intuition in music, aurally forming whenever playing, composing, improvising, or all the above. Cooper Crain (Bitchin Bajas) on organ & synth and Bill MacKay on guitar. Gift Horse : Now a trio, guitarist Ryley Walker joins electronic experimentalists Matthew Hord and Jonathan Schenke for an album that re-contextualizes and expands the group’s early sound. The dusted digital beat framework and expansive FM tones remain, now reinforced by a deep dive into self-sampling and Walker’s intricate guitar work immersed within the sine waves",
       "lineup": [],
       "start": "19:00",
       "support": "",
@@ -2174,16 +2166,6 @@
       "support": "",
       "title": "MIC MOTHER: A Queer Comedy Open Mic!",
       "url": "https://www.viewcy.com/event/mic_mother_a_queer_c_18",
-      "venue": "unicorn-bar"
-    },
-    {
-      "day": "2026-12-10",
-      "description": "It's your newest holiday tradition! On Thursday, December 10th , don your gay apparel and cozy up next to...",
-      "lineup": [],
-      "start": "20:30",
-      "support": "",
-      "title": "Unicorn Bar presents: Make the Yuletide Gay!",
-      "url": "https://www.viewcy.com/event/unicorn_bar_presents_35",
       "venue": "unicorn-bar"
     },
     {
