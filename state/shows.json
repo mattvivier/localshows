@@ -1,16 +1,6 @@
 {
   "assembly": [
     {
-      "day": "2026-12-09",
-      "description": "FROM LITTLE FEAT Doors 7pm / Show 8pm Presented by Radio Woodstock Tickets & Info",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "Fred Tackett & Scott Sharrard",
-      "url": "https://www.assemblykingston.com/events/fred-tackett-amp-scott-sharrard",
-      "venue": "assembly"
-    },
-    {
       "day": "2026-12-29",
       "description": "MONA FREAKA Doors 7pm / Show 8pm Tickets + Info",
       "lineup": [],
@@ -42,7 +32,7 @@
     },
     {
       "day": "2027-01-16",
-      "description": "ALL-FEMALE SPANISH NUEVO FLAMENCO Doors 7pm / Show 8pm Tickets + Info",
+      "description": "ALL-FEMALE SPANISH NUEVO FLAMENCO Doors 7pm / Show 8pm PRE-SHOW PINTXO PARTY AT MIRADOR (5pm) Tickets + Info",
       "lineup": [],
       "start": "19:00",
       "support": "",
@@ -132,16 +122,6 @@
     }
   ],
   "bearsville": [
-    {
-      "day": "2026-12-09",
-      "description": "",
-      "lineup": [],
-      "start": "20:00",
-      "support": "with Stone Throwers",
-      "title": "Mihali presents: Mihalidaze",
-      "url": "https://bearsvilletheater.com/event/mihali-presents-mihalidaze",
-      "venue": "bearsville"
-    },
     {
       "day": "2026-12-11",
       "description": "",
@@ -454,16 +434,6 @@
     }
   ],
   "colony": [
-    {
-      "day": "2026-12-09",
-      "description": "Blues supergroup set to take the stage by storm - Wednesday, December 9th!",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "The Coryell/Butterfield Blues Project",
-      "url": "https://www.eventbrite.com/e/the-coryellbutterfield-blues-project-tickets-2003076884884",
-      "venue": "colony"
-    },
     {
       "day": "2026-12-10",
       "description": "New York Blues Hall of Fame artist Regina Bonelli returns to perform hits from her chart-topping albums and beloved blues/soul covers.",
@@ -907,6 +877,16 @@
       "venue": "keegan-ales"
     },
     {
+      "day": "2026-12-11",
+      "description": "Free Admission",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Andalucia Project",
+      "url": "https://www.keeganales.com/event/dual-andalusia/",
+      "venue": "keegan-ales"
+    },
+    {
       "day": "2026-12-12",
       "description": "Free Show!",
       "lineup": [],
@@ -995,29 +975,9 @@
       "title": "Closed for Christmas!",
       "url": "https://www.keeganales.com/event/merry-christmas/",
       "venue": "keegan-ales"
-    },
-    {
-      "day": "2026-12-29",
-      "description": "Free Admission",
-      "lineup": [],
-      "start": "18:30",
-      "support": "",
-      "title": "Trivia Break Tuesdays with Andre",
-      "url": "https://www.keeganales.com/event/trivia-break-tuesdays-andre-2/",
-      "venue": "keegan-ales"
     }
   ],
   "pearl-moon": [
-    {
-      "day": "2026-12-09",
-      "description": "Wednesday evening live piano sessions series, featuring Brian Mitchell for a free dinner show.",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Wednesday Piano Sessions: Featuring Brian Mitchell",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
     {
       "day": "2026-12-10",
       "description": "Thursday evening live jazz sessions series, featuring Tree of Life for a free dinner show.",
@@ -1115,6 +1075,26 @@
       "start": "11:00",
       "support": "",
       "title": "Sunday Brunch with Tree of Life Quartet featuring Sasha Grin!",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-23",
+      "description": "Wednesday evening live piano sessions series, with singer & pianist Brendan Bartow opening for soulful singer & songwriter Lindsey Webster.",
+      "lineup": [],
+      "start": "16:00",
+      "support": "",
+      "title": "Wednesday Piano Sessions: Featuring Brendan Bartow & Lindsey Webster",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2026-12-24",
+      "description": "Join us for a festive afternoon tea performance with pianist Scott Brown.",
+      "lineup": [],
+      "start": "14:00",
+      "support": "",
+      "title": "Afternoon Tea with Scott Brown on piano",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     },
@@ -1271,16 +1251,6 @@
       "venue": "rough-draft"
     },
     {
-      "day": "2026-12-11",
-      "description": "",
-      "lineup": [],
-      "start": "17:30",
-      "support": "",
-      "title": "Perry Foster Music",
-      "url": "https://www.roughdraftny.com/events/2026/12/11/perry-allen-music",
-      "venue": "rough-draft"
-    },
-    {
       "day": "2026-12-10",
       "description": "read like a writer",
       "lineup": [],
@@ -1356,7 +1326,7 @@
       "day": "2026-12-17",
       "description": "",
       "lineup": [],
-      "start": "19:00",
+      "start": "19:30",
       "support": "",
       "title": "Into the Ice with Seamus Egan and Maeve Gilchrist",
       "url": "https://tempokingston.org/events/seamus_egan_maeve_gilcrest/",
@@ -1423,6 +1393,16 @@
       "venue": "tempo"
     },
     {
+      "day": "2027-01-22",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Honky Tonk Dance Party with The Slide Stops",
+      "url": "https://tempokingston.org/events/the_slide_stops/",
+      "venue": "tempo"
+    },
+    {
       "day": "2027-01-28",
       "description": "",
       "lineup": [],
@@ -1430,6 +1410,16 @@
       "support": "",
       "title": "Swing Social with Krisha & the Krew",
       "url": "https://tempokingston.org/events/swing_social_with_krisha/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2027-01-29",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "De Fez a Jerez: A night of Flamenco/North African with Seffarine",
+      "url": "https://tempokingston.org/events/seffarine/",
       "venue": "tempo"
     },
     {
@@ -1454,16 +1444,6 @@
     }
   ],
   "the-local": [
-    {
-      "day": "2026-12-09",
-      "description": "A free series at The Local curated by Mike Amari/Chosen Family in partnership with Wave Farm’s WGXC featuring Hudson Valley artists performing original music.\n\nThe trio consists of percussionist Booker Stardrum (SML, Photay, Lisel, Wendy Eisenberg, Jefre Cantu-Ledesma), saxophonist Will Epstein (Nicolás Jaar, Photay, DARKSIDE, Dave Harrington), and synth player Ben Vida (Marina Rosenfeld, YarnWire, Lea Bertucci, Tyondai Braxton).\n\nThe sound of Magic Object—a polymetric blend of improv and pulse minimalism for saxophone, drums, and Moog—doesn’t really sound anything like any of their many other ensembles or respective solo projects. It was only while making Magic Object that Play Time realized they were a band at all.\n\nThe roots of the trio date to 2020, when Will and then Booker moved to the Hudson Valley where Ben was already living. The three got into the habit of playing together and soon realized that their sessions felt fundamentally different from making music in Brooklyn. Where those experiences were rushed and cramped, a new sense of time and space now suggested itself. They were improvising, but it wasn’t just a free-for-all; they found themselves listening to each other in new ways.\n\n“We all have our painterly solo projects,” Will says—where, Booker adds, “we do a lot of studio arranging and thinking and composition that takes shape over a period of time.” Play Time, on the other hand, is all about being in the moment. That spontaneity was key to the process of recording the album. They booked two days in their friend’s studio, a converted wooden barn. They jammed for seven or eight hours each day. They then edited down the portions they liked best, and added very judicious overdubs designed to enhance the original recordings without fundamentally altering them, staying true to the spirit of the sessions.\n\nThe result is something like a snapshot and a mission statement all rolled into one. “You’re hearing us discover the voice of the band in real time,” Ben says. “We finished those sessions and we were like, ‘Oh, that’s what our band sounds like now.’” Now, with Magic Object, the rest of us get to find out too.\n\nhttps://balmat.bandcamp.com/album/magic-object\n\n  \nhttps://www.youtube.com/watch?v=lABsWsSyHag\n\n**About Local Waves:**\n\n\"*We need to think small. We need to think local. When all the music ever created is a swipe away on your phone, it's easy to miss the incredible original artists who are making and releasing music right here in the Hudson Valley. This series will serve as an expansion of the Local Waves radio show I co-created with WGXC (which plays all new, local music every Friday 8pm) to further highlight these acts with a free, monthly concert in a fantastic venue at The Local. I hope that folks will use this series as a way of discovering new artists, and getting to know their neighbors in the process.*\" - Mike Amari\n\n**This series is free, but you can support with a donation at the door. Bar and pierogi available.**\n\nRSVP recommended",
-      "lineup": [],
-      "start": "19:30",
-      "support": "",
-      "title": "Local Waves: Play Time",
-      "url": "https://dice.fm/event/pybmkl-local-waves-play-time-9th-dec-the-local-saugerties-tickets",
-      "venue": "the-local"
-    },
     {
       "day": "2026-12-18",
       "description": "Celebrate the spirit, joy and wonder of the season with internationally acclaimed musician, conductor and producer Damien Sneed and special guests. This unforgettable evening will feature uplifting holiday classics, gospel favorites, jazz, soul, inspirational music and festive surprises performed by an all-star lineup of artists and musicians. Filled with warmth, elegance and holiday cheer, this celebration promises an unforgettable musical experience for audiences of all ages.\n\nDamien LeChateau Sneed is a pianist, vocalist, organist, composer, conductor, arranger, producer, and arts educator who has worked with jazz, classical, pop, and R&B legends, including the late Aretha Franklin and Jessye Norman, Wynton Marsalis, Stevie Wonder, Diana Ross, Ashford & Simpson, Denyce Graves, Lawrence Brownlee, and many others. Sneed has served as music director for several Grammy Award–winning gospel artists, including The Clark Sisters, Richard Smallwood, Donnie McClurkin, Hezekiah Walker, Marvin Sapp, Karen Clark Sheard, and Kim Burrell, among others, and BET’s hit gospel competition, *Sunday Best*. Sneed is a 2014 Sphinx Medal of Excellence recipient, a 2020 Dove Award winner, and a 2021 NAACP Image Award winner for his work as a featured producer and writer on the Clark Sisters’ project, *The Return*.\n\nSneed recently joined the esteemed faculty of Howard University and the Juilliard School. His other professional affiliations have included the faculties of the Manhattan School of Music, Berklee School of Music, Michigan State University, the Clive Davis Institute of Recorded Music at New York University, Nyack College, and the City University of New York (CUNY). In 2015, he established the Damien Sneed Foundation Performing Arts Institute. Sneed is the founder and artistic director of Chorale Le Chateau, that has gained a global reputation for vividly interpreting vocal literature, from Renaissance period pieces to art songs to jazz, spirituals, gospel, and avant-garde contemporary music. Sneed is featured in the award-winning PBS documentary *Everyone Has a Place* starring Wynton Marsalis, the Jazz at Lincoln Center Orchestra, and Sneed’s own Chorale Le Chateau, which captures Sneed’s journey as musical conductor of the historic tour performances of Marsalis’s *Abyssinian Mass*.\n\nAs conductor, he has debuted with the Flint Symphony Orchestra, Springfield Symphony Orchestra, Stockton Symphony Orchestra, Gateways Music Festival Chamber Players, Harlem Chamber Players Orchestra, and his own ensemble, Orchestra of Tomorrow. Sneed was featured as a vocal soloist on a new PBS documentary featuring Marsalis’ All Rise Symphony in 2025. He was recently signed to Apple Music Classical & Platoon Records (London). His newest recording project, Our Song Our Story, featuring Metropolitan Opera singers Jacqueline Echols McCarley and Justin Austin, along with the Griot String Quartet and Sneed on piano, was released in 2025 and his second project with Apple Music, Kaleidoscope, featuring the solo piano music of African American composers was released in Fall 2025.\n\n**VIDEO** https://youtu.be/UvG6ScN1lQs?si=mruHUcDHvaH1Tuxq\n\nBeer, wine, sake, food, snacks, refreshments are available\n\nIf you require ADA access, please let us know 24 hours in advance by emailing: thelocalsaugerties@gmail.com or calling 845-247-5078\n\n\\--- FAQ on tickets, seating, students, photography/video, parking, ADA and more can be found at TheLocalSaugerties.com",
@@ -1732,7 +1712,7 @@
     },
     {
       "day": "2027-04-16",
-      "description": "World renowned virtuoso **Pandit Debashish Bhattacharya** has pioneered the Hindustani slide guitar and is the undisputed master of this demanding technique. With a career spanning over 45 years, Debashish has performed live and recorded with Ustad Zakir Hussain, Pandit Ravi Shankar, John McLaughlin (who said that Debashish “has no equal” among slide guitarists), Jerry Douglas, Derek Trucks and many other renowned musicians.\n\nDebashish made his first radio performance at the age of four, and has been winning accolades and mesmerizing audiences ever since. He studied with some of the great gurus of Indian music, including Brij Bhushan Kabra and Ustad Ali Akbar Khan, and has recorded and performed with other modern masters from around the world including Ustad Zakir Hussain, John McLaughlin, U. Srinivas, Jerry Douglas, Ballake Sissoko, and Driss el Maloumi.\n\nThrough exhaustive research and experience, he has designed and patented four guitars for *raga* music all played lap style, with a small steel bar and finger picks: Chaturangui, a 24-string hollow-neck lap steel guitar that blends the features of a *sitar, sarod*, and *veena;* Gandharvi, a 14-string slide instrument; Anandi, a 4-string lap steel ukulele/mandolin and Pushpa Veena, a 25-string slide instrument featuring an animal-skin top.\n\nIn the venerable Indian tradition of families passing artistic skill down through generations, Debashish's son **Suryadipta** has developed impressive musicianship under his father’s tutelage and will join his father for this event.\n\nThey will be joined by tabla (percussion) player **Ehren Hanson** who began learning *tabla* at age 15 and in 2000 became a disciple of legendary *tabla* maestro Pandit Anindo Chatterjee, with whom he has been a dedicated disciple ever since.\n\nIndian food will be available for purchase.",
+      "description": "World renowned virtuoso **Pandit Debashish Bhattacharya** has pioneered the Hindustani slide guitar and is the undisputed master of this demanding technique. With a career spanning over 45 years, Debashish has performed live and recorded with Ustad Zakir Hussain, Pandit Ravi Shankar, John McLaughlin (who said that Debashish “has no equal” among slide guitarists), Jerry Douglas, Derek Trucks and many other renowned musicians.\n\nDebashish made his first radio performance at the age of four, and has been winning accolades and mesmerizing audiences ever since. He studied with some of the great gurus of Indian music, including Brij Bhushan Kabra and Ustad Ali Akbar Khan, and has recorded and performed with other modern masters from around the world including Ustad Zakir Hussain, John McLaughlin, U. Srinivas, Jerry Douglas, Ballake Sissoko, and Driss el Maloumi.\n\nThrough exhaustive research and experience, he has designed and patented four guitars for *raga* music all played lap style, with a small steel bar and finger picks: Chaturangui, a 24-string hollow-neck lap steel guitar that blends the features of a *sitar, sarod*, and *veena;* Gandharvi, a 14-string slide instrument; Anandi, a 4-string lap steel ukulele/mandolin and Pushpa Veena, a 25-string slide instrument featuring an animal-skin top.\n\nIn the venerable Indian tradition of families passing artistic skill down through generations, Debashish's son **Suryadipta** has developed impressive musicianship under his father’s tutelage and will join his father for this event.\n\nThey will be joined by a tabla (percussion) player.\n\nIndian food will be available for purchase.",
       "lineup": [
         "Debashish Bhattacharya"
       ],
@@ -1786,16 +1766,6 @@
     }
   ],
   "tubbys": [
-    {
-      "day": "2026-12-09",
-      "description": "Tickets available at the door DOORS 7 / MUSIC 8 BCMC ’s groove-based understanding/space-based alignment of purpose is two-headed (four-handed) intuition in music, aurally forming whenever playing, composing, improvising, or all the above. Cooper Crain (Bitchin Bajas) on organ & synth and Bill MacKay on guitar. Gift Horse : Now a trio, guitarist Ryley Walker joins electronic experimentalists Matthew Hord and Jonathan Schenke for an album that re-contextualizes and expands the group’s early sound. The dusted digital beat framework and expansive FM tones remain, now reinforced by a deep dive into self-sampling and Walker’s intricate guitar work immersed within the sine waves",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "BCMC + GIFT HORSE",
-      "url": "https://www.tubbyskingston.com/calendar/bcmc",
-      "venue": "tubbys"
-    },
     {
       "day": "2026-12-11",
       "description": "TICKETS DOORS 7 / MUSIC 8 MANAS Tashi Dorji: guitar Thom Nguyen: drums Che Chen: guitar, percussion, homemade instruments Formed in 2012 in Asheville, NC by guitarist Tashi Dorji and drummer Thom Nguyen. The intensity of their live shows, characterized by Dorji’s angular guitar preparations and Nguyen’s multi-limbed maelstroms exploding outwards in parallel, immediately caught the ear of the underground. Originally from Bhutan, where he absorbed American and UK hard rock and heavy metal via bootleg cassettes while surrounded by a family full of folk musicians, Dorji arrived stateside for college and immersed himself in Asheville’s DIY punk scene and formative listening sessions with records by Albert Ayler, John Coltrane and Derek Bailey. It was there that he met Nguyen, a Vietnamese-Mississippian transplant who had been playing in local free rock outfits Nest Egg and Mendocino. The two hit the ground running, funneling their love of grindcore, black metal, free jazz, noise and other extreme sonics, and burgeoning anarchist/mutual-aid politics into their newfound freedom in improvisation. Relentless woodshedding and touring on both sides of the Atlantic has long since solidified their reputation as an undeniable live act, and their post-hardcore take on improvised music has found them space on bills and collabs with Nepali grindcore band Chepang, heavy music headliners SUMAC and Godspeed You! Black Emperor, and free improv musicians like Joe McPhee, Susie Ibarra, Zoh Amba, Audrey Chen and countless others. Multi-instrumentalist Che Chen (of 75 Dollar Bill) has been a longtime friend of the band and frequent collaborator over the years, and now joins MANAS as second guitarist/aux percussionist. His guitar can be foil or twin to Dorji’s own, while his battery of small percussion and homemade instruments is able to refract Nguyen's multi-directional rhythms, or create wholly other textures.",
@@ -2119,26 +2089,6 @@
   ],
   "unicorn-bar": [
     {
-      "day": "2026-12-09",
-      "description": "Join us at the next Poly/ENM Salon Mixer Topic: Dating with Dependents Wednesday December 9 from 7:00-9:00 p.m. Location:...",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "PolyTalk HV: Poly/ENM Salon & Mixer",
-      "url": "https://www.viewcy.com/event/polytalk_hv_polyenm_1",
-      "venue": "unicorn-bar"
-    },
-    {
-      "day": "2026-12-09",
-      "description": "Gracie Allen are throwing a holiday party, and you're invited! Grab a drink and get cozy while they share...",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "Gracie & Allen Celebrate the Holidays: A Comedy Improv Show",
-      "url": "https://www.viewcy.com/event/gracie__allen_celebr",
-      "venue": "unicorn-bar"
-    },
-    {
       "day": "2026-12-10",
       "description": "Our next selection for Unicorn Bar’s Queer Classics Book Club is Lucky Red by local author Claudia Cravens! Lucky...",
       "lineup": [],
@@ -2299,6 +2249,26 @@
       "venue": "unicorn-bar"
     },
     {
+      "day": "2026-12-26",
+      "description": "Calling all bears (wolves, otters, and twinks too!) to gather up and join us for our third BEAR NIGHT...",
+      "lineup": [],
+      "start": "17:30",
+      "support": "",
+      "title": "Bear Night Happy Hour at Unicorn Bar!",
+      "url": "https://www.viewcy.com/event/bear_night_happy_hour_2",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-26",
+      "description": "On December 26th, WE WILL CLEANSE OUR PALATES TOGETHER. Join us for a very special house disco dance party...",
+      "lineup": [],
+      "start": "20:30",
+      "support": "",
+      "title": "THE DAY AFTER: A House Party with DJ Ariele Max",
+      "url": "https://www.viewcy.com/event/the_day_after_a_hous",
+      "venue": "unicorn-bar"
+    },
+    {
       "day": "2026-12-30",
       "description": "Inspired by the original Pansy Club Thursday night gatherings at the Beverly founded by @carasue74 (iykyk), we're bringing back...",
       "lineup": [],
@@ -2316,6 +2286,16 @@
       "support": "",
       "title": "MIRRORBALL NYE featuring DJ Jams Bond, Unicorn Brass Band, Marvin the Professor & more!",
       "url": "https://www.viewcy.com/event/mirrorball_nye_featur",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-01-02",
+      "description": "Join us on Saturday, January 2nd, for our 2nd Annual STRIP SPELLING BEE! We think this could get very...",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "2nd Annual Strip Spelling Bee: New Year, New Bee!",
+      "url": "https://www.viewcy.com/event/2nd_annual_strip_spel",
       "venue": "unicorn-bar"
     },
     {

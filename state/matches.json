@@ -1,4 +1,10 @@
 {
+  "2nd annual strip spelling bee": {
+    "artist": null,
+    "checked": "2026-12-10",
+    "how": "not found",
+    "status": "none"
+  },
   "a weekly queer community hang": {
     "artist": null,
     "checked": "2026-12-08",
@@ -29,6 +35,12 @@
     "how": "name",
     "status": "matched"
   },
+  "afternoon tea": {
+    "artist": null,
+    "checked": "2026-12-10",
+    "how": "4 same names; nothing tells them apart",
+    "status": "unsure"
+  },
   "al olender": {
     "artist": "4FuzaWSpOOERShvEnIcM0s",
     "checked": "2026-12-06",
@@ -53,6 +65,12 @@
     "how": "the venue's write-up names their people or records",
     "status": "matched"
   },
+  "andalucia project": {
+    "artist": null,
+    "checked": "2026-12-10",
+    "how": "only look-alikes",
+    "status": "unsure"
+  },
   "arcadian wild": {
     "artist": "4tHZV2ZowPkzOvX4eG1inY",
     "checked": "2026-12-06",
@@ -76,6 +94,12 @@
     "checked": "2026-12-06",
     "how": "name",
     "status": "matched"
+  },
+  "bear night happy hour": {
+    "artist": null,
+    "checked": "2026-12-10",
+    "how": "not found",
+    "status": "none"
   },
   "bela fleck edmar castaneda and antonio sanchez": {
     "artist": "2ka8z2lwkcp13fG8Wyv3xU",
@@ -130,6 +154,12 @@
     "checked": "2026-12-06",
     "how": "not found",
     "status": "none"
+  },
+  "brendan bartow": {
+    "artist": null,
+    "checked": "2026-12-10",
+    "how": "only look-alikes",
+    "status": "unsure"
   },
   "brendan oshea": {
     "artist": "6PBFdghaoYoByX3oDmmC6n",
@@ -275,6 +305,18 @@
     "how": "name",
     "status": "matched"
   },
+  "day after": {
+    "artist": null,
+    "checked": "2026-12-10",
+    "how": "3 same names; nothing tells them apart",
+    "status": "unsure"
+  },
+  "de fez a jerez": {
+    "artist": null,
+    "checked": "2026-12-10",
+    "how": "not found",
+    "status": "none"
+  },
   "dead mans waltz": {
     "artist": "2LDSbmXlRK6MC1uSeVfXdt",
     "checked": "2026-12-06",
@@ -304,6 +346,12 @@
     "checked": "2026-12-06",
     "how": "only look-alikes",
     "status": "unsure"
+  },
+  "dj ariele max": {
+    "artist": null,
+    "checked": "2026-12-10",
+    "how": "not found",
+    "status": "none"
   },
   "dj jams bond": {
     "artist": null,
@@ -1055,6 +1103,12 @@
     "how": "name",
     "status": "matched"
   },
+  "scott brown": {
+    "artist": null,
+    "checked": "2026-12-10",
+    "how": "2 same names; nothing tells them apart",
+    "status": "unsure"
+  },
   "seamus egan": {
     "artist": null,
     "checked": "2026-12-06",
@@ -1065,6 +1119,12 @@
     "artist": "5ZkHZSTBVvuZw4PWbzsT3G",
     "checked": "2026-12-07",
     "how": "name",
+    "status": "matched"
+  },
+  "seffarine": {
+    "artist": "05PcRXtao5ThYUFJPhLaTi",
+    "checked": "2026-12-10",
+    "how": "the venue's write-up names their people or records",
     "status": "matched"
   },
   "shambles": {
