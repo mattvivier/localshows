@@ -1319,6 +1319,12 @@
     "how": "name",
     "status": "matched"
   },
+  "unicorn bar": {
+    "artist": null,
+    "checked": "2026-12-11",
+    "how": "only look-alikes",
+    "status": "unsure"
+  },
   "unicorn brass band": {
     "artist": null,
     "checked": "2026-12-06",
@@ -1328,6 +1334,12 @@
   "upstate family band": {
     "artist": null,
     "checked": "2026-12-06",
+    "how": "not found",
+    "status": "none"
+  },
+  "vinyl biscuit": {
+    "artist": null,
+    "checked": "2026-12-11",
     "how": "not found",
     "status": "none"
   },

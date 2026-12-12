@@ -148,8 +148,8 @@
       "lineup": [],
       "start": "20:00",
       "support": "",
-      "title": "An Intimate Evening with Moe.",
-      "url": "https://bearsvilletheater.com/event/an-intimate-evening-with-moe-2",
+      "title": "*SOLD OUT* An Intimate Evening with Moe.",
+      "url": "https://bearsvilletheater.com/event/sold-out-an-intimate-evening-with-moe",
       "venue": "bearsville"
     },
     {
@@ -434,16 +434,6 @@
     }
   ],
   "colony": [
-    {
-      "day": "2026-12-10",
-      "description": "New York Blues Hall of Fame artist Regina Bonelli returns to perform hits from her chart-topping albums and beloved blues/soul covers.",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "Regina Bonelli",
-      "url": "https://www.eventbrite.com/e/regina-bonelli-tickets-2003529127554",
-      "venue": "colony"
-    },
     {
       "day": "2026-12-11",
       "description": "A perfect excuse to get dressed up, get together, and celebrate Christmas through dazzling burlesque, pole and aerial arts, music, and more!",
@@ -805,16 +795,6 @@
       "venue": "colony"
     },
     {
-      "day": "2027-01-25",
-      "description": "Every Monday from 8 - 11pm!",
-      "lineup": [],
-      "start": "20:00",
-      "support": "",
-      "title": "THE WORLD FAMOUS COLONY OPEN MIC!",
-      "url": "https://www.eventbrite.com/e/the-world-famous-colony-open-mic-tickets-2005433565780",
-      "venue": "colony"
-    },
-    {
       "day": "2027-02-05",
       "description": "Pioneering Americana icons, The Felice Brothers host their Album Release Show at Colony!",
       "lineup": [],
@@ -867,16 +847,6 @@
   ],
   "keegan-ales": [
     {
-      "day": "2026-12-10",
-      "description": "Free Admission 21+",
-      "lineup": [],
-      "start": "19:30",
-      "support": "",
-      "title": "Open Mic Comedy",
-      "url": "https://www.keeganales.com/event/open-mic-comedy-blue-buffoon/",
-      "venue": "keegan-ales"
-    },
-    {
       "day": "2026-12-11",
       "description": "Free Admission",
       "lineup": [],
@@ -892,7 +862,7 @@
       "lineup": [],
       "start": "19:00",
       "support": "",
-      "title": "DIY Kingston Presents: Syncope, Hide and Shine, Photon Beam",
+      "title": "DIY Kingston Presents: Syncope, Kissing Well, Photon Beam",
       "url": "https://www.keeganales.com/event/diy-kingston-presents-syncope-hide-and-shine-photon-beam/",
       "venue": "keegan-ales"
     },
@@ -938,12 +908,12 @@
     },
     {
       "day": "2026-12-19",
-      "description": "Free Show!",
+      "description": "Free Show",
       "lineup": [],
       "start": "20:00",
       "support": "",
-      "title": "Soul Purpose",
-      "url": "https://www.keeganales.com/event/soul-purpose/",
+      "title": "Vinyl Biscuit",
+      "url": "https://www.keeganales.com/event/vinyl-biscuit/",
       "venue": "keegan-ales"
     },
     {
@@ -975,19 +945,19 @@
       "title": "Closed for Christmas!",
       "url": "https://www.keeganales.com/event/merry-christmas/",
       "venue": "keegan-ales"
+    },
+    {
+      "day": "2026-12-29",
+      "description": "Free Admission",
+      "lineup": [],
+      "start": "18:30",
+      "support": "",
+      "title": "Trivia Break Tuesdays with Andre",
+      "url": "https://www.keeganales.com/event/trivia-break-tuesdays-andre-2/",
+      "venue": "keegan-ales"
     }
   ],
   "pearl-moon": [
-    {
-      "day": "2026-12-10",
-      "description": "Thursday evening live jazz sessions series, featuring Tree of Life for a free dinner show.",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Thursday Jazz Sessions: Featuring Tree of Life",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
     {
       "day": "2026-12-11",
       "description": "Kick off your weekend with THE CLASSICS at Pearl Moon for an evening of familiar sounds, timeless hits, and live music that brings people together. Whether you're looking to dance, sing along, or unwind with dinner and drinks, this is your invitation to leave the week behind and make Friday night something special! CLICK HERE to reserve your seats!",
@@ -1249,39 +1219,9 @@
       "title": "Offsite: Cook(ie) Book Social @ The Fuller Building",
       "url": "https://www.roughdraftny.com/events/2026/12/13/offsite-cookie-book-social-the-fuller-building",
       "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-10",
-      "description": "read like a writer",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Read Like a Writer Book Club: KATABASIS by R.F. Kuang",
-      "url": "https://www.roughdraftny.com/events/2026/rlaw-dec-zw3rw-48xhp",
-      "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-10",
-      "description": "",
-      "lineup": [],
-      "start": "13:30",
-      "support": "",
-      "title": "Last day for guaranteed holiday shipping!",
-      "url": "https://www.roughdraftny.com/events/2026/12/10/last-day-for-guaranteed-holiday-shipping",
-      "venue": "rough-draft"
     }
   ],
   "tempo": [
-    {
-      "day": "2026-12-10",
-      "description": "",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "Hansel and Gretel Presented By Bard’s Graduate Vocal Arts Program",
-      "url": "https://tempokingston.org/events/hansel_and_gretel/",
-      "venue": "tempo"
-    },
     {
       "day": "2026-12-11",
       "description": "",
@@ -1768,7 +1708,7 @@
   "tubbys": [
     {
       "day": "2026-12-11",
-      "description": "TICKETS DOORS 7 / MUSIC 8 MANAS Tashi Dorji: guitar Thom Nguyen: drums Che Chen: guitar, percussion, homemade instruments Formed in 2012 in Asheville, NC by guitarist Tashi Dorji and drummer Thom Nguyen. The intensity of their live shows, characterized by Dorji’s angular guitar preparations and Nguyen’s multi-limbed maelstroms exploding outwards in parallel, immediately caught the ear of the underground. Originally from Bhutan, where he absorbed American and UK hard rock and heavy metal via bootleg cassettes while surrounded by a family full of folk musicians, Dorji arrived stateside for college and immersed himself in Asheville’s DIY punk scene and formative listening sessions with records by Albert Ayler, John Coltrane and Derek Bailey. It was there that he met Nguyen, a Vietnamese-Mississippian transplant who had been playing in local free rock outfits Nest Egg and Mendocino. The two hit the ground running, funneling their love of grindcore, black metal, free jazz, noise and other extreme sonics, and burgeoning anarchist/mutual-aid politics into their newfound freedom in improvisation. Relentless woodshedding and touring on both sides of the Atlantic has long since solidified their reputation as an undeniable live act, and their post-hardcore take on improvised music has found them space on bills and collabs with Nepali grindcore band Chepang, heavy music headliners SUMAC and Godspeed You! Black Emperor, and free improv musicians like Joe McPhee, Susie Ibarra, Zoh Amba, Audrey Chen and countless others. Multi-instrumentalist Che Chen (of 75 Dollar Bill) has been a longtime friend of the band and frequent collaborator over the years, and now joins MANAS as second guitarist/aux percussionist. His guitar can be foil or twin to Dorji’s own, while his battery of small percussion and homemade instruments is able to refract Nguyen's multi-directional rhythms, or create wholly other textures.",
+      "description": "TICKETS AT THE DOOR DOORS 7 / MUSIC 8 MANAS Tashi Dorji: guitar Thom Nguyen: drums Che Chen: guitar, percussion, homemade instruments Formed in 2012 in Asheville, NC by guitarist Tashi Dorji and drummer Thom Nguyen. The intensity of their live shows, characterized by Dorji’s angular guitar preparations and Nguyen’s multi-limbed maelstroms exploding outwards in parallel, immediately caught the ear of the underground. Originally from Bhutan, where he absorbed American and UK hard rock and heavy metal via bootleg cassettes while surrounded by a family full of folk musicians, Dorji arrived stateside for college and immersed himself in Asheville’s DIY punk scene and formative listening sessions with records by Albert Ayler, John Coltrane and Derek Bailey. It was there that he met Nguyen, a Vietnamese-Mississippian transplant who had been playing in local free rock outfits Nest Egg and Mendocino. The two hit the ground running, funneling their love of grindcore, black metal, free jazz, noise and other extreme sonics, and burgeoning anarchist/mutual-aid politics into their newfound freedom in improvisation. Relentless woodshedding and touring on both sides of the Atlantic has long since solidified their reputation as an undeniable live act, and their post-hardcore take on improvised music has found them space on bills and collabs with Nepali grindcore band Chepang, heavy music headliners SUMAC and Godspeed You! Black Emperor, and free improv musicians like Joe McPhee, Susie Ibarra, Zoh Amba, Audrey Chen and countless others. Multi-instrumentalist Che Chen (of 75 Dollar Bill) has been a longtime friend of the band and frequent collaborator over the years, and now joins MANAS as second guitarist/aux percussionist. His guitar can be foil or twin to Dorji’s own, while his battery of small percussion and homemade instruments is able to refract Nguyen's multi-directional rhythms, or create wholly other textures.",
       "lineup": [],
       "start": "19:00",
       "support": "",
@@ -2089,36 +2029,6 @@
   ],
   "unicorn-bar": [
     {
-      "day": "2026-12-10",
-      "description": "Our next selection for Unicorn Bar’s Queer Classics Book Club is Lucky Red by local author Claudia Cravens! Lucky...",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Queer Classics Book Club: \"Lucky Red\" by Claudia Cravens",
-      "url": "https://www.viewcy.com/event/queer_classics_book_c_16",
-      "venue": "unicorn-bar"
-    },
-    {
-      "day": "2026-12-10",
-      "description": "ANNOUNCING... Cheers, Queers! Inspired by the original Pansy Club Thursday night gatherings at the Beverly founded by @carasue74 (iykyk),...",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Cheers, Queers: A Weekly Queer Community Hang!",
-      "url": "https://www.viewcy.com/event/cheers_queers_a_wee",
-      "venue": "unicorn-bar"
-    },
-    {
-      "day": "2026-12-10",
-      "description": "Mic Mother is Thursday, December 10th, and no, we’re not pulling your leg. Come trauma dump fresh off of...",
-      "lineup": [],
-      "start": "18:30",
-      "support": "",
-      "title": "MIC MOTHER: A Queer Comedy Open Mic!",
-      "url": "https://www.viewcy.com/event/mic_mother_a_queer_c_18",
-      "venue": "unicorn-bar"
-    },
-    {
       "day": "2026-12-11",
       "description": "Hosted by Monica visiting from NYC - IG: @queerfriending Make new queer friends and connections! - Sticker table and...",
       "lineup": [],
@@ -2196,6 +2106,16 @@
       "support": "",
       "title": "OUTLAW COUNTRY KINGSTON: A Pop-Up Dance Party!",
       "url": "https://www.viewcy.com/event/outlaw_country_kingst",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2026-12-18",
+      "description": "We made something for you this holiday season… ✨ Announcing...the Unicorn Bar 2027 CALENDAR! 🦄💋 Featuring the entire Unicorn...",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Unicorn Bar's Calendar Release Party!",
+      "url": "https://www.viewcy.com/event/unicorn_bars_calenda",
       "venue": "unicorn-bar"
     },
     {
@@ -2360,16 +2280,6 @@
     }
   ],
   "upac": [
-    {
-      "day": "2026-12-11",
-      "description": "",
-      "lineup": [],
-      "start": "19:00",
-      "support": "Catskill Ballet Theatre Presents",
-      "title": "The Nutcracker",
-      "url": "https://www.bardavon.org/shows/cbt-nutcracker-12-11-26-7pm/",
-      "venue": "upac"
-    },
     {
       "day": "2026-12-12",
       "description": "",
