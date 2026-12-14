@@ -123,16 +123,6 @@
   ],
   "bearsville": [
     {
-      "day": "2026-12-12",
-      "description": "",
-      "lineup": [],
-      "start": "20:00",
-      "support": "",
-      "title": "*SOLD OUT* An Intimate Evening with Moe.",
-      "url": "https://bearsvilletheater.com/event/sold-out-an-intimate-evening-with-moe",
-      "venue": "bearsville"
-    },
-    {
       "day": "2026-12-13",
       "description": "",
       "lineup": [],
@@ -415,16 +405,6 @@
   ],
   "colony": [
     {
-      "day": "2026-12-12",
-      "description": "Lez Zeppelin brings their powerful & authentic Led Zeppelin experience to celebrate the 50th anniversary of The Song Remains the Same!",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "Lez Zeppelin: The Song Remains The Same - 50th Anniversary Celebration",
-      "url": "https://www.eventbrite.com/e/lez-zeppelin-the-song-remains-the-same-50th-anniversary-celebration-tickets-1999884629763",
-      "venue": "colony"
-    },
-    {
       "day": "2026-12-13",
       "description": "Get ready for some killer tunes with The Marc Black Band live and loud!",
       "lineup": [],
@@ -480,8 +460,8 @@
       "lineup": [],
       "start": "19:00",
       "support": "",
-      "title": "A Bean Tones Christmas",
-      "url": "https://www.eventbrite.com/e/a-bean-tones-christmas-tickets-2001394096619",
+      "title": "A Bean Tones Christmas w/ Peter Calo",
+      "url": "https://www.eventbrite.com/e/a-bean-tones-christmas-w-peter-calo-tickets-2001394096619",
       "venue": "colony"
     },
     {
@@ -795,6 +775,16 @@
       "venue": "colony"
     },
     {
+      "day": "2027-02-18",
+      "description": "C﻿olony Presents: Sonny Rock's Pro Jam #56! Be prepared for an amazing night of music, friends, food and more!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Sonny Rock's Pro Jam #56",
+      "url": "https://www.eventbrite.com/e/sonny-rocks-pro-jam-56-tickets-2006671856541",
+      "venue": "colony"
+    },
+    {
       "day": "2027-02-27",
       "description": "The Smithereens bring their melodic punch of Brit Rock / raw energy of American garage rock tunes live w/ guest vocalist Marshall Crenshaw!",
       "lineup": [],
@@ -816,16 +806,6 @@
     }
   ],
   "keegan-ales": [
-    {
-      "day": "2026-12-12",
-      "description": "Free Show!",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "DIY Kingston Presents: Syncope, Kissing Well, Photon Beam",
-      "url": "https://www.keeganales.com/event/diy-kingston-presents-syncope-hide-and-shine-photon-beam/",
-      "venue": "keegan-ales"
-    },
     {
       "day": "2026-12-13",
       "description": "Free Show!",
@@ -918,16 +898,6 @@
     }
   ],
   "pearl-moon": [
-    {
-      "day": "2026-12-12",
-      "description": "Saturday night calls for great music, good company, and a reason to get out on the town! SOUL PURPOSE brings the energy to Pearl Moon with a dynamic night of soulful sounds, irresistible rhythms, and live entertainment that sets the perfect mood for a memorable night out in Woodstock. Grab your friends, hit the town, and let the music take over! CLICK HERE to reserve your seats!",
-      "lineup": [],
-      "start": "19:30",
-      "support": "",
-      "title": "SOUL PURPOSE: Saturday Night Fever!",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
     {
       "day": "2026-12-13",
       "description": "Ease into your Sunday with a live music brunch featuring Nancy Donnelly and Peter Einhorn along with their fantastic band, together as The Donnelly & Einhorn Project. Enjoy their musical chemistry and captivating performances while indulging in Pearl Moon's delicious brunch, refreshing drinks, and relaxed atmosphere—the perfect way to spend a Sunday in Woodstock!",
@@ -1149,39 +1119,9 @@
       "title": "UPCO Writers Read",
       "url": "https://www.roughdraftny.com/events/2026/12/15/upco-writers-read",
       "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-12",
-      "description": "",
-      "lineup": [],
-      "start": "17:00",
-      "support": "",
-      "title": "Fundraiser for Hudson Valley Gay Soccer",
-      "url": "https://www.roughdraftny.com/events/2026/11/11/fundraiser-for-hudson-valley-gay-soccer",
-      "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-12",
-      "description": "",
-      "lineup": [],
-      "start": "15:00",
-      "support": "",
-      "title": "Offsite: Cook(ie) Book Social @ The Fuller Building",
-      "url": "https://www.roughdraftny.com/events/2026/12/13/offsite-cookie-book-social-the-fuller-building",
-      "venue": "rough-draft"
     }
   ],
   "tempo": [
-    {
-      "day": "2026-12-12",
-      "description": "",
-      "lineup": [],
-      "start": "20:00",
-      "support": "",
-      "title": "Rachael & Vilray with Taylor Ashton",
-      "url": "https://tempokingston.org/events/rachael_and_vilray/",
-      "venue": "tempo"
-    },
     {
       "day": "2026-12-13",
       "description": "",
@@ -1647,16 +1587,6 @@
   ],
   "tubbys": [
     {
-      "day": "2026-12-12",
-      "description": "This show is sold out DOORS 7 / MUSIC 8",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "TAPERS CHOICE",
-      "url": "https://www.tubbyskingston.com/calendar/tapers-choice-1",
-      "venue": "tubbys"
-    },
-    {
       "day": "2026-12-15",
       "description": "TICKETS DOORS 7 / MUSIC 8 Noele Flowers : is a Germantown-based singer-songwriter and producer who is thrilled to have released their first album, \"Historically Close Friends,\" this year. Come for: love songs about friendship, alt country and soft rock, humor, and sincerity Jesse in Grey: Hudson Valley based multi-instrumentalist and songwriter Jesse in Grey stewards the curious space between two nodes. His songs bridge the seemingly disconnected worlds of science & magic, heaven & earth, the poetic & the mundane",
       "lineup": [],
@@ -1678,9 +1608,9 @@
     },
     {
       "day": "2026-12-18",
-      "description": "",
+      "description": "Tubby’s 1st Annual Book, Zine and Record Label Fair (Curated by Spiral Editions) A free event from 3:30-8:00ish Followed by a Tiki Party from our friends Nathan and Alex of Dreamhouse Vendors for the fair: Vehicle Editions 1080PRESS Spiral Editions Better Read Than Dead Books Poetry State Forest MERF Books Roundabouts Now Pinsapo Press Invisible Hand Press Inner Flame Records My Daily Habit PS Hudson Game Over Books Sawyer Editions Dromedary Records Bad Time Records Ruination Records DIY Kingston Far West Press After Hours Press Khyron Bee Side Cassettes My Daily Habit Royal Potato Family Hopeful Rowemantics Studios SUDS zine Two Wheel Time Traveler Obsessed Press",
       "lineup": [],
-      "start": "15:00",
+      "start": "15:30",
       "support": "",
       "title": "SPIRAL EDITIONS ZINE FAIR! + DREAMHOUSE RELEASE",
       "url": "https://www.tubbyskingston.com/calendar/spiral-editions-zine-fair-dreamhouse-release",
@@ -1959,26 +1889,6 @@
   ],
   "unicorn-bar": [
     {
-      "day": "2026-12-12",
-      "description": "GOOD NEWS!!! We’ve officially established the T4T mixers as a regularly scheduled program :D The next one coming up...",
-      "lineup": [],
-      "start": "19:30",
-      "support": "",
-      "title": "T4T Mixer",
-      "url": "https://www.viewcy.com/event/t4t_mixer_2",
-      "venue": "unicorn-bar"
-    },
-    {
-      "day": "2026-12-12",
-      "description": "Dyketactics is a new concept party by @marigmd , a lesbian DJ born in Rio de Janeiro, Brasil, and...",
-      "lineup": [],
-      "start": "21:00",
-      "support": "",
-      "title": "DYKETACTICS: All Vinyl Brazilian, House, Electronic Dance Party",
-      "url": "https://www.viewcy.com/event/dyketactics_all_viny",
-      "venue": "unicorn-bar"
-    },
-    {
       "day": "2026-12-16",
       "description": "Season’s Greetings! Our next community gathering will be a cozy PAW-liday hang and movie watch! Get cozy with us...",
       "lineup": [],
@@ -2190,16 +2100,6 @@
     }
   ],
   "upac": [
-    {
-      "day": "2026-12-13",
-      "description": "",
-      "lineup": [],
-      "start": "14:00",
-      "support": "Catskill Ballet Theatre Presents",
-      "title": "The Nutcracker",
-      "url": "https://www.bardavon.org/shows/cbt-nutcracker-12-13-26-2pm/",
-      "venue": "upac"
-    },
     {
       "day": "2026-12-19",
       "description": "",
