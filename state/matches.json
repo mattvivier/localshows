@@ -7,13 +7,13 @@
   },
   "a weekly queer community hang": {
     "artist": null,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "how": "not found",
     "status": "none"
   },
   "a weekly queer community hangout": {
     "artist": null,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "how": "not found",
     "status": "none"
   },
@@ -71,6 +71,12 @@
     "how": "only look-alikes",
     "status": "unsure"
   },
+  "andy stott": {
+    "artist": "6BuDxEE5rfuYeyhxQsl53K",
+    "checked": "2026-12-15",
+    "how": "name",
+    "status": "matched"
+  },
   "arcadian wild": {
     "artist": "4tHZV2ZowPkzOvX4eG1inY",
     "checked": "2026-12-13",
@@ -103,7 +109,7 @@
   },
   "bela fleck edmar castaneda and antonio sanchez": {
     "artist": "2ka8z2lwkcp13fG8Wyv3xU",
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "how": "name",
     "status": "matched"
   },
@@ -139,7 +145,7 @@
   },
   "bob dylan entire studio discography dj nights vol 3": {
     "artist": null,
-    "checked": "2026-12-07",
+    "checked": "2026-12-15",
     "how": "not found",
     "status": "none"
   },
@@ -223,7 +229,7 @@
   },
   "charlie thurmans tinker street blues": {
     "artist": null,
-    "checked": "2026-12-07",
+    "checked": "2026-12-15",
     "how": "2 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -262,6 +268,12 @@
     "checked": "2026-12-13",
     "how": "3 same names; nothing tells them apart",
     "status": "unsure"
+  },
+  "columbia county sanctuary movement": {
+    "artist": null,
+    "checked": "2026-12-15",
+    "how": "not found",
+    "status": "none"
   },
   "coryell butterfield blues project": {
     "artist": null,
@@ -409,7 +421,7 @@
   },
   "dylan doyle band": {
     "artist": null,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "how": "3 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -461,6 +473,12 @@
     "how": "name",
     "status": "matched"
   },
+  "freakout spot free": {
+    "artist": null,
+    "checked": "2026-12-15",
+    "how": "not found",
+    "status": "none"
+  },
   "fred tackett and scott sharrard": {
     "artist": "19NzPv29a8rhuUg5A1x3zL",
     "checked": "2026-12-06",
@@ -509,11 +527,23 @@
     "how": "one-word name; nothing confirms it",
     "status": "unsure"
   },
+  "grand boubousse": {
+    "artist": null,
+    "checked": "2026-12-15",
+    "how": "not found",
+    "status": "none"
+  },
   "gratefully yours": {
     "artist": null,
     "checked": "2026-12-13",
     "how": "not found",
     "status": "none"
+  },
+  "guest list": {
+    "artist": "6sxisRDVFJiaZ4lTHsj36c",
+    "checked": "2026-12-15",
+    "how": "name",
+    "status": "matched"
   },
   "hansel and gretel presented by bards graduate vocal arts program": {
     "artist": null,
@@ -655,7 +685,7 @@
   },
   "kingston high school jazz ensemble": {
     "artist": null,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "how": "only look-alikes",
     "status": "unsure"
   },
@@ -763,7 +793,7 @@
   },
   "major mayhem": {
     "artist": null,
-    "checked": "2026-12-07",
+    "checked": "2026-12-15",
     "how": "only look-alikes",
     "status": "unsure"
   },
@@ -931,7 +961,7 @@
   },
   "old gods of appalachia": {
     "artist": null,
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "how": "not found",
     "status": "none"
   },
@@ -1015,13 +1045,13 @@
   },
   "queer line dancing": {
     "artist": null,
-    "checked": "2026-12-07",
+    "checked": "2026-12-15",
     "how": "not found",
     "status": "none"
   },
   "queeraoke": {
     "artist": null,
-    "checked": "2026-12-07",
+    "checked": "2026-12-15",
     "how": "not found",
     "status": "none"
   },
@@ -1123,7 +1153,7 @@
   },
   "sean schulich": {
     "artist": "5ZkHZSTBVvuZw4PWbzsT3G",
-    "checked": "2026-12-07",
+    "checked": "2026-12-15",
     "how": "name",
     "status": "matched"
   },
@@ -1187,6 +1217,12 @@
     "how": "6 same names; nothing tells them apart",
     "status": "unsure"
   },
+  "soulful wednesday winter warmup": {
+    "artist": null,
+    "checked": "2026-12-15",
+    "how": "not found",
+    "status": "none"
+  },
   "spain": {
     "artist": null,
     "checked": "2026-12-13",
@@ -1204,6 +1240,12 @@
     "checked": "2026-12-06",
     "how": "name",
     "status": "matched"
+  },
+  "swing dance": {
+    "artist": null,
+    "checked": "2026-12-15",
+    "how": "only look-alikes",
+    "status": "unsure"
   },
   "swing social": {
     "artist": null,
@@ -1249,7 +1291,7 @@
   },
   "teresa": {
     "artist": null,
-    "checked": "2026-12-07",
+    "checked": "2026-12-15",
     "how": "one-word name; nothing confirms it",
     "status": "unsure"
   },
@@ -1399,7 +1441,7 @@
   },
   "writing group": {
     "artist": null,
-    "checked": "2026-12-07",
+    "checked": "2026-12-15",
     "how": "only look-alikes",
     "status": "unsure"
   },

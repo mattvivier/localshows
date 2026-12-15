@@ -123,16 +123,6 @@
   ],
   "bearsville": [
     {
-      "day": "2026-12-13",
-      "description": "",
-      "lineup": [],
-      "start": "20:00",
-      "support": "",
-      "title": "Rickie Lee Jones",
-      "url": "https://bearsvilletheater.com/event/rickie-lee-jones",
-      "venue": "bearsville"
-    },
-    {
       "day": "2026-12-15",
       "description": "",
       "lineup": [],
@@ -405,26 +395,6 @@
   ],
   "colony": [
     {
-      "day": "2026-12-13",
-      "description": "Get ready for some killer tunes with The Marc Black Band live and loud!",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "The Marc Black Band",
-      "url": "https://www.eventbrite.com/e/the-marc-black-band-tickets-2003587196239",
-      "venue": "colony"
-    },
-    {
-      "day": "2026-12-14",
-      "description": "Every Monday from 8 - 11pm!",
-      "lineup": [],
-      "start": "20:00",
-      "support": "",
-      "title": "THE WORLD FAMOUS COLONY OPEN MIC!",
-      "url": "https://www.eventbrite.com/e/the-world-famous-colony-open-mic-tickets-2005432888755",
-      "venue": "colony"
-    },
-    {
       "day": "2026-12-16",
       "description": "All-Star Salute to Dylan",
       "lineup": [],
@@ -440,8 +410,8 @@
       "lineup": [],
       "start": "19:00",
       "support": "",
-      "title": "Gary Lucas & Gods and Monsters",
-      "url": "https://www.eventbrite.com/e/gary-lucas-gods-and-monsters-tickets-2003586325635",
+      "title": "CANCELLED: Gary Lucas & Gods and Monsters",
+      "url": "https://www.eventbrite.com/e/cancelled-gary-lucas-gods-and-monsters-tickets-2003586325635",
       "venue": "colony"
     },
     {
@@ -807,16 +777,6 @@
   ],
   "keegan-ales": [
     {
-      "day": "2026-12-13",
-      "description": "Free Show!",
-      "lineup": [],
-      "start": "14:00",
-      "support": "",
-      "title": "Irish Music Sessions",
-      "url": "https://www.keeganales.com/event/irish-music-sessions-2/",
-      "venue": "keegan-ales"
-    },
-    {
       "day": "2026-12-15",
       "description": "Free Admission",
       "lineup": [],
@@ -898,26 +858,6 @@
     }
   ],
   "pearl-moon": [
-    {
-      "day": "2026-12-13",
-      "description": "Ease into your Sunday with a live music brunch featuring Nancy Donnelly and Peter Einhorn along with their fantastic band, together as The Donnelly & Einhorn Project. Enjoy their musical chemistry and captivating performances while indulging in Pearl Moon's delicious brunch, refreshing drinks, and relaxed atmosphere—the perfect way to spend a Sunday in Woodstock!",
-      "lineup": [],
-      "start": "11:00",
-      "support": "",
-      "title": "Sunday Brunch w/ The Donnelly & Einhorn Project",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
-    {
-      "day": "2026-12-13",
-      "description": "Queerly is hosting an evening of live piano karaoke featuring pianist Paul Leschen, as well as a holiday gift drive benefitting Family of Woodstock.",
-      "lineup": [],
-      "start": "17:00",
-      "support": "",
-      "title": "Queerly: Piano Open Mic & Gift Drive",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
     {
       "day": "2026-12-16",
       "description": "Wednesday evening live piano sessions series, featuring Molly & Pep performing jazz standards & American classics for a free dinner show.",
@@ -1091,6 +1031,36 @@
       "venue": "rough-draft"
     },
     {
+      "day": "2026-12-26",
+      "description": "",
+      "lineup": [],
+      "start": "10:00",
+      "support": "",
+      "title": "Special Holiday Hours: 10am to 6pm",
+      "url": "https://www.roughdraftny.com/events/2026/12/26/special-holiday-hours-10am-to-6pm",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-25",
+      "description": "",
+      "lineup": [],
+      "start": "08:00",
+      "support": "",
+      "title": "Christmas Day: CLOSED",
+      "url": "https://www.roughdraftny.com/events/2026/12/24/christmas-day-closed",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-24",
+      "description": "",
+      "lineup": [],
+      "start": "08:00",
+      "support": "",
+      "title": "Christmas Eve: Closing at 6pm",
+      "url": "https://www.roughdraftny.com/events/2026/12/24/christmas-eve-closing-at-6pm",
+      "venue": "rough-draft"
+    },
+    {
       "day": "2026-12-17",
       "description": "Every 1st and 3rd Thursday of the month! 18 to play, 21 to drink. Please, no dogs or kids after 6 pm. (It can get very crowded!) 6 pm signups, with a 6:30 start. Teams of 6 or fewer. $50 RD gift card to the winning team, $25 to second place. Follow @triviamaster_maxwell for special bonus clues and chances at trivia immortality throughout the week.",
       "lineup": [],
@@ -1122,16 +1092,6 @@
     }
   ],
   "tempo": [
-    {
-      "day": "2026-12-13",
-      "description": "",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "The Hot Club Sessions",
-      "url": "https://tempokingston.org/events/the_hot_club_sessions/",
-      "venue": "tempo"
-    },
     {
       "day": "2026-12-16",
       "description": "",
@@ -1203,6 +1163,16 @@
       "venue": "tempo"
     },
     {
+      "day": "2027-01-10",
+      "description": "",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "The Hot Club Sessions",
+      "url": "https://tempokingston.org/events/the_hot_club_sessions/",
+      "venue": "tempo"
+    },
+    {
       "day": "2027-01-20",
       "description": "",
       "lineup": [],
@@ -1250,6 +1220,16 @@
       "support": "",
       "title": "TEMPO Uncharted Featuring Chimera",
       "url": "https://tempokingston.org/events/tempo_uncharted_chimera/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2027-02-18",
+      "description": "",
+      "lineup": [],
+      "start": "20:15",
+      "support": "",
+      "title": "Swing Dance with Grand Boubousse",
+      "url": "https://tempokingston.org/events/grand_boubousse/",
       "venue": "tempo"
     },
     {
@@ -1597,6 +1577,16 @@
       "venue": "tubbys"
     },
     {
+      "day": "2026-12-16",
+      "description": "Soulful Wednesday winter warmup. 7-9ish. A feel good evening with Freakout spot.",
+      "lineup": [],
+      "start": "17:00",
+      "support": "",
+      "title": "SOULFUL WEDNESDAY WINTER WARMUP WITH FREAKOUT SPOT (FREE)",
+      "url": "https://www.tubbyskingston.com/calendar/soulful-wednesday-winter-warmup-with-freakout-spot-free",
+      "venue": "tubbys"
+    },
+    {
       "day": "2026-12-17",
       "description": "VOL 3. Join us as we listen to this sometimes difficult era of Bob. Well, first he's in the background, and then he's in the front. Both eyes are looking like they're on a rabbit hunt ESTIMATED TIMES: Saved 4:00 PM Shot of Love 4:45 PM Infidels 5:30 PM Empire Burlesque 6:00 PM Knocked Out Loaded 6:45 PM Down in the Groove 7:30 PM Oh Mercy 8:00 PM Under the Red Sky 8:45 PM Good as I Been to You 9:15 PM World Gone Wrong 10:00 PM Time Out of Mind 10:45 PM",
       "lineup": [],
@@ -1667,8 +1657,18 @@
       "venue": "tubbys"
     },
     {
+      "day": "2027-01-02",
+      "description": "TICKETS DOORS 7 / MUSIC 8 Wrenches Rocks and Bottles Presents it's 11 year anniversary with another rave for mutual aid. This winters benefit dance party we have Brooklyn/HV based darkwave bad boy Ronnie Stone headlining on the decks with local support from host DJ Hueman and Tonyxmas spinning darkwave, industrial, EBM, and goth vibes all through the cold January night celebrated under the banner of the ancient solstice celebration of Saturnalia. Tonight we'll be raising money for Columbia County Sanctuary Movement $15 suggested",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "BENEFIT SHOW: Columbia County Sanctuary Movement",
+      "url": "https://www.tubbyskingston.com/calendar/benefit-show-columbia-county-sanctuary-movement",
+      "venue": "tubbys"
+    },
+    {
       "day": "2027-01-07",
-      "description": "DOORS 7 / MUSIC 8 M0NOGAMY is a project comprised of NY-based songwriter Storey Littleton, and Dublin-based songwriter Livia Reiner featuring Matthew Danger Lippman on guitar. In 2023, after years of playing together with their solo projects, Livia and Storey began co-writing songs and founded M0NOGAMY. Their songs are simple, meandering, layered, and eerie- observing the world with a skeptical eye and a beating heart. Elsa is from Atlanta. She began writing and recording during the Covid-19 Pandemic, while she was hunkered down in her dorm room at Bard College. Her major influences include Vic Chesnutt, The Lemon Twigs, the Velvet Underground, and her parents -- delinquent members of the Athens, GA alternative music scene -- She really, really loves The Beatles, too. Of course. Here Jenny: a young local band who just won Assembly’s battle of the bands, first EP “She’s a Lab” came out this summer",
+      "description": "TICKETS DOORS 7 / MUSIC 8 M0NOGAMY is a project comprised of NY-based songwriter Storey Littleton, and Dublin-based songwriter Livia Reiner featuring Matthew Danger Lippman on guitar. In 2023, after years of playing together with their solo projects, Livia and Storey began co-writing songs and founded M0NOGAMY. Their songs are simple, meandering, layered, and eerie- observing the world with a skeptical eye and a beating heart. Elsa is from Atlanta. She began writing and recording during the Covid-19 Pandemic, while she was hunkered down in her dorm room at Bard College. Her major influences include Vic Chesnutt, The Lemon Twigs, the Velvet Underground, and her parents -- delinquent members of the Athens, GA alternative music scene -- She really, really loves The Beatles, too. Of course. Here Jenny: a young local band who just won Assembly’s battle of the bands, first EP “She’s a Lab” came out this summer",
       "lineup": [],
       "start": "19:00",
       "support": "",
@@ -1698,7 +1698,7 @@
     },
     {
       "day": "2027-01-13",
-      "description": "",
+      "description": "TICKETS DOORS 7 / MUSIC 8 Dave Scanlon is a composer and guitarist. Scanlon writes austere songs, creates microtonal guitar music, and continues a series of \"counting\" compositions focusing on intonation and measurement. Michael Beharie is a musician based in New York City. His music sits at the imagined intersection between sound system culture, pop transmission and free improvisation.",
       "lineup": [],
       "start": "19:00",
       "support": "",
@@ -1748,7 +1748,7 @@
     },
     {
       "day": "2027-01-23",
-      "description": "",
+      "description": "TICKETS DOORS 7 / MUSIC 8 This isn’t your abuela’s salsa night — this is CHEO Y LOS CONSENTIDOS DE LA CASA. Funk-forward. Rhythm-obsessed. 100% dance floor approved. Cheo y Los Consentidos de la Casa is the latest groove-laced project from Cheo Pardo (Los Amigos Invisibles),",
       "lineup": [],
       "start": "19:00",
       "support": "",
@@ -1774,6 +1774,16 @@
       "support": "",
       "title": "HUSH WOODS + EASY SWEETHEART",
       "url": "https://www.tubbyskingston.com/calendar/hush-woods-easy-sweetheart",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-01-31",
+      "description": "THIS SHOW IS SOLD OUT DOORS 7 / MUSIC 8 British electronic artist Andy Stott has a new record out called LATE LOOPS, and we are chuffed to bits to welcome him into the friendly confines of the tub.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "ANDY STOTT",
+      "url": "https://www.tubbyskingston.com/calendar/andy-stott",
       "venue": "tubbys"
     },
     {
@@ -2019,6 +2029,16 @@
       "venue": "unicorn-bar"
     },
     {
+      "day": "2026-12-30",
+      "description": "🎧 EVER WANTED TO DJ? HERE'S YOUR CHANCE. No decks? No experience? No problem! We're hosting a Community Playlist...",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "GUEST LIST: A Community Playlist Party",
+      "url": "https://www.viewcy.com/event/guest_list_a_communi",
+      "venue": "unicorn-bar"
+    },
+    {
       "day": "2026-12-31",
       "description": "✨🪩 MIRRORBALL NYE: REFLECT. REVEL. RISE. 🪩✨ We're going out with a little more shine this year. This NYE...",
       "lineup": [],
@@ -2086,6 +2106,16 @@
       "support": "",
       "title": "Queeraoke with Major Mayhem",
       "url": "https://www.viewcy.com/event/queeraoke_with_major_28",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-01-09",
+      "description": "Our Queer Parents Mixer is BACK! Join us on Saturday, January 9th from 4PM-6PM, to connect with other queer...",
+      "lineup": [],
+      "start": "16:00",
+      "support": "",
+      "title": "Queer Parents Mixer!",
+      "url": "https://www.viewcy.com/event/queer_parents_mixer_10",
       "venue": "unicorn-bar"
     },
     {

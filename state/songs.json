@@ -407,7 +407,7 @@
     ]
   },
   "2ka8z2lwkcp13fG8Wyv3xU:headliner": {
-    "checked": "2026-12-08",
+    "checked": "2026-12-15",
     "tracks": [
       "2PCJXFuZdJ5pAYvUSRnGyW",
       "6i3ZOSknAlWQcjkW8gVD1W",
@@ -826,7 +826,7 @@
     ]
   },
   "5ZkHZSTBVvuZw4PWbzsT3G:headliner": {
-    "checked": "2026-12-07",
+    "checked": "2026-12-15",
     "tracks": [
       "63280TS7atYCy1uIaq2NuP",
       "7jU4vZMXRGcMcqussSsIQ2"
@@ -890,6 +890,16 @@
     "checked": "2026-12-13",
     "tracks": []
   },
+  "6BuDxEE5rfuYeyhxQsl53K:headliner": {
+    "checked": "2026-12-15",
+    "tracks": [
+      "4wSMi5urWxpBPbnWqfI1Ht",
+      "1uD44X1B8XkLqTVxrmWgh0",
+      "5sdMjA4FRRt0GOJJdhIDxj",
+      "0fEeKr3skI7HBEoWWcd7Gj",
+      "35bjZhbfRsxc6VpXXwiOWI"
+    ]
+  },
   "6Dfjb3S1itIcLl2toYSiRp:headliner": {
     "checked": "2026-12-13",
     "tracks": [
@@ -950,6 +960,14 @@
       "0fICPpLMYcVYvrO224jkE9",
       "54ya2AWbvO43J3vjzGjY8S",
       "2BKpKuUF5V7Zyjj4ATKnMP"
+    ]
+  },
+  "6sxisRDVFJiaZ4lTHsj36c:headliner": {
+    "checked": "2026-12-15",
+    "tracks": [
+      "5P13Q2uZgTKSXCl648X3UL",
+      "2yBlZacssY7Z62xL5LkNel",
+      "4sOZGcYtmbaltjaqzm74Rx"
     ]
   },
   "6xCQg5NAVvSFEYB9WpTclT:support": {
