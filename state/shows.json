@@ -91,6 +91,16 @@
       "venue": "assembly"
     },
     {
+      "day": "2027-03-12",
+      "description": "Doors 7pm / Show 8pm Tickets + Info",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Michael Longfellow",
+      "url": "https://www.assemblykingston.com/events/michael-longfellow-1",
+      "venue": "assembly"
+    },
+    {
       "day": "2027-03-13",
       "description": "Doors 7pm / Show 8pm Tickets + Info",
       "lineup": [],
@@ -111,6 +121,16 @@
       "venue": "assembly"
     },
     {
+      "day": "2027-04-23",
+      "description": "Doors 7pm / Show 8pm Tickets + Info",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Pete Correale",
+      "url": "https://www.assemblykingston.com/events/pete-correale",
+      "venue": "assembly"
+    },
+    {
       "day": "2027-04-24",
       "description": "OTTO BENSON Doors 7pm / Show 8pm Tickets + Info",
       "lineup": [],
@@ -122,16 +142,6 @@
     }
   ],
   "bearsville": [
-    {
-      "day": "2026-12-15",
-      "description": "",
-      "lineup": [],
-      "start": "20:00",
-      "support": "",
-      "title": "Gillian Welch and David Rawlings Play Grateful Dead Acoustic Reckoning",
-      "url": "https://bearsvilletheater.com/event/gillian-welch-and-david-rawlings-play-grateful-dead-acoustic-reckoning",
-      "venue": "bearsville"
-    },
     {
       "day": "2026-12-16",
       "description": "",
@@ -303,6 +313,16 @@
       "venue": "bearsville"
     },
     {
+      "day": "2027-03-03",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Spafford",
+      "url": "https://bearsvilletheater.com/event/spafford-2",
+      "venue": "bearsville"
+    },
+    {
       "day": "2027-03-05",
       "description": "",
       "lineup": [],
@@ -422,6 +442,16 @@
       "support": "",
       "title": "CANCELLED: Gary Lucas & Gods and Monsters",
       "url": "https://www.eventbrite.com/e/cancelled-gary-lucas-gods-and-monsters-tickets-2003586325635",
+      "venue": "colony"
+    },
+    {
+      "day": "2026-12-17",
+      "description": "Get ready for a chill night with Henry Ferland dropping some fresh vibes you won’t want to miss.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Henry Ferland",
+      "url": "https://www.eventbrite.com/e/henry-ferland-tickets-2006926168194",
       "venue": "colony"
     },
     {
@@ -665,6 +695,16 @@
       "venue": "colony"
     },
     {
+      "day": "2027-01-16",
+      "description": "Americana & Blues",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Brian Mitchell & Friends",
+      "url": "https://www.eventbrite.com/e/brian-mitchell-friends-tickets-2006223263788",
+      "venue": "colony"
+    },
+    {
       "day": "2027-01-17",
       "description": "Dive into a night of mysterious vibes and deep-sea grooves that’ll have you hooked from the first beat with Ominous Seapods!",
       "lineup": [],
@@ -786,16 +826,6 @@
     }
   ],
   "keegan-ales": [
-    {
-      "day": "2026-12-15",
-      "description": "Free Admission",
-      "lineup": [],
-      "start": "18:30",
-      "support": "",
-      "title": "Trivia Break Tuesdays with Andre",
-      "url": "https://www.keeganales.com/event/trivia-break-tuesdays-andre-11/",
-      "venue": "keegan-ales"
-    },
     {
       "day": "2026-12-17",
       "description": "FREE Admission",
@@ -1119,16 +1149,6 @@
       "title": "Game Night at the Communal Table",
       "url": "https://www.roughdraftny.com/events/2026/06/17/gamenight-gtnkp-g5nmd-wstzt-rx47e",
       "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-15",
-      "description": "",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "UPCO Writers Read",
-      "url": "https://www.roughdraftny.com/events/2026/12/15/upco-writers-read",
-      "venue": "rough-draft"
     }
   ],
   "tempo": [
@@ -1138,7 +1158,7 @@
       "lineup": [],
       "start": "19:00",
       "support": "",
-      "title": "The Sweetback Sisters Country Christmas Sing Along Spectacular",
+      "title": "The Sweetback Sisters Country Christmas Sing Along Dance Party",
       "url": "https://tempokingston.org/events/the_sweetback_sisters/",
       "venue": "tempo"
     },
@@ -1606,16 +1626,6 @@
     }
   ],
   "tubbys": [
-    {
-      "day": "2026-12-15",
-      "description": "TICKETS AT THE DOOR $10 DOORS 7 / MUSIC 8 Noele Flowers : is a Germantown-based singer-songwriter and producer who is thrilled to have released their first album, \"Historically Close Friends,\" this year. Come for: love songs about friendship, alt country and soft rock, humor, and sincerity Jesse in Grey: Hudson Valley based multi-instrumentalist and songwriter Jesse in Grey stewards the curious space between two nodes. His songs bridge the seemingly disconnected worlds of science & magic, heaven & earth, the poetic & the mundane",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "NOELE FLOWERS + JESSE IN GREY",
-      "url": "https://www.tubbyskingston.com/calendar/noele-flowers-jesse-in-grey",
-      "venue": "tubbys"
-    },
     {
       "day": "2026-12-16",
       "description": "Soulful Wednesday winter warmup. 7-9ish. A feel good evening with Freakout spot.",
@@ -2166,6 +2176,16 @@
       "support": "",
       "title": "Queer Honky Tonk with the Hudson Valley Flyers!",
       "url": "https://www.viewcy.com/event/queer_honky_tonk_with_5",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-01-15",
+      "description": "Giddyup Unicorn: It's the New Year and we have another super nerdy line up for you! Comedian Sarah Adelman,...",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "NERD NITE Hudson Valley!",
+      "url": "https://www.viewcy.com/event/nerd_nite_hudson_vall",
       "venue": "unicorn-bar"
     },
     {

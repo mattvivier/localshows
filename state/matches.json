@@ -181,7 +181,7 @@
   },
   "brian mitchell and friends": {
     "artist": null,
-    "checked": "2026-12-06",
+    "checked": "2026-12-16",
     "how": "3 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -247,7 +247,7 @@
   },
   "chimera": {
     "artist": null,
-    "checked": "2026-12-09",
+    "checked": "2026-12-16",
     "how": "4 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -337,7 +337,7 @@
   },
   "debashish bhattacharya": {
     "artist": "1gluErp8xTWWbjs6kh3Qjb",
-    "checked": "2026-12-09",
+    "checked": "2026-12-16",
     "how": "name",
     "status": "matched"
   },
@@ -556,6 +556,12 @@
     "checked": "2026-12-13",
     "how": "not found",
     "status": "none"
+  },
+  "henry ferland": {
+    "artist": "7bHNTE5A0dLlgKvKYAHEcM",
+    "checked": "2026-12-16",
+    "how": "name",
+    "status": "matched"
   },
   "herb ohta jr": {
     "artist": "1Dp5erLcQqBYQBOR3qs1Dp",
@@ -887,6 +893,12 @@
     "how": "name",
     "status": "matched"
   },
+  "michael longfellow": {
+    "artist": "12E6rekhNA14tTdsGrKUqz",
+    "checked": "2026-12-16",
+    "how": "name",
+    "status": "matched"
+  },
   "mihali": {
     "artist": "1GJKMYNEIsLbRfS3AyS4YV",
     "checked": "2026-12-06",
@@ -944,6 +956,12 @@
   "nancy and the re petes": {
     "artist": null,
     "checked": "2026-12-06",
+    "how": "not found",
+    "status": "none"
+  },
+  "nerd nite hudson valley": {
+    "artist": null,
+    "checked": "2026-12-16",
     "how": "not found",
     "status": "none"
   },
@@ -1025,6 +1043,12 @@
     "how": "not found",
     "status": "none"
   },
+  "pete correale": {
+    "artist": "628UvykTiQjEURGdpGaLJH",
+    "checked": "2026-12-16",
+    "how": "name",
+    "status": "matched"
+  },
   "pete mancini": {
     "artist": "6DquhWmkPOIZsKVFzNvnhI",
     "checked": "2026-12-13",
@@ -1057,7 +1081,7 @@
   },
   "pro wrestling": {
     "artist": null,
-    "checked": "2026-12-09",
+    "checked": "2026-12-16",
     "how": "only look-alikes",
     "status": "unsure"
   },
@@ -1258,6 +1282,12 @@
     "checked": "2026-12-15",
     "how": "not found",
     "status": "none"
+  },
+  "spafford": {
+    "artist": "7fA0IDinGo27lmOeGy6oGV",
+    "checked": "2026-12-16",
+    "how": "the venue's write-up names their people or records",
+    "status": "matched"
   },
   "spain": {
     "artist": null,
