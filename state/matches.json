@@ -677,6 +677,12 @@
     "how": "2 same names; nothing tells them apart",
     "status": "unsure"
   },
+  "kevin morby solo": {
+    "artist": null,
+    "checked": "2026-12-15",
+    "how": "only look-alikes",
+    "status": "unsure"
+  },
   "kids": {
     "artist": null,
     "checked": "2026-12-13",
@@ -857,6 +863,12 @@
     "how": "name",
     "status": "matched"
   },
+  "matthew pleva artist pop up": {
+    "artist": null,
+    "checked": "2026-12-15",
+    "how": "not found",
+    "status": "none"
+  },
   "medeski martin metzger cline": {
     "artist": null,
     "checked": "2026-12-13",
@@ -911,6 +923,12 @@
     "how": "name",
     "status": "matched"
   },
+  "mr brock of modest mouse": {
+    "artist": null,
+    "checked": "2026-12-15",
+    "how": "not found",
+    "status": "none"
+  },
   "mr sun": {
     "artist": "4Wlui4zxadS5mmPOFbmd6u",
     "checked": "2026-12-06",
@@ -928,6 +946,12 @@
     "checked": "2026-12-06",
     "how": "not found",
     "status": "none"
+  },
+  "new orthodox": {
+    "artist": "08J2TSBEmiHpwcEpKgaAPV",
+    "checked": "2026-12-15",
+    "how": "name",
+    "status": "matched"
   },
   "new yacht city": {
     "artist": null,
@@ -1043,6 +1067,12 @@
     "how": "the venue's write-up names their people or records",
     "status": "matched"
   },
+  "queer honky tonk": {
+    "artist": null,
+    "checked": "2026-12-15",
+    "how": "not found",
+    "status": "none"
+  },
   "queer line dancing": {
     "artist": null,
     "checked": "2026-12-15",
@@ -1108,6 +1138,12 @@
     "checked": "2026-12-13",
     "how": "name",
     "status": "matched"
+  },
+  "root cellar cider and wine pop up": {
+    "artist": null,
+    "checked": "2026-12-15",
+    "how": "not found",
+    "status": "none"
   },
   "rose city band": {
     "artist": "4TysFpMssaAsBomBur7jpK",

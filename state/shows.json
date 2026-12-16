@@ -323,6 +323,16 @@
       "venue": "bearsville"
     },
     {
+      "day": "2027-03-13",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "with Kevin Morby (solo)",
+      "title": "Mr. Brock of Modest Mouse",
+      "url": "https://bearsvilletheater.com/event/mr-brock-of-modest-mouse",
+      "venue": "bearsville"
+    },
+    {
       "day": "2027-03-19",
       "description": "",
       "lineup": [],
@@ -1061,6 +1071,36 @@
       "venue": "rough-draft"
     },
     {
+      "day": "2026-12-21",
+      "description": "",
+      "lineup": [],
+      "start": "15:00",
+      "support": "",
+      "title": "Closing at 3pm for Staff Holiday Party",
+      "url": "https://www.roughdraftny.com/events/2026/12/15/closing-at-3pm-for-staff-holiday-party",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-19",
+      "description": "",
+      "lineup": [],
+      "start": "13:00",
+      "support": "",
+      "title": "The Root Cellar Cider and Wine Pop-Up",
+      "url": "https://www.roughdraftny.com/events/2026/12/19/the-root-cellar-cider-and-wine-pop-up",
+      "venue": "rough-draft"
+    },
+    {
+      "day": "2026-12-19",
+      "description": "",
+      "lineup": [],
+      "start": "10:00",
+      "support": "",
+      "title": "Matthew Pleva Artist Pop-Up",
+      "url": "https://www.roughdraftny.com/events/2026/12/19/matthew-pleva-artist-pop-up",
+      "venue": "rough-draft"
+    },
+    {
       "day": "2026-12-17",
       "description": "Every 1st and 3rd Thursday of the month! 18 to play, 21 to drink. Please, no dogs or kids after 6 pm. (It can get very crowded!) 6 pm signups, with a 6:30 start. Teams of 6 or fewer. $50 RD gift card to the winning team, $25 to second place. Follow @triviamaster_maxwell for special bonus clues and chances at trivia immortality throughout the week.",
       "lineup": [],
@@ -1568,7 +1608,7 @@
   "tubbys": [
     {
       "day": "2026-12-15",
-      "description": "TICKETS DOORS 7 / MUSIC 8 Noele Flowers : is a Germantown-based singer-songwriter and producer who is thrilled to have released their first album, \"Historically Close Friends,\" this year. Come for: love songs about friendship, alt country and soft rock, humor, and sincerity Jesse in Grey: Hudson Valley based multi-instrumentalist and songwriter Jesse in Grey stewards the curious space between two nodes. His songs bridge the seemingly disconnected worlds of science & magic, heaven & earth, the poetic & the mundane",
+      "description": "TICKETS AT THE DOOR $10 DOORS 7 / MUSIC 8 Noele Flowers : is a Germantown-based singer-songwriter and producer who is thrilled to have released their first album, \"Historically Close Friends,\" this year. Come for: love songs about friendship, alt country and soft rock, humor, and sincerity Jesse in Grey: Hudson Valley based multi-instrumentalist and songwriter Jesse in Grey stewards the curious space between two nodes. His songs bridge the seemingly disconnected worlds of science & magic, heaven & earth, the poetic & the mundane",
       "lineup": [],
       "start": "19:00",
       "support": "",
@@ -1658,7 +1698,7 @@
     },
     {
       "day": "2027-01-02",
-      "description": "TICKETS DOORS 7 / MUSIC 8 Wrenches Rocks and Bottles Presents it's 11 year anniversary with another rave for mutual aid. This winters benefit dance party we have Brooklyn/HV based darkwave bad boy Ronnie Stone headlining on the decks with local support from host DJ Hueman and Tonyxmas spinning darkwave, industrial, EBM, and goth vibes all through the cold January night celebrated under the banner of the ancient solstice celebration of Saturnalia. Tonight we'll be raising money for Columbia County Sanctuary Movement $15 suggested",
+      "description": "TICKETS DOORS 7 / MUSIC 8 Wrenches Rocks and Bottles Presents it's 11 year anniversary with another rave for mutual aid. DJ Hueman and Tonyxmas spinning darkwave, industrial, EBM, and goth vibes all through the cold January night celebrated under the banner of the ancient solstice celebration of Saturnalia. Tonight we'll be raising money for Columbia County Sanctuary Movement $15 suggested",
       "lineup": [],
       "start": "19:00",
       "support": "",
@@ -1698,11 +1738,11 @@
     },
     {
       "day": "2027-01-13",
-      "description": "TICKETS DOORS 7 / MUSIC 8 Dave Scanlon is a composer and guitarist. Scanlon writes austere songs, creates microtonal guitar music, and continues a series of \"counting\" compositions focusing on intonation and measurement. Michael Beharie is a musician based in New York City. His music sits at the imagined intersection between sound system culture, pop transmission and free improvisation.",
+      "description": "TICKETS DOORS 7 / MUSIC 8 Dave Scanlon is a composer and guitarist. Scanlon writes austere songs, creates microtonal guitar music, and continues a series of \"counting\" compositions focusing on intonation and measurement. Michael Beharie is a musician based in New York City. His music sits at the imagined intersection between sound system culture, pop transmission and free improvisation. New Orthodox is one of the most interesting and original artists I've ever had the pleasure of seeing. Imagine Werner Herzog's wit and humor channeled through the voice of Scott Walker? Mesmerizing.",
       "lineup": [],
       "start": "19:00",
       "support": "",
-      "title": "DAVE SCANLON + MICHAEL BEHARIE + NICHOLAS MERZ",
+      "title": "DAVE SCANLON + MICHAEL BEHARIE + NEW ORTHODOX",
       "url": "https://www.tubbyskingston.com/calendar/dave-scanlon",
       "venue": "tubbys"
     },
@@ -2116,6 +2156,16 @@
       "support": "",
       "title": "Queer Parents Mixer!",
       "url": "https://www.viewcy.com/event/queer_parents_mixer_10",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-01-09",
+      "description": "Join us for the next Queer Honky Tonk at Unicorn Bar, on Saturday, January 9th with the @hudsonvalleyflyers! The...",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Queer Honky Tonk with the Hudson Valley Flyers!",
+      "url": "https://www.viewcy.com/event/queer_honky_tonk_with_5",
       "venue": "unicorn-bar"
     },
     {
