@@ -2,7 +2,7 @@
   "assembly": [
     {
       "day": "2026-12-29",
-      "description": "MONA FREAKA Doors 7pm / Show 8pm Tickets + Info",
+      "description": "MONA FREAKA ASSEMBLY’S 2ND ANNIVERSARY PARTY! Doors 7pm / Show 8pm Tickets + Info",
       "lineup": [],
       "start": "19:00",
       "support": "",
@@ -142,16 +142,6 @@
     }
   ],
   "bearsville": [
-    {
-      "day": "2026-12-16",
-      "description": "",
-      "lineup": [],
-      "start": "20:00",
-      "support": "",
-      "title": "Gillian Welch and David Rawlings Play Grateful Dead Acoustic Reckoning",
-      "url": "https://bearsvilletheater.com/event/gillian-welch-and-david-rawlings-play-grateful-dead-acoustic-reckoning-2",
-      "venue": "bearsville"
-    },
     {
       "day": "2026-12-19",
       "description": "",
@@ -343,13 +333,23 @@
       "venue": "bearsville"
     },
     {
-      "day": "2027-03-13",
+      "day": "2027-03-12",
       "description": "",
       "lineup": [],
       "start": "20:00",
       "support": "with Kevin Morby (solo)",
       "title": "Mr. Brock of Modest Mouse",
       "url": "https://bearsvilletheater.com/event/mr-brock-of-modest-mouse",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-03-13",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "with Kevin Morby (solo)",
+      "title": "*SOLD OUT* Mr. Brock of Modest Mouse",
+      "url": "https://bearsvilletheater.com/event/sold-out-mr-brock-of-modest-mouse",
       "venue": "bearsville"
     },
     {
@@ -424,16 +424,6 @@
     }
   ],
   "colony": [
-    {
-      "day": "2026-12-16",
-      "description": "All-Star Salute to Dylan",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "The Bob Cats",
-      "url": "https://www.eventbrite.com/e/the-bob-cats-tickets-2003683878418",
-      "venue": "colony"
-    },
     {
       "day": "2026-12-17",
       "description": "Jaw dropping guitar god Gary Lucas brings his rocking band God and Monsters to Colony Thursday, Dec 17th!",
@@ -857,6 +847,16 @@
       "venue": "keegan-ales"
     },
     {
+      "day": "2026-12-20",
+      "description": "Free Fun Run",
+      "lineup": [],
+      "start": "11:00",
+      "support": "",
+      "title": "Sunday 5K with Keegan Army",
+      "url": "https://www.keeganales.com/event/keegan-army-running-club-2/",
+      "venue": "keegan-ales"
+    },
+    {
       "day": "2026-12-22",
       "description": "Free Admission",
       "lineup": [],
@@ -887,6 +887,16 @@
       "venue": "keegan-ales"
     },
     {
+      "day": "2026-12-27",
+      "description": "Free Fun Run",
+      "lineup": [],
+      "start": "11:00",
+      "support": "",
+      "title": "Sunday 5K with Keegan Army",
+      "url": "https://www.keeganales.com/event/keegan-army-running-club/",
+      "venue": "keegan-ales"
+    },
+    {
       "day": "2026-12-29",
       "description": "Free Admission",
       "lineup": [],
@@ -898,16 +908,6 @@
     }
   ],
   "pearl-moon": [
-    {
-      "day": "2026-12-16",
-      "description": "Wednesday evening live piano sessions series, featuring Molly & Pep performing jazz standards & American classics for a free dinner show.",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Wednesday Piano Sessions: Featuring Molly & Pep",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
     {
       "day": "2026-12-17",
       "description": "Thursday evening live jazz sessions series, featuring Tree of Life for a free dinner show.",
@@ -1139,29 +1139,9 @@
       "title": "Trivia with DJ Maxwell",
       "url": "https://www.roughdraftny.com/events/2026/06/04/trivia-pzjd3-8ey57",
       "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-16",
-      "description": "Every other Wednesday, our communal table is reserved from 5:30 to 7:30 for folks to gather and socialize with board games. All are welcome, but space is limited and we ask that gaming stay confined to the communal table as to leave space elsewhere for our regular patrons. Purchase of food and/or drink is required for all those attending.",
-      "lineup": [],
-      "start": "17:30",
-      "support": "",
-      "title": "Game Night at the Communal Table",
-      "url": "https://www.roughdraftny.com/events/2026/06/17/gamenight-gtnkp-g5nmd-wstzt-rx47e",
-      "venue": "rough-draft"
     }
   ],
   "tempo": [
-    {
-      "day": "2026-12-16",
-      "description": "",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "The Sweetback Sisters Country Christmas Sing Along Dance Party",
-      "url": "https://tempokingston.org/events/the_sweetback_sisters/",
-      "venue": "tempo"
-    },
     {
       "day": "2026-12-17",
       "description": "",
@@ -1627,16 +1607,6 @@
   ],
   "tubbys": [
     {
-      "day": "2026-12-16",
-      "description": "Soulful Wednesday winter warmup. 7-9ish. A feel good evening with Freakout spot.",
-      "lineup": [],
-      "start": "17:00",
-      "support": "",
-      "title": "SOULFUL WEDNESDAY WINTER WARMUP WITH FREAKOUT SPOT (FREE)",
-      "url": "https://www.tubbyskingston.com/calendar/soulful-wednesday-winter-warmup-with-freakout-spot-free",
-      "venue": "tubbys"
-    },
-    {
       "day": "2026-12-17",
       "description": "VOL 3. Join us as we listen to this sometimes difficult era of Bob. Well, first he's in the background, and then he's in the front. Both eyes are looking like they're on a rabbit hunt ESTIMATED TIMES: Saved 4:00 PM Shot of Love 4:45 PM Infidels 5:30 PM Empire Burlesque 6:00 PM Knocked Out Loaded 6:45 PM Down in the Groove 7:30 PM Oh Mercy 8:00 PM Under the Red Sky 8:45 PM Good as I Been to You 9:15 PM World Gone Wrong 10:00 PM Time Out of Mind 10:45 PM",
       "lineup": [],
@@ -1948,26 +1918,6 @@
     }
   ],
   "unicorn-bar": [
-    {
-      "day": "2026-12-16",
-      "description": "Season’s Greetings! Our next community gathering will be a cozy PAW-liday hang and movie watch! Get cozy with us...",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Hudson Valley Kennel Club's Very Cozy Pawliday!",
-      "url": "https://www.viewcy.com/event/hudson_valley_kennel_1",
-      "venue": "unicorn-bar"
-    },
-    {
-      "day": "2026-12-16",
-      "description": "You know what time it is!! Kingston’s only open stage for local performers is coming up. If you do...",
-      "lineup": [],
-      "start": "20:00",
-      "support": "",
-      "title": "Unicorn Bar presents: OPEN STAGE 6.0",
-      "url": "https://www.viewcy.com/event/unicorn_bar_presents_38",
-      "venue": "unicorn-bar"
-    },
     {
       "day": "2026-12-17",
       "description": "Inspired by the original Pansy Club Thursday night gatherings at the Beverly founded by @carasue74 (iykyk), we're bringing back...",

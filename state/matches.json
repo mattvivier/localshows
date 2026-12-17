@@ -1,7 +1,7 @@
 {
   "2nd annual strip spelling bee": {
     "artist": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-17",
     "how": "not found",
     "status": "none"
   },
@@ -37,7 +37,7 @@
   },
   "afternoon tea": {
     "artist": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-17",
     "how": "4 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -103,7 +103,7 @@
   },
   "bear night happy hour": {
     "artist": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-17",
     "how": "not found",
     "status": "none"
   },
@@ -163,7 +163,7 @@
   },
   "brendan bartow": {
     "artist": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-17",
     "how": "only look-alikes",
     "status": "unsure"
   },
@@ -319,13 +319,13 @@
   },
   "day after": {
     "artist": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-17",
     "how": "3 same names; nothing tells them apart",
     "status": "unsure"
   },
   "de fez a jerez": {
     "artist": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-17",
     "how": "not found",
     "status": "none"
   },
@@ -361,7 +361,7 @@
   },
   "dj ariele max": {
     "artist": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-17",
     "how": "not found",
     "status": "none"
   },
@@ -676,6 +676,12 @@
     "checked": "2026-12-13",
     "how": "name",
     "status": "matched"
+  },
+  "keegan army": {
+    "artist": null,
+    "checked": "2026-12-17",
+    "how": "only look-alikes",
+    "status": "unsure"
   },
   "kevin farley": {
     "artist": null,
@@ -1201,7 +1207,7 @@
   },
   "scott brown": {
     "artist": null,
-    "checked": "2026-12-10",
+    "checked": "2026-12-17",
     "how": "2 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -1219,7 +1225,7 @@
   },
   "seffarine": {
     "artist": "05PcRXtao5ThYUFJPhLaTi",
-    "checked": "2026-12-10",
+    "checked": "2026-12-17",
     "how": "the venue's write-up names their people or records",
     "status": "matched"
   },
@@ -1306,6 +1312,12 @@
     "checked": "2026-12-06",
     "how": "name",
     "status": "matched"
+  },
+  "sunday 5k": {
+    "artist": null,
+    "checked": "2026-12-17",
+    "how": "only look-alikes",
+    "status": "unsure"
   },
   "swing dance": {
     "artist": null,
