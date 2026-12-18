@@ -107,6 +107,12 @@
     "how": "not found",
     "status": "none"
   },
+  "bearwolf": {
+    "artist": null,
+    "checked": "2026-12-18",
+    "how": "4 same names; nothing tells them apart",
+    "status": "unsure"
+  },
   "bela fleck edmar castaneda and antonio sanchez": {
     "artist": "2ka8z2lwkcp13fG8Wyv3xU",
     "checked": "2026-12-15",
@@ -671,6 +677,12 @@
     "how": "name",
     "status": "matched"
   },
+  "junco partners mardi gras show": {
+    "artist": null,
+    "checked": "2026-12-18",
+    "how": "not found",
+    "status": "none"
+  },
   "kayhan kalhor": {
     "artist": "5sarhkyrBmQFnOJe2HrMBH",
     "checked": "2026-12-13",
@@ -758,6 +770,12 @@
   "layla": {
     "artist": null,
     "checked": "2026-12-13",
+    "how": "one-word name; nothing confirms it",
+    "status": "unsure"
+  },
+  "lefty": {
+    "artist": null,
+    "checked": "2026-12-18",
     "how": "one-word name; nothing confirms it",
     "status": "unsure"
   },
@@ -1115,6 +1133,12 @@
     "how": "not found",
     "status": "none"
   },
+  "quinn sullivan": {
+    "artist": "3RBOewcm7cYn3IhFBxkQ2J",
+    "checked": "2026-12-18",
+    "how": "the venue's write-up names their people or records",
+    "status": "matched"
+  },
   "rachael and vilray": {
     "artist": "3UHyuBA5qay3xcxFr3Z1Y9",
     "checked": "2026-12-06",
@@ -1252,6 +1276,12 @@
     "checked": "2026-12-13",
     "how": "not found",
     "status": "none"
+  },
+  "skylark blues": {
+    "artist": null,
+    "checked": "2026-12-18",
+    "how": "only look-alikes",
+    "status": "unsure"
   },
   "smithereens": {
     "artist": "06KgaEpSluofkcChSo7TNr",
@@ -1447,7 +1477,7 @@
   },
   "unicorn bar": {
     "artist": null,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "how": "only look-alikes",
     "status": "unsure"
   },
@@ -1465,7 +1495,7 @@
   },
   "vinyl biscuit": {
     "artist": null,
-    "checked": "2026-12-11",
+    "checked": "2026-12-18",
     "how": "not found",
     "status": "none"
   },

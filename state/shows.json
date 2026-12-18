@@ -425,26 +425,6 @@
   ],
   "colony": [
     {
-      "day": "2026-12-17",
-      "description": "Jaw dropping guitar god Gary Lucas brings his rocking band God and Monsters to Colony Thursday, Dec 17th!",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "CANCELLED: Gary Lucas & Gods and Monsters",
-      "url": "https://www.eventbrite.com/e/cancelled-gary-lucas-gods-and-monsters-tickets-2003586325635",
-      "venue": "colony"
-    },
-    {
-      "day": "2026-12-17",
-      "description": "Get ready for a chill night with Henry Ferland dropping some fresh vibes you won’t want to miss.",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "Henry Ferland",
-      "url": "https://www.eventbrite.com/e/henry-ferland-tickets-2006926168194",
-      "venue": "colony"
-    },
-    {
       "day": "2026-12-18",
       "description": "Dead Man's Waltz returns to interweave the music of The Grateful Dead, The Allman Brothers Band and The Band on Friday, Dec 18th!",
       "lineup": [],
@@ -776,12 +756,22 @@
     },
     {
       "day": "2027-02-12",
-      "description": "Upstate Reggae's Bob Marley Love Jamaica Benefit is back ft. Talking Dreads with special guest Larry Packer!",
+      "description": "Upstate Reggae's Bob Marley Love Jamaica Benefit is back ft. Talking Dreads w/ special guests Larry Packer + Simi Stone!",
       "lineup": [],
       "start": "19:00",
       "support": "",
       "title": "Talking Dreads | Bob Marley Love Jamaica Benefit",
       "url": "https://www.eventbrite.com/e/talking-dreads-bob-marley-love-jamaica-benefit-tickets-2005949118813",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-02-13",
+      "description": "It's time for the ultimate Mardi Gras party with The Junco Partners! The wild ride goes down Saturday, Feb. 13th!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "The Junco Partners Mardi Gras Show",
+      "url": "https://www.eventbrite.com/e/the-junco-partners-mardi-gras-show-tickets-2007178608249",
       "venue": "colony"
     },
     {
@@ -792,6 +782,16 @@
       "support": "",
       "title": "Sonny Rock's Pro Jam #56",
       "url": "https://www.eventbrite.com/e/sonny-rocks-pro-jam-56-tickets-2006671856541",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-02-19",
+      "description": "Emotive artist, Quinn Sullivan, known for blending blues, rock, and classic influences comes to Colony Friday, Feb. 19th!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Quinn Sullivan",
+      "url": "https://www.eventbrite.com/e/quinn-sullivan-tickets-2007180911137",
       "venue": "colony"
     },
     {
@@ -816,16 +816,6 @@
     }
   ],
   "keegan-ales": [
-    {
-      "day": "2026-12-17",
-      "description": "FREE Admission",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Mike & Pete – An Irish Christmas",
-      "url": "https://www.keeganales.com/event/mike-pete-irish-christmas/",
-      "venue": "keegan-ales"
-    },
     {
       "day": "2026-12-18",
       "description": "Free Show",
@@ -909,16 +899,6 @@
   ],
   "pearl-moon": [
     {
-      "day": "2026-12-17",
-      "description": "Thursday evening live jazz sessions series, featuring Tree of Life for a free dinner show.",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Thursday Jazz Sessions: Featuring Tree of Life",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
-    {
       "day": "2026-12-18",
       "description": "Make Pearl Moon part of your holiday celebration with an unforgettable evening of Christmas music, festive cheer, and dazzling live entertainment starring Brian Mitchell. Enjoy a special dinner-show experience filled with seasonal favorites, holiday magic, delicious food, and great drinks—the perfect way to celebrate the most wonderful time of the year! CLICK HERE to reserve your seats!",
       "lineup": [],
@@ -974,7 +954,7 @@
       "lineup": [],
       "start": "19:30",
       "support": "",
-      "title": "Yukon Cornelius' Holiday Spectacular!",
+      "title": "Skylark Blues",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     },
@@ -992,9 +972,9 @@
       "day": "2026-12-27",
       "description": "",
       "lineup": [],
-      "start": "19:30",
+      "start": "19:00",
       "support": "",
-      "title": "Yukon Cornelius' Holiday Spectacular!",
+      "title": "Bearwolf",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     },
@@ -1002,9 +982,9 @@
       "day": "2026-12-28",
       "description": "",
       "lineup": [],
-      "start": "19:30",
+      "start": "18:00",
       "support": "",
-      "title": "Yukon Cornelius' Holiday Spectacular!",
+      "title": "Lefty",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     },
@@ -1129,29 +1109,9 @@
       "title": "Matthew Pleva Artist Pop-Up",
       "url": "https://www.roughdraftny.com/events/2026/12/19/matthew-pleva-artist-pop-up",
       "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-17",
-      "description": "Every 1st and 3rd Thursday of the month! 18 to play, 21 to drink. Please, no dogs or kids after 6 pm. (It can get very crowded!) 6 pm signups, with a 6:30 start. Teams of 6 or fewer. $50 RD gift card to the winning team, $25 to second place. Follow @triviamaster_maxwell for special bonus clues and chances at trivia immortality throughout the week.",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Trivia with DJ Maxwell",
-      "url": "https://www.roughdraftny.com/events/2026/06/04/trivia-pzjd3-8ey57",
-      "venue": "rough-draft"
     }
   ],
   "tempo": [
-    {
-      "day": "2026-12-17",
-      "description": "",
-      "lineup": [],
-      "start": "19:30",
-      "support": "",
-      "title": "Into the Ice with Seamus Egan and Maeve Gilchrist",
-      "url": "https://tempokingston.org/events/seamus_egan_maeve_gilcrest/",
-      "venue": "tempo"
-    },
     {
       "day": "2026-12-18",
       "description": "",
@@ -1607,16 +1567,6 @@
   ],
   "tubbys": [
     {
-      "day": "2026-12-17",
-      "description": "VOL 3. Join us as we listen to this sometimes difficult era of Bob. Well, first he's in the background, and then he's in the front. Both eyes are looking like they're on a rabbit hunt ESTIMATED TIMES: Saved 4:00 PM Shot of Love 4:45 PM Infidels 5:30 PM Empire Burlesque 6:00 PM Knocked Out Loaded 6:45 PM Down in the Groove 7:30 PM Oh Mercy 8:00 PM Under the Red Sky 8:45 PM Good as I Been to You 9:15 PM World Gone Wrong 10:00 PM Time Out of Mind 10:45 PM",
-      "lineup": [],
-      "start": "16:00",
-      "support": "",
-      "title": "BOB DYLAN ENTIRE STUDIO DISCOGRAPHY DJ NIGHTS VOL.3",
-      "url": "https://www.tubbyskingston.com/calendar/bob-dylan-entire-studio-discography-dj-nights-vol3",
-      "venue": "tubbys"
-    },
-    {
       "day": "2026-12-18",
       "description": "Tubby’s 1st Annual Book, Zine and Record Label Fair (Curated by Spiral Editions) A free event from 3:30-8:00ish Followed by a Tiki Party from our friends Nathan and Alex of Dreamhouse Vendors for the fair: Vehicle Editions 1080PRESS Spiral Editions Better Read Than Dead Books Poetry State Forest MERF Books Roundabouts Now Pinsapo Press Invisible Hand Press Inner Flame Records My Daily Habit PS Hudson Game Over Books Sawyer Editions Dromedary Records Bad Time Records Ruination Records DIY Kingston Far West Press After Hours Press Khyron Bee Side Cassettes My Daily Habit Royal Potato Family Hopeful Rowemantics Studios SUDS zine Two Wheel Time Traveler Obsessed Press",
       "lineup": [],
@@ -1678,7 +1628,7 @@
     },
     {
       "day": "2027-01-02",
-      "description": "TICKETS DOORS 7 / MUSIC 8 Wrenches Rocks and Bottles Presents it's 11 year anniversary with another rave for mutual aid. DJ Hueman and Tonyxmas spinning darkwave, industrial, EBM, and goth vibes all through the cold January night celebrated under the banner of the ancient solstice celebration of Saturnalia. Tonight we'll be raising money for Columbia County Sanctuary Movement $15 suggested",
+      "description": "TICKETS DOORS 7 / MUSIC 8 Wrenches Rocks and Bottles Presents it's 11 year anniversary with another rave for mutual aid. This winters benefit dance party we have Brooklyn/HV based darkwave bad boy Ronnie Stone headlining on the decks with local support from host DJ Hueman, Midna Mayhem and Tonyxmas spinning darkwave, industrial, EBM, and goth vibes all through the cold January night celebrated under the banner of the ancient solstice celebration of Saturnalia. Tonight we'll be raising money for Columbia County Sanctuary Movement $15 suggested",
       "lineup": [],
       "start": "19:00",
       "support": "",
@@ -1919,26 +1869,6 @@
   ],
   "unicorn-bar": [
     {
-      "day": "2026-12-17",
-      "description": "Inspired by the original Pansy Club Thursday night gatherings at the Beverly founded by @carasue74 (iykyk), we're bringing back...",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Cheers, Queers: A Weekly Queer Community Hang!",
-      "url": "https://www.viewcy.com/event/cheers_queers_a_wee_1",
-      "venue": "unicorn-bar"
-    },
-    {
-      "day": "2026-12-17",
-      "description": "Join us on Thursday, December 17th for A Holiday Edition of OUTLAW COUNTRY KINGSTON: A Pop-Up Dance Party! What...",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "OUTLAW COUNTRY KINGSTON: A Pop-Up Dance Party!",
-      "url": "https://www.viewcy.com/event/outlaw_country_kingst",
-      "venue": "unicorn-bar"
-    },
-    {
       "day": "2026-12-18",
       "description": "We made something for you this holiday season… ✨ Announcing...the Unicorn Bar 2027 CALENDAR! 🦄💋 Featuring the entire Unicorn...",
       "lineup": [],
@@ -2130,7 +2060,7 @@
     },
     {
       "day": "2027-01-15",
-      "description": "Giddyup Unicorn: It's the New Year and we have another super nerdy line up for you! Comedian Sarah Adelman,...",
+      "description": "Giddyup Unicorn: It's the New Year and we have another super nerdy line up for you! Three fun-yet-informative visual...",
       "lineup": [],
       "start": "19:00",
       "support": "",
