@@ -425,16 +425,6 @@
   ],
   "colony": [
     {
-      "day": "2026-12-18",
-      "description": "Dead Man's Waltz returns to interweave the music of The Grateful Dead, The Allman Brothers Band and The Band on Friday, Dec 18th!",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "Dead Man's Waltz",
-      "url": "https://www.eventbrite.com/e/dead-mans-waltz-tickets-2003780966812",
-      "venue": "colony"
-    },
-    {
       "day": "2026-12-19",
       "description": "The Bean Tones are redefining vocal jazz for a new generation and they're coming to Colony! Don't miss these dynamic harmonies!",
       "lineup": [],
@@ -817,16 +807,6 @@
   ],
   "keegan-ales": [
     {
-      "day": "2026-12-18",
-      "description": "Free Show",
-      "lineup": [],
-      "start": "20:00",
-      "support": "",
-      "title": "Billy Riker & Ramona Lane Christmas Party",
-      "url": "https://www.keeganales.com/event/billy-riker-christmas-party/",
-      "venue": "keegan-ales"
-    },
-    {
       "day": "2026-12-19",
       "description": "Free Show",
       "lineup": [],
@@ -899,16 +879,6 @@
   ],
   "pearl-moon": [
     {
-      "day": "2026-12-18",
-      "description": "Make Pearl Moon part of your holiday celebration with an unforgettable evening of Christmas music, festive cheer, and dazzling live entertainment starring Brian Mitchell. Enjoy a special dinner-show experience filled with seasonal favorites, holiday magic, delicious food, and great drinks—the perfect way to celebrate the most wonderful time of the year! CLICK HERE to reserve your seats!",
-      "lineup": [],
-      "start": "19:30",
-      "support": "",
-      "title": "A Very Merry Christmas Spectacular with Brian Mitchell!",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
-    {
       "day": "2026-12-19",
       "description": "Local talent Charlie Thurman's blues dinner show",
       "lineup": [],
@@ -954,7 +924,7 @@
       "lineup": [],
       "start": "19:30",
       "support": "",
-      "title": "Skylark Blues",
+      "title": "Skylark",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     },
@@ -1113,16 +1083,6 @@
   ],
   "tempo": [
     {
-      "day": "2026-12-18",
-      "description": "",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "WKZE Holiday Party with Brandi & The Alexanders and Professor Louie & the Crowmatix",
-      "url": "https://tempokingston.org/events/wzke_holiday_party/",
-      "venue": "tempo"
-    },
-    {
       "day": "2026-12-20",
       "description": "",
       "lineup": [],
@@ -1244,18 +1204,6 @@
     }
   ],
   "the-local": [
-    {
-      "day": "2026-12-18",
-      "description": "Celebrate the spirit, joy and wonder of the season with internationally acclaimed musician, conductor and producer Damien Sneed and special guests. This unforgettable evening will feature uplifting holiday classics, gospel favorites, jazz, soul, inspirational music and festive surprises performed by an all-star lineup of artists and musicians. Filled with warmth, elegance and holiday cheer, this celebration promises an unforgettable musical experience for audiences of all ages.\n\nDamien LeChateau Sneed is a pianist, vocalist, organist, composer, conductor, arranger, producer, and arts educator who has worked with jazz, classical, pop, and R&B legends, including the late Aretha Franklin and Jessye Norman, Wynton Marsalis, Stevie Wonder, Diana Ross, Ashford & Simpson, Denyce Graves, Lawrence Brownlee, and many others. Sneed has served as music director for several Grammy Award–winning gospel artists, including The Clark Sisters, Richard Smallwood, Donnie McClurkin, Hezekiah Walker, Marvin Sapp, Karen Clark Sheard, and Kim Burrell, among others, and BET’s hit gospel competition, *Sunday Best*. Sneed is a 2014 Sphinx Medal of Excellence recipient, a 2020 Dove Award winner, and a 2021 NAACP Image Award winner for his work as a featured producer and writer on the Clark Sisters’ project, *The Return*.\n\nSneed recently joined the esteemed faculty of Howard University and the Juilliard School. His other professional affiliations have included the faculties of the Manhattan School of Music, Berklee School of Music, Michigan State University, the Clive Davis Institute of Recorded Music at New York University, Nyack College, and the City University of New York (CUNY). In 2015, he established the Damien Sneed Foundation Performing Arts Institute. Sneed is the founder and artistic director of Chorale Le Chateau, that has gained a global reputation for vividly interpreting vocal literature, from Renaissance period pieces to art songs to jazz, spirituals, gospel, and avant-garde contemporary music. Sneed is featured in the award-winning PBS documentary *Everyone Has a Place* starring Wynton Marsalis, the Jazz at Lincoln Center Orchestra, and Sneed’s own Chorale Le Chateau, which captures Sneed’s journey as musical conductor of the historic tour performances of Marsalis’s *Abyssinian Mass*.\n\nAs conductor, he has debuted with the Flint Symphony Orchestra, Springfield Symphony Orchestra, Stockton Symphony Orchestra, Gateways Music Festival Chamber Players, Harlem Chamber Players Orchestra, and his own ensemble, Orchestra of Tomorrow. Sneed was featured as a vocal soloist on a new PBS documentary featuring Marsalis’ All Rise Symphony in 2025. He was recently signed to Apple Music Classical & Platoon Records (London). His newest recording project, Our Song Our Story, featuring Metropolitan Opera singers Jacqueline Echols McCarley and Justin Austin, along with the Griot String Quartet and Sneed on piano, was released in 2025 and his second project with Apple Music, Kaleidoscope, featuring the solo piano music of African American composers was released in Fall 2025.\n\n**VIDEO** https://youtu.be/UvG6ScN1lQs?si=mruHUcDHvaH1Tuxq\n\nBeer, wine, sake, food, snacks, refreshments are available\n\nIf you require ADA access, please let us know 24 hours in advance by emailing: thelocalsaugerties@gmail.com or calling 845-247-5078\n\n\\--- FAQ on tickets, seating, students, photography/video, parking, ADA and more can be found at TheLocalSaugerties.com",
-      "lineup": [
-        "Damien Sneed"
-      ],
-      "start": "20:00",
-      "support": "",
-      "title": "Gospel Holiday: Damien Sneed",
-      "url": "https://dice.fm/event/rykm55-gospel-holiday-damien-sneed-18th-dec-the-local-saugerties-tickets",
-      "venue": "the-local"
-    },
     {
       "day": "2026-12-20",
       "description": "Founded in 2009, Sirens of Brooklyn is an all-female choir of accomplished New York singers, songwriters, and musicians. Led by Joy Askew, Lauren Balthrop, and Elizabeth Ziman (Elizabeth & the Catapult), the ensemble is known for lush harmonies, inventive arrangements, and a wide-ranging repertoire, from Bulgarian mountain folk songs to beloved holiday classics and plenty in between. Most of all, the Sirens come together to celebrate the joy of harmony and community through song. At The Local, the choir will be joined by Amy Helm.\n\n**Proceeds from this event will be made to a local organization doing good work, announced soon!**",
@@ -1567,16 +1515,6 @@
   ],
   "tubbys": [
     {
-      "day": "2026-12-18",
-      "description": "Tubby’s 1st Annual Book, Zine and Record Label Fair (Curated by Spiral Editions) A free event from 3:30-8:00ish Followed by a Tiki Party from our friends Nathan and Alex of Dreamhouse Vendors for the fair: Vehicle Editions 1080PRESS Spiral Editions Better Read Than Dead Books Poetry State Forest MERF Books Roundabouts Now Pinsapo Press Invisible Hand Press Inner Flame Records My Daily Habit PS Hudson Game Over Books Sawyer Editions Dromedary Records Bad Time Records Ruination Records DIY Kingston Far West Press After Hours Press Khyron Bee Side Cassettes My Daily Habit Royal Potato Family Hopeful Rowemantics Studios SUDS zine Two Wheel Time Traveler Obsessed Press",
-      "lineup": [],
-      "start": "15:30",
-      "support": "",
-      "title": "SPIRAL EDITIONS ZINE FAIR! + DREAMHOUSE RELEASE",
-      "url": "https://www.tubbyskingston.com/calendar/spiral-editions-zine-fair-dreamhouse-release",
-      "venue": "tubbys"
-    },
-    {
       "day": "2026-12-19",
       "description": "THIS SHOW IS SOLD OUT DOORS 7 / MUSIC 8 Spencer Zahn , Zach Tenorio & Ray Belli interpret Vince Guaraldi's A Charlie Brown Christmas. Come vibe for the holiday",
       "lineup": [],
@@ -1618,7 +1556,7 @@
     },
     {
       "day": "2026-12-31",
-      "description": "TICKETS DOORS 7 Join us tonight as Velvet Underground tribute act LOADED (from Deep Thoughts // Owsley's Owls) play two sets of VU, including rarities and live-only cuts…. Plus a little solo Lou. Skronky jams, great vocals and harmonies, Andy Warhol projections… the whole 9 yards! Doors 7 Set 1 8:30 Set 2 11:00 SPECIAL GUEST DJ: STEVE SHELLEY Shots at midnight!",
+      "description": "This show is sold out DOORS 7 Join us tonight as Velvet Underground tribute act LOADED (from Deep Thoughts // Owsley's Owls) play two sets of VU, including rarities and live-only cuts…. Plus a little solo Lou. Skronky jams, great vocals and harmonies, Andy Warhol projections… the whole 9 yards! Doors 7 Set 1 8:30 Set 2 11:00 SPECIAL GUEST DJ: STEVE SHELLEY Shots at midnight!",
       "lineup": [],
       "start": "19:00",
       "support": "",
@@ -1869,36 +1807,6 @@
   ],
   "unicorn-bar": [
     {
-      "day": "2026-12-18",
-      "description": "We made something for you this holiday season… ✨ Announcing...the Unicorn Bar 2027 CALENDAR! 🦄💋 Featuring the entire Unicorn...",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Unicorn Bar's Calendar Release Party!",
-      "url": "https://www.viewcy.com/event/unicorn_bars_calenda",
-      "venue": "unicorn-bar"
-    },
-    {
-      "day": "2026-12-18",
-      "description": "Join singer, pianist, and Provincetown favorite Todd Alsup for an all-new monthly queer piano bar singalong event! TODD ALSUP’S...",
-      "lineup": [],
-      "start": "18:30",
-      "support": "",
-      "title": "TODD ALSUP’S Piano Bar",
-      "url": "https://www.viewcy.com/event/todd_alsups_piano_ba_4",
-      "venue": "unicorn-bar"
-    },
-    {
-      "day": "2026-12-18",
-      "description": "Step into NIGHTWAVE! Strangehouse Presents' monthly celebration of the best in '80s, 90s and more! New Wave, Post-Punk, Classic...",
-      "lineup": [],
-      "start": "21:00",
-      "support": "",
-      "title": "Strangehouse presents: NIGHTWAVE with DJ TRYST",
-      "url": "https://www.viewcy.com/event/strangehouse_presents_16",
-      "venue": "unicorn-bar"
-    },
-    {
       "day": "2026-12-19",
       "description": "⛓️🖤LEATHER FETISH NIGHT🖤⛓️ Lace this boots, buckle those harnesses, and shine those chaps. Join for the inaugural Leather Bar...",
       "lineup": [],
@@ -2056,6 +1964,16 @@
       "support": "",
       "title": "Queer Honky Tonk with the Hudson Valley Flyers!",
       "url": "https://www.viewcy.com/event/queer_honky_tonk_with_5",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-01-09",
+      "description": "Here are the upcoming dates for our T4T mixers at the Unicorn Bar! ❄️January 9th 🩷February 13th 🍁March 13th...",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "T4T Mixer",
+      "url": "https://www.viewcy.com/event/t4t_mixer_3",
       "venue": "unicorn-bar"
     },
     {

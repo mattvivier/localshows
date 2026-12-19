@@ -1277,6 +1277,12 @@
     "how": "not found",
     "status": "none"
   },
+  "skylark": {
+    "artist": null,
+    "checked": "2026-12-19",
+    "how": "4 same names; nothing tells them apart",
+    "status": "unsure"
+  },
   "skylark blues": {
     "artist": null,
     "checked": "2026-12-18",
