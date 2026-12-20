@@ -143,16 +143,6 @@
   ],
   "bearsville": [
     {
-      "day": "2026-12-19",
-      "description": "",
-      "lineup": [],
-      "start": "20:00",
-      "support": "with Pete Mancini",
-      "title": "Rhett Miller & The All-Stars: Christmas All-Stars",
-      "url": "https://bearsvilletheater.com/event/rhett-miller-the-all-stars-christmas-all-stars",
-      "venue": "bearsville"
-    },
-    {
       "day": "2026-12-29",
       "description": "",
       "lineup": [],
@@ -425,16 +415,6 @@
   ],
   "colony": [
     {
-      "day": "2026-12-19",
-      "description": "The Bean Tones are redefining vocal jazz for a new generation and they're coming to Colony! Don't miss these dynamic harmonies!",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "A Bean Tones Christmas w/ Peter Calo",
-      "url": "https://www.eventbrite.com/e/a-bean-tones-christmas-w-peter-calo-tickets-2001394096619",
-      "venue": "colony"
-    },
-    {
       "day": "2026-12-20",
       "description": "Gather round to celebrate the holiday season with a soulful tribute to the songs of John Prine!",
       "lineup": [],
@@ -542,6 +522,16 @@
       "support": "",
       "title": "Bruce Katz and Joel Harrison Present: A Night in New Orleans",
       "url": "https://www.eventbrite.com/e/bruce-katz-and-joel-harrison-present-a-night-in-new-orleans-tickets-2004528195794",
+      "venue": "colony"
+    },
+    {
+      "day": "2027-01-03",
+      "description": "Catch an exclusive screening of The Marc Black I Know followed by a chill Q&A with the director Bahman Soltani.",
+      "lineup": [],
+      "start": "14:30",
+      "support": "",
+      "title": "Film Screening: The Marc Black I Know w/ Q&A with Director Bahman Soltani",
+      "url": "https://www.eventbrite.com/e/film-screening-the-marc-black-i-know-w-qa-with-director-bahman-soltani-tickets-2007375372777",
       "venue": "colony"
     },
     {
@@ -745,6 +735,16 @@
       "venue": "colony"
     },
     {
+      "day": "2027-02-11",
+      "description": "Get ready for a night of killer vibes with Andrea Maddox, The Hey Y'alls, Sad Cowboy, and Richard Gans all jamming together.",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Valentonk ❤ w/ Andrea Maddox and The Hey Y'alls, Sad Cowboy & Richard Gans",
+      "url": "https://www.eventbrite.com/e/valentonk-w-andrea-maddox-and-the-hey-yalls-sad-cowboy-richard-gans-tickets-2007376966544",
+      "venue": "colony"
+    },
+    {
       "day": "2027-02-12",
       "description": "Upstate Reggae's Bob Marley Love Jamaica Benefit is back ft. Talking Dreads w/ special guests Larry Packer + Simi Stone!",
       "lineup": [],
@@ -806,16 +806,6 @@
     }
   ],
   "keegan-ales": [
-    {
-      "day": "2026-12-19",
-      "description": "Free Show",
-      "lineup": [],
-      "start": "20:00",
-      "support": "",
-      "title": "Vinyl Biscuit",
-      "url": "https://www.keeganales.com/event/vinyl-biscuit/",
-      "venue": "keegan-ales"
-    },
     {
       "day": "2026-12-20",
       "description": "Free Fun Run",
@@ -879,16 +869,6 @@
   ],
   "pearl-moon": [
     {
-      "day": "2026-12-19",
-      "description": "Local talent Charlie Thurman's blues dinner show",
-      "lineup": [],
-      "start": "19:30",
-      "support": "",
-      "title": "Charlie Thurman's Tinker Street Blues",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
-    {
       "day": "2026-12-20",
       "description": "Give your Sunday a beautiful soundtrack with Tree of Life Quartet, featuring Sasha Grin, bringing a live music brunch of inspired musicianship and captivating melodies to Pearl Moon. Enjoy a leisurely meal, delicious food, and refreshing drinks while taking in an engaging live performance in the relaxed, welcoming atmosphere of Woodstock's favorite musical gathering place!",
       "lineup": [],
@@ -924,7 +904,7 @@
       "lineup": [],
       "start": "19:30",
       "support": "",
-      "title": "Skylark",
+      "title": "Skylark | Funk ● Rock ● Disco",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     },
@@ -944,7 +924,7 @@
       "lineup": [],
       "start": "19:00",
       "support": "",
-      "title": "Bearwolf",
+      "title": "Bearwolf | Buddha-Bar ● Trip Hop ● Rock",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     },
@@ -954,7 +934,7 @@
       "lineup": [],
       "start": "18:00",
       "support": "",
-      "title": "Lefty",
+      "title": "Lefty featuring Neil Alexander | Funk ● Fusion ● Prog rock",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     },
@@ -962,19 +942,19 @@
       "day": "2026-12-29",
       "description": "",
       "lineup": [],
-      "start": "19:30",
+      "start": "18:00",
       "support": "",
-      "title": "Yukon Cornelius' Holiday Spectacular!",
+      "title": "Jaybird | Rock ● Soul ● Disco",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     },
     {
       "day": "2026-12-30",
-      "description": "",
+      "description": "Local talent Charlie Thurman's blues dinner show.",
       "lineup": [],
-      "start": "19:30",
+      "start": "18:00",
       "support": "",
-      "title": "Yukon Cornelius' Holiday Spectacular!",
+      "title": "Charlie Thurman's Tinker Street Blues | Blues ● Rock ● Soul",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     },
@@ -1058,26 +1038,6 @@
       "support": "",
       "title": "Closing at 3pm for Staff Holiday Party",
       "url": "https://www.roughdraftny.com/events/2026/12/15/closing-at-3pm-for-staff-holiday-party",
-      "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-19",
-      "description": "",
-      "lineup": [],
-      "start": "13:00",
-      "support": "",
-      "title": "The Root Cellar Cider and Wine Pop-Up",
-      "url": "https://www.roughdraftny.com/events/2026/12/19/the-root-cellar-cider-and-wine-pop-up",
-      "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-19",
-      "description": "",
-      "lineup": [],
-      "start": "10:00",
-      "support": "",
-      "title": "Matthew Pleva Artist Pop-Up",
-      "url": "https://www.roughdraftny.com/events/2026/12/19/matthew-pleva-artist-pop-up",
       "venue": "rough-draft"
     }
   ],
@@ -1210,8 +1170,8 @@
       "lineup": [],
       "start": "19:30",
       "support": "",
-      "title": "Amy Helm & The Local Present: The Sirens of Brooklyn",
-      "url": "https://dice.fm/event/nylp53-amy-helm-the-local-present-the-sirens-of-brooklyn-20th-dec-the-local-saugerties-tickets",
+      "title": "POSTPONED Amy Helm & The Local Present: The Sirens of Brooklyn",
+      "url": "https://dice.fm/event/nylp53-postponed-amy-helm-the-local-present-the-sirens-of-brooklyn-20th-dec-the-local-saugerties-tickets",
       "venue": "the-local"
     },
     {
@@ -1515,16 +1475,6 @@
   ],
   "tubbys": [
     {
-      "day": "2026-12-19",
-      "description": "THIS SHOW IS SOLD OUT DOORS 7 / MUSIC 8 Spencer Zahn , Zach Tenorio & Ray Belli interpret Vince Guaraldi's A Charlie Brown Christmas. Come vibe for the holiday",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "Spencer Zahn presents Vince Guaraldi's A Charlie Brown Christmas",
-      "url": "https://www.tubbyskingston.com/calendar/spencer-zahn-presents-vince-guaraldis-a-charlie-brown-christmas",
-      "venue": "tubbys"
-    },
-    {
       "day": "2026-12-20",
       "description": "HOLIDAY BREAK",
       "lineup": [],
@@ -1807,26 +1757,6 @@
   ],
   "unicorn-bar": [
     {
-      "day": "2026-12-19",
-      "description": "⛓️🖤LEATHER FETISH NIGHT🖤⛓️ Lace this boots, buckle those harnesses, and shine those chaps. Join for the inaugural Leather Bar...",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Leather Fetish Night",
-      "url": "https://www.viewcy.com/event/leather_fetish_night",
-      "venue": "unicorn-bar"
-    },
-    {
-      "day": "2026-12-19",
-      "description": "DIRTY DISCO is hitting @unicornkingston! 🦄 Bring Your Sexy Looks! Underwear, Gear! Dress to Sweat! • Saturday, December 19...",
-      "lineup": [],
-      "start": "21:00",
-      "support": "",
-      "title": "Unicorn Bar presents: DJ Patrick Kyle's DIRTY DISCO",
-      "url": "https://www.viewcy.com/event/unicorn_bar_presents_37",
-      "venue": "unicorn-bar"
-    },
-    {
       "day": "2026-12-23",
       "description": "Inspired by the original Pansy Club Thursday night gatherings at the Beverly founded by @carasue74 (iykyk), we're bringing back...",
       "lineup": [],
@@ -1897,6 +1827,16 @@
       "venue": "unicorn-bar"
     },
     {
+      "day": "2027-01-02",
+      "description": "Join us on Saturday, January 2nd , for QUEERAOKE with Major Mayhem! 🤩 Start 2027 loud and proud on...",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Queeraoke with Major Mayhem",
+      "url": "https://www.viewcy.com/event/queeraoke_with_major_28",
+      "venue": "unicorn-bar"
+    },
+    {
       "day": "2027-01-06",
       "description": "On Wednesday, January 6th , join us for first Queer Trivia of 2027 with Diana Dysentery! Come with your...",
       "lineup": [],
@@ -1934,16 +1874,6 @@
       "support": "",
       "title": "Writing Group with Teresa",
       "url": "https://www.viewcy.com/event/writing_group_with_te_12",
-      "venue": "unicorn-bar"
-    },
-    {
-      "day": "2027-01-08",
-      "description": "Join us on Friday, January 8th , for QUEERAOKE with Major Mayhem! 🤩 Start 2027 loud and proud on...",
-      "lineup": [],
-      "start": "20:00",
-      "support": "",
-      "title": "Queeraoke with Major Mayhem",
-      "url": "https://www.viewcy.com/event/queeraoke_with_major_28",
       "venue": "unicorn-bar"
     },
     {
@@ -1998,16 +1928,6 @@
     }
   ],
   "upac": [
-    {
-      "day": "2026-12-19",
-      "description": "",
-      "lineup": [],
-      "start": "19:00",
-      "support": "Daydreamer Productions Inc. Presents",
-      "title": "Jessica Lynn’s – A Very Merry Classic Christmas",
-      "url": "https://www.bardavon.org/shows/jessica-lynns-a-very-merry-classic-christmas/",
-      "venue": "upac"
-    },
     {
       "day": "2026-12-20",
       "description": "",
