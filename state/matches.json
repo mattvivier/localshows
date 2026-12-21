@@ -271,7 +271,7 @@
   },
   "classics": {
     "artist": null,
-    "checked": "2026-12-06",
+    "checked": "2026-12-21",
     "how": "2 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -1102,6 +1102,12 @@
     "checked": "2026-12-13",
     "how": "3 same names; nothing tells them apart",
     "status": "unsure"
+  },
+  "peter einhorn trio jazz": {
+    "artist": null,
+    "checked": "2026-12-21",
+    "how": "not found",
+    "status": "none"
   },
   "pink floyd project": {
     "artist": "0hdBO1QbB63ixZNRBFD0K9",

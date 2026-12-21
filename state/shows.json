@@ -415,16 +415,6 @@
   ],
   "colony": [
     {
-      "day": "2026-12-20",
-      "description": "Gather round to celebrate the holiday season with a soulful tribute to the songs of John Prine!",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "A John Prine Christmas!",
-      "url": "https://www.eventbrite.com/e/a-john-prine-christmas-tickets-2003237255557",
-      "venue": "colony"
-    },
-    {
       "day": "2026-12-21",
       "description": "Every Monday from 8 - 11pm!",
       "lineup": [],
@@ -807,16 +797,6 @@
   ],
   "keegan-ales": [
     {
-      "day": "2026-12-20",
-      "description": "Free Fun Run",
-      "lineup": [],
-      "start": "11:00",
-      "support": "",
-      "title": "Sunday 5K with Keegan Army",
-      "url": "https://www.keeganales.com/event/keegan-army-running-club-2/",
-      "venue": "keegan-ales"
-    },
-    {
       "day": "2026-12-22",
       "description": "Free Admission",
       "lineup": [],
@@ -868,16 +848,6 @@
     }
   ],
   "pearl-moon": [
-    {
-      "day": "2026-12-20",
-      "description": "Give your Sunday a beautiful soundtrack with Tree of Life Quartet, featuring Sasha Grin, bringing a live music brunch of inspired musicianship and captivating melodies to Pearl Moon. Enjoy a leisurely meal, delicious food, and refreshing drinks while taking in an engaging live performance in the relaxed, welcoming atmosphere of Woodstock's favorite musical gathering place!",
-      "lineup": [],
-      "start": "11:00",
-      "support": "",
-      "title": "Sunday Brunch with Tree of Life Quartet featuring Sasha Grin!",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
     {
       "day": "2026-12-23",
       "description": "Wednesday evening live piano sessions series, with singer & pianist Brendan Bartow opening for soulful singer & songwriter Lindsey Webster.",
@@ -977,6 +947,26 @@
       "title": "NEW YEAR EVE with DJ TRYST!",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
+    },
+    {
+      "day": "2027-01-02",
+      "description": "Funk ● Soul ● Rock",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "The Classics Dinner Show",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2027-01-03",
+      "description": "",
+      "lineup": [],
+      "start": "11:00",
+      "support": "",
+      "title": "Peter Einhorn Trio Jazz Brunch",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
     }
   ],
   "rough-draft": [
@@ -1043,26 +1033,6 @@
   ],
   "tempo": [
     {
-      "day": "2026-12-20",
-      "description": "",
-      "lineup": [],
-      "start": null,
-      "support": "",
-      "title": "FREE Holiday Concert with Kingston High School Jazz Ensemble",
-      "url": "https://tempokingston.org/events/khs_jazz_ensemble/",
-      "venue": "tempo"
-    },
-    {
-      "day": "2026-12-20",
-      "description": "",
-      "lineup": [],
-      "start": "16:00",
-      "support": "",
-      "title": "Threshold by Candlelight",
-      "url": "https://tempokingston.org/events/tbcsolstice/",
-      "venue": "tempo"
-    },
-    {
       "day": "2027-01-01",
       "description": "",
       "lineup": [],
@@ -1070,16 +1040,6 @@
       "support": "",
       "title": "Medicine Disco",
       "url": "https://tempokingston.org/events/medicine_disco/",
-      "venue": "tempo"
-    },
-    {
-      "day": "2027-01-07",
-      "description": "",
-      "lineup": [],
-      "start": "19:30",
-      "support": "",
-      "title": "Balkan Dance Night with Live Music & Instruction",
-      "url": "https://tempokingston.org/events/balkan_dance_night/",
       "venue": "tempo"
     },
     {
@@ -1133,16 +1093,6 @@
       "venue": "tempo"
     },
     {
-      "day": "2027-02-03",
-      "description": "",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "TEMPO Uncharted Featuring Chimera",
-      "url": "https://tempokingston.org/events/tempo_uncharted_chimera/",
-      "venue": "tempo"
-    },
-    {
       "day": "2027-02-18",
       "description": "",
       "lineup": [],
@@ -1150,6 +1100,16 @@
       "support": "",
       "title": "Swing Dance with Grand Boubousse",
       "url": "https://tempokingston.org/events/grand_boubousse/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2027-03-03",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "TEMPO Uncharted Featuring Chimera",
+      "url": "https://tempokingston.org/events/tempo_uncharted_chimera/",
       "venue": "tempo"
     },
     {
@@ -1164,16 +1124,6 @@
     }
   ],
   "the-local": [
-    {
-      "day": "2026-12-20",
-      "description": "Founded in 2009, Sirens of Brooklyn is an all-female choir of accomplished New York singers, songwriters, and musicians. Led by Joy Askew, Lauren Balthrop, and Elizabeth Ziman (Elizabeth & the Catapult), the ensemble is known for lush harmonies, inventive arrangements, and a wide-ranging repertoire, from Bulgarian mountain folk songs to beloved holiday classics and plenty in between. Most of all, the Sirens come together to celebrate the joy of harmony and community through song. At The Local, the choir will be joined by Amy Helm.\n\n**Proceeds from this event will be made to a local organization doing good work, announced soon!**",
-      "lineup": [],
-      "start": "19:30",
-      "support": "",
-      "title": "POSTPONED Amy Helm & The Local Present: The Sirens of Brooklyn",
-      "url": "https://dice.fm/event/nylp53-postponed-amy-helm-the-local-present-the-sirens-of-brooklyn-20th-dec-the-local-saugerties-tickets",
-      "venue": "the-local"
-    },
     {
       "day": "2027-01-13",
       "description": "A free series at The Local curated by Mike Amari/Chosen Family in partnership with Wave Farm’s WGXC featuring Hudson Valley artists performing original music.\n\n**About Champagne Poneys:**\n\nThe Champagne Poneys are a captivating vocal trio featuring Holland Belle (Catskill, NY), Allison Godleski (Ghent, NY), and Helen Rose (Potter Hollow, NY). Their sound evokes the classic country trios of the 20th century, with rich, nuanced three-part harmonies and dynamic vocal ranges that highlight the distinct texture of each singer’s voice. Each member of the Poneys is a songwriter in her own right, bringing a delightful diversity to their original songs. They draw deep from the wells of country & western, folk, and honky-tonk traditions, with lyrics exploring themes of nature, love and classic storytelling.\n\nWATCH https://www.youtube.com/watch?v=yJ9AqFOJ-i8\n\n**About Local Waves:**\n\n\"*We need to think small. We need to think local. When all the music ever created is a swipe away on your phone, it's easy to miss the incredible original artists who are making and releasing music right here in the Hudson Valley. This series will serve as an expansion of the Local Waves radio show I co-created with WGXC (which plays all new, local music every Friday 8pm) to further highlight these acts with a free, monthly concert in a fantastic venue at The Local. I hope that folks will use this series as a way of discovering new artists, and getting to know their neighbors in the process.*\" - Mike Amari\n\n**This series is free, but you can support with a donation at the door. Bar and food available.**\n\nRSVP optional",
@@ -1474,16 +1424,6 @@
     }
   ],
   "tubbys": [
-    {
-      "day": "2026-12-20",
-      "description": "HOLIDAY BREAK",
-      "lineup": [],
-      "start": "03:00",
-      "support": "",
-      "title": "CLOSED",
-      "url": "https://www.tubbyskingston.com/calendar/f493h3erwkzpghts2khxjgxkpxlcdt",
-      "venue": "tubbys"
-    },
     {
       "day": "2026-12-29",
       "description": "TICKETS Back Room DJs B2B: Photay and Sam O.B.",
@@ -1928,36 +1868,6 @@
     }
   ],
   "upac": [
-    {
-      "day": "2026-12-20",
-      "description": "",
-      "lineup": [],
-      "start": "12:30",
-      "support": "¡CELEBRACIÓN NAVIDEÑA GRATIS PARA TODO LA FAMILIA!",
-      "title": "FREE FAMILY HOLIDAY CELEBRATION",
-      "url": "https://www.bardavon.org/shows/free-family-holiday-celebration/",
-      "venue": "upac"
-    },
-    {
-      "day": "2026-12-20",
-      "description": "",
-      "lineup": [],
-      "start": "13:00",
-      "support": "Bardavon Presents en colaboración con Radio Kingston en Español.",
-      "title": "PELÍCULA GRATUITA: The Polar Express (2004) en Español",
-      "url": "https://www.bardavon.org/shows/pelicula-gratuita-the-polar-express-2004-en-espanol/",
-      "venue": "upac"
-    },
-    {
-      "day": "2026-12-20",
-      "description": "",
-      "lineup": [],
-      "start": "16:00",
-      "support": "Bardavon Presents in collaboration with Radio Kingston en Español",
-      "title": "FREE FILM: The Polar Express (2004) in English",
-      "url": "https://www.bardavon.org/shows/free-film-the-polar-express-2004-in-english/",
-      "venue": "upac"
-    },
     {
       "day": "2027-01-20",
       "description": "",
