@@ -415,16 +415,6 @@
   ],
   "colony": [
     {
-      "day": "2026-12-21",
-      "description": "Every Monday from 8 - 11pm!",
-      "lineup": [],
-      "start": "20:00",
-      "support": "",
-      "title": "THE WORLD FAMOUS COLONY OPEN MIC!",
-      "url": "https://www.eventbrite.com/e/the-world-famous-colony-open-mic-tickets-2005432908815",
-      "venue": "colony"
-    },
-    {
       "day": "2026-12-23",
       "description": "Holiday Benefit Concert",
       "lineup": [],
@@ -793,6 +783,16 @@
       "title": "The Arcadian Wild - Make It Out Alive Tour",
       "url": "https://www.eventbrite.com/e/the-arcadian-wild-make-it-out-alive-tour-tickets-2003011061003",
       "venue": "colony"
+    },
+    {
+      "day": "2027-03-14",
+      "description": "Get immersed in the bluegrass tradition with The Travelin' McCourys at Colony, Sunday, March 14th!",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "The Travelin' McCourys",
+      "url": "https://www.eventbrite.com/e/the-travelin-mccourys-tickets-2007378872244",
+      "venue": "colony"
     }
   ],
   "keegan-ales": [
@@ -967,6 +967,26 @@
       "title": "Peter Einhorn Trio Jazz Brunch",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
+    },
+    {
+      "day": "2027-01-06",
+      "description": "Dream ● Rock ● Art-Pop",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Wednesday Piano Sessions: Featuring Sarah Power",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2027-01-19",
+      "description": "",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "The Real Housewives of New Jersey Season Primiere Viewing Party",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
     }
   ],
   "rough-draft": [
@@ -1019,16 +1039,6 @@
       "title": "Christmas Eve: Closing at 6pm",
       "url": "https://www.roughdraftny.com/events/2026/12/24/christmas-eve-closing-at-6pm",
       "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-21",
-      "description": "",
-      "lineup": [],
-      "start": "15:00",
-      "support": "",
-      "title": "Closing at 3pm for Staff Holiday Party",
-      "url": "https://www.roughdraftny.com/events/2026/12/15/closing-at-3pm-for-staff-holiday-party",
-      "venue": "rough-draft"
     }
   ],
   "tempo": [
@@ -1040,16 +1050,6 @@
       "support": "",
       "title": "Medicine Disco",
       "url": "https://tempokingston.org/events/medicine_disco/",
-      "venue": "tempo"
-    },
-    {
-      "day": "2027-01-10",
-      "description": "",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "The Hot Club Sessions",
-      "url": "https://tempokingston.org/events/the_hot_club_sessions/",
       "venue": "tempo"
     },
     {
@@ -1436,7 +1436,7 @@
     },
     {
       "day": "2026-12-30",
-      "description": "",
+      "description": "BEL AND STEPHEN'S BIRTHDAY BONGLE DJs from open to close! Leo 4-5 Morgan 5-6 Chris 6-7 Cory 7-8 David 8-9 Gonzalo 9-10:30 Jo 10:30-end",
       "lineup": [],
       "start": "16:00",
       "support": "",
@@ -1770,7 +1770,7 @@
       "day": "2027-01-02",
       "description": "Join us on Saturday, January 2nd , for QUEERAOKE with Major Mayhem! 🤩 Start 2027 loud and proud on...",
       "lineup": [],
-      "start": "20:00",
+      "start": "21:00",
       "support": "",
       "title": "Queeraoke with Major Mayhem",
       "url": "https://www.viewcy.com/event/queeraoke_with_major_28",
@@ -1814,6 +1814,16 @@
       "support": "",
       "title": "Writing Group with Teresa",
       "url": "https://www.viewcy.com/event/writing_group_with_te_12",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-01-08",
+      "description": "Do you think you're better off alone? Are you blue (da ba dee)? This Is Your Night! Come don...",
+      "lineup": [],
+      "start": "21:00",
+      "support": "",
+      "title": "FEELS SO GOOD: A 90s Rave Party",
+      "url": "https://www.viewcy.com/event/feels_so_good_a_90s",
       "venue": "unicorn-bar"
     },
     {
