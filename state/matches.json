@@ -193,7 +193,7 @@
   },
   "brian mitchell and friends": {
     "artist": null,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "how": "3 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -259,7 +259,7 @@
   },
   "chimera": {
     "artist": null,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "how": "4 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -349,7 +349,7 @@
   },
   "debashish bhattacharya": {
     "artist": "1gluErp8xTWWbjs6kh3Qjb",
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "how": "name",
     "status": "matched"
   },
@@ -435,6 +435,12 @@
     "artist": null,
     "checked": "2026-12-22",
     "how": "3 same names; nothing tells them apart",
+    "status": "unsure"
+  },
+  "east": {
+    "artist": null,
+    "checked": "2026-12-23",
+    "how": "one-word name; nothing confirms it",
     "status": "unsure"
   },
   "easy sweetheart": {
@@ -937,7 +943,7 @@
   },
   "michael longfellow": {
     "artist": "12E6rekhNA14tTdsGrKUqz",
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "how": "name",
     "status": "matched"
   },
@@ -995,6 +1001,12 @@
     "how": "name",
     "status": "matched"
   },
+  "music gear swap": {
+    "artist": null,
+    "checked": "2026-12-23",
+    "how": "not found",
+    "status": "none"
+  },
   "nancy and the re petes": {
     "artist": null,
     "checked": "2026-12-06",
@@ -1009,7 +1021,7 @@
   },
   "nerd nite hudson valley": {
     "artist": null,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "how": "not found",
     "status": "none"
   },
@@ -1067,6 +1079,12 @@
     "how": "2 same names; nothing tells them apart",
     "status": "unsure"
   },
+  "open turntables": {
+    "artist": null,
+    "checked": "2026-12-23",
+    "how": "not found",
+    "status": "none"
+  },
   "orua": {
     "artist": null,
     "checked": "2026-12-20",
@@ -1093,7 +1111,7 @@
   },
   "pete correale": {
     "artist": "628UvykTiQjEURGdpGaLJH",
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "how": "name",
     "status": "matched"
   },
@@ -1135,7 +1153,7 @@
   },
   "pro wrestling": {
     "artist": null,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "how": "only look-alikes",
     "status": "unsure"
   },
@@ -1375,7 +1393,7 @@
   },
   "spafford": {
     "artist": "7fA0IDinGo27lmOeGy6oGV",
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "how": "the venue's write-up names their people or records",
     "status": "matched"
   },
@@ -1574,6 +1592,12 @@
   "welcome to night vale": {
     "artist": null,
     "checked": "2026-12-06",
+    "how": "not found",
+    "status": "none"
+  },
+  "west slide guitar summit": {
+    "artist": null,
+    "checked": "2026-12-23",
     "how": "not found",
     "status": "none"
   },
