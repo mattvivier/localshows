@@ -415,16 +415,6 @@
   ],
   "colony": [
     {
-      "day": "2026-12-23",
-      "description": "Holiday Benefit Concert",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "The Kids' Table Holiday Potluck",
-      "url": "https://www.eventbrite.com/e/the-kids-table-holiday-potluck-tickets-2005981856733",
-      "venue": "colony"
-    },
-    {
       "day": "2026-12-24",
       "description": "A Woodstock Holiday Gathering!",
       "lineup": [],
@@ -817,6 +807,16 @@
       "venue": "keegan-ales"
     },
     {
+      "day": "2026-12-26",
+      "description": "Free Show",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Murali Coryell Band",
+      "url": "https://www.keeganales.com/event/murali-coryell-band/",
+      "venue": "keegan-ales"
+    },
+    {
       "day": "2026-12-27",
       "description": "Free Fun Run",
       "lineup": [],
@@ -895,29 +895,9 @@
       "title": "Open Mic Comedy",
       "url": "https://www.keeganales.com/event/open-mic-comedy-night/",
       "venue": "keegan-ales"
-    },
-    {
-      "day": "2027-01-17",
-      "description": "Free Fun Run",
-      "lineup": [],
-      "start": "11:00",
-      "support": "",
-      "title": "Sunday 5K with Keegan Army",
-      "url": "https://www.keeganales.com/event/keegan-army-running-club-8/",
-      "venue": "keegan-ales"
     }
   ],
   "pearl-moon": [
-    {
-      "day": "2026-12-23",
-      "description": "Wednesday evening live piano sessions series, with singer & pianist Brendan Bartow opening for soulful singer & songwriter Lindsey Webster.",
-      "lineup": [],
-      "start": "16:00",
-      "support": "",
-      "title": "Wednesday Piano Sessions: Featuring Brendan Bartow & Lindsey Webster",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
     {
       "day": "2026-12-24",
       "description": "Join us for a festive afternoon tea performance with pianist Scott Brown.",
@@ -1039,12 +1019,52 @@
       "venue": "pearl-moon"
     },
     {
+      "day": "2027-01-07",
+      "description": "",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Thursday Jazz Sessions Featuring: the Scott Brown Trio",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2027-01-09",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Murali Coryell Quartet",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
       "day": "2027-01-19",
       "description": "",
       "lineup": [],
       "start": "18:00",
       "support": "",
       "title": "The Real Housewives of New Jersey Season Primiere Viewing Party",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2027-02-09",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Fat Tuesday Featuring the Brian Mitchell Band",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2027-02-14",
+      "description": "",
+      "lineup": [],
+      "start": "17:00",
+      "support": "",
+      "title": "Kate Skwire & Joe Vilette Valentine’s Day Dinner Show",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     }
@@ -1510,7 +1530,7 @@
       "lineup": [],
       "start": "16:00",
       "support": "",
-      "title": "BEL & STEPHEN BIRTHDAY DJ EXTRAVAGANZA (FREE)",
+      "title": "BEL & STEPHEN BIRTHDAY BONGLE DJ EXTRAVAGANZA (FREE)",
       "url": "https://www.tubbyskingston.com/calendar/bel-amp-stephen-birthday-dj-extravaganza-free",
       "venue": "tubbys"
     },
@@ -1546,7 +1566,7 @@
     },
     {
       "day": "2027-01-07",
-      "description": "TICKETS DOORS 7 / MUSIC 8 M0NOGAMY is a project comprised of NY-based songwriter Storey Littleton, and Dublin-based songwriter Livia Reiner featuring Matthew Danger Lippman on guitar. In 2023, after years of playing together with their solo projects, Livia and Storey began co-writing songs and founded M0NOGAMY. Their songs are simple, meandering, layered, and eerie- observing the world with a skeptical eye and a beating heart. Elsa is from Atlanta. She began writing and recording during the Covid-19 Pandemic, while she was hunkered down in her dorm room at Bard College. Her major influences include Vic Chesnutt, The Lemon Twigs, the Velvet Underground, and her parents -- delinquent members of the Athens, GA alternative music scene -- She really, really loves The Beatles, too. Of course. Here Jenny: a young local band who just won Assembly’s battle of the bands, first EP “She’s a Lab” came out this summer",
+      "description": "TICKETS DOORS 7 / MUSIC 8 M0NOGAMY is a project comprised of NY-based songwriter Storey Littleton, and Dublin-based songwriter Livia Reiner featuring Matthew Danger Lippman on guitar. In 2023, after years of playing together with their solo projects, Livia and Storey began co-writing songs and founded M0NOGAMY. Their songs are simple, meandering, layered, and eerie- observing the world with a skeptical eye and a beating heart. Elsa is from Atlanta. She began writing and recording during the Covid-19 Pandemic, while she was hunkered down in her dorm room at Bard College. Her major influences include Vic Chesnutt, The Lemon Twigs, the Velvet Underground, and her parents -- delinquent members of the Athens, GA alternative music scene -- She really, really loves The Beatles, too. Of course. Here, Sasha Sam Milo Ronan",
       "lineup": [],
       "start": "19:00",
       "support": "",
@@ -1642,6 +1662,16 @@
       "support": "",
       "title": "SALSA NIGHT: CHEO Y LOS CONSENTIDOS DE LA CASA",
       "url": "https://www.tubbyskingston.com/calendar/salsa-night-cheo-y-los-consentidos-de-la-casa",
+      "venue": "tubbys"
+    },
+    {
+      "day": "2027-01-28",
+      "description": "'The Hefker Girl will be joined by DJ Female, and a special guest visiting from the UK for a vinyl-focused evening tracing the musical dialogue between both sides of the Atlantic. Beginning with the roots-inspired dub that helped lay the foundations for British electronic music, the evening will move through seminal house records and the sounds that emerged from their transatlantic exchange. DJ Female + The Hefker Girl will traverse their respective musical histories, approaching the decks as a call and response between the UK and US, exploring the shared roots, divergences, and ongoing conversations that connect dance music cultures across the pond.'",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "BACKROOM DJ NIGHT: THE HEFKER GIRL + DJ FEMALE (UK) FREE",
+      "url": "https://www.tubbyskingston.com/calendar/backroom-dj-night-the-hefker-girl-dj-female-uk-free",
       "venue": "tubbys"
     },
     {
@@ -1797,16 +1827,6 @@
   ],
   "unicorn-bar": [
     {
-      "day": "2026-12-23",
-      "description": "Inspired by the original Pansy Club Thursday night gatherings at the Beverly founded by @carasue74 (iykyk), we're bringing back...",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Cheers, Queers: A Weekly Queer Community Hang!",
-      "url": "https://www.viewcy.com/event/cheers_queers_a_wee_2",
-      "venue": "unicorn-bar"
-    },
-    {
       "day": "2026-12-26",
       "description": "Calling all bears (wolves, otters, and twinks too!) to gather up and join us for our third BEAR NIGHT...",
       "lineup": [],
@@ -1860,7 +1880,7 @@
       "day": "2027-01-02",
       "description": "Join us on Saturday, January 2nd, for our 2nd Annual STRIP SPELLING BEE! We think this could get very...",
       "lineup": [],
-      "start": "19:00",
+      "start": "17:30",
       "support": "",
       "title": "2nd Annual Strip Spelling Bee: New Year, New Bee!",
       "url": "https://www.viewcy.com/event/2nd_annual_strip_spel",
@@ -1870,7 +1890,7 @@
       "day": "2027-01-02",
       "description": "Join us on Saturday, January 2nd , for QUEERAOKE with Major Mayhem! 🤩 Start 2027 loud and proud on...",
       "lineup": [],
-      "start": "21:00",
+      "start": "20:00",
       "support": "",
       "title": "Queeraoke with Major Mayhem",
       "url": "https://www.viewcy.com/event/queeraoke_with_major_28",
