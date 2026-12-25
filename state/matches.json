@@ -115,7 +115,7 @@
   },
   "bearwolf": {
     "artist": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "how": "4 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -166,6 +166,12 @@
     "checked": "2026-12-20",
     "how": "the venue's write-up names their people or records",
     "status": "matched"
+  },
+  "brad cole and bossa blue": {
+    "artist": null,
+    "checked": "2026-12-25",
+    "how": "4 same names; nothing tells them apart",
+    "status": "unsure"
   },
   "brandi and the alexanders and professor louie and the crowmatix": {
     "artist": null,
@@ -715,7 +721,7 @@
   },
   "junco partners mardi gras show": {
     "artist": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "how": "not found",
     "status": "none"
   },
@@ -817,7 +823,7 @@
   },
   "lefty": {
     "artist": null,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "how": "one-word name; nothing confirms it",
     "status": "unsure"
   },
@@ -1211,9 +1217,15 @@
     "how": "not found",
     "status": "none"
   },
+  "quince marcum": {
+    "artist": null,
+    "checked": "2026-12-25",
+    "how": "not found",
+    "status": "none"
+  },
   "quinn sullivan": {
     "artist": "3RBOewcm7cYn3IhFBxkQ2J",
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "how": "the venue's write-up names their people or records",
     "status": "matched"
   },
@@ -1563,6 +1575,12 @@
     "artist": null,
     "checked": "2026-12-13",
     "how": "2 same names; nothing tells them apart",
+    "status": "unsure"
+  },
+  "tree of life jazz": {
+    "artist": null,
+    "checked": "2026-12-25",
+    "how": "only look-alikes",
     "status": "unsure"
   },
   "tree of life quartet": {

@@ -415,16 +415,6 @@
   ],
   "colony": [
     {
-      "day": "2026-12-24",
-      "description": "A Woodstock Holiday Gathering!",
-      "lineup": [],
-      "start": "17:00",
-      "support": "",
-      "title": "A Colony Christmas Eve",
-      "url": "https://www.eventbrite.com/e/a-colony-christmas-eve-tickets-2005158334556",
-      "venue": "colony"
-    },
-    {
       "day": "2026-12-26",
       "description": "Celebrate Rick Danko's birthday with a killer live performance from Prof. Louie & The Crowmatix Sat. Dec. 26th w/ The Woodstock Horns!",
       "lineup": [],
@@ -787,16 +777,6 @@
   ],
   "keegan-ales": [
     {
-      "day": "2026-12-24",
-      "description": "",
-      "lineup": [],
-      "start": "12:00",
-      "support": "",
-      "title": "Merry Christmas Eve! Open 12pm – 5pm",
-      "url": "https://www.keeganales.com/event/christmas-eve-saturday/",
-      "venue": "keegan-ales"
-    },
-    {
       "day": "2026-12-25",
       "description": "Closed all day",
       "lineup": [],
@@ -898,16 +878,6 @@
     }
   ],
   "pearl-moon": [
-    {
-      "day": "2026-12-24",
-      "description": "Join us for a festive afternoon tea performance with pianist Scott Brown.",
-      "lineup": [],
-      "start": "14:00",
-      "support": "",
-      "title": "Afternoon Tea with Scott Brown on piano",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
     {
       "day": "2026-12-26",
       "description": "",
@@ -1029,12 +999,32 @@
       "venue": "pearl-moon"
     },
     {
+      "day": "2027-01-08",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Brad Cole & Bossa Blue",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
       "day": "2027-01-09",
       "description": "",
       "lineup": [],
       "start": "19:30",
       "support": "",
       "title": "Murali Coryell Quartet",
+      "url": "https://pearlmoonwoodstock.com/events",
+      "venue": "pearl-moon"
+    },
+    {
+      "day": "2027-01-10",
+      "description": "",
+      "lineup": [],
+      "start": "11:00",
+      "support": "",
+      "title": "Tree of Life Jazz Brunch",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     },
@@ -1108,16 +1098,6 @@
       "support": "",
       "title": "Christmas Day: CLOSED",
       "url": "https://www.roughdraftny.com/events/2026/12/24/christmas-day-closed",
-      "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-24",
-      "description": "",
-      "lineup": [],
-      "start": "08:00",
-      "support": "",
-      "title": "Christmas Eve: Closing at 6pm",
-      "url": "https://www.roughdraftny.com/events/2026/12/24/christmas-eve-closing-at-6pm",
       "venue": "rough-draft"
     }
   ],
@@ -1620,7 +1600,7 @@
       "lineup": [],
       "start": "19:00",
       "support": "",
-      "title": "CUMBIA NIGHT: CHICHA LIBRE",
+      "title": "CHICHA LIBRE + QUINCE MARCUM",
       "url": "https://www.tubbyskingston.com/calendar/cumbia-night-chicha-libre-1",
       "venue": "tubbys"
     },
@@ -1726,7 +1706,7 @@
     },
     {
       "day": "2027-02-09",
-      "description": "TICKETS DOORS 7 / MUSIC 8 The Black Lips return with their 10th studio effort Apocalypse Love, scorched with their trademark menace, it cryogenically mutates all recognized musical bases; it spins yarns about vintage Soviet synths, Benzedrine stupors, coup de’ tats, stolen valor and certified destruction, all set against a black setting sun. Since the turn of the decade the band have transformed from austere country pioneers, into a set of Lynchian surrealists, hellbent on recalibrating the history of rock ‘n’ roll. Singer and saxophonist Zumi Rosow muses, “It’s a weird dance record, one that reflects the moment that the world’s in right now…” Apocalypse Love is an album that emanates from a dive bar jukebox in the back of your mind; with a playlist that bends between tub thumping doom-glam, Plastic Ono singalongs, cocktail-shaken space age pop, Morricone reverberations and lo-fi outsider acoustic-punk, with mariachi horns, theremins, drum machines and harmonies filtering through the infectious melodies. “It’s a mix of all the influences that we’ve accumulated over the years,” says Jared Swilley, “Whether we’re doing an electronic song or a country song, it’s all filtered through us, there’s a distinctive way that we do stuff, so every song has our mark on it.”",
+      "description": "This show is sold out DOORS 7 / MUSIC 8 The Black Lips return with their 10th studio effort Apocalypse Love, scorched with their trademark menace, it cryogenically mutates all recognized musical bases; it spins yarns about vintage Soviet synths, Benzedrine stupors, coup de’ tats, stolen valor and certified destruction, all set against a black setting sun. Since the turn of the decade the band have transformed from austere country pioneers, into a set of Lynchian surrealists, hellbent on recalibrating the history of rock ‘n’ roll. Singer and saxophonist Zumi Rosow muses, “It’s a weird dance record, one that reflects the moment that the world’s in right now…” Apocalypse Love is an album that emanates from a dive bar jukebox in the back of your mind; with a playlist that bends between tub thumping doom-glam, Plastic Ono singalongs, cocktail-shaken space age pop, Morricone reverberations and lo-fi outsider acoustic-punk, with mariachi horns, theremins, drum machines and harmonies filtering through the infectious melodies. “It’s a mix of all the influences that we’ve accumulated over the years,” says Jared Swilley, “Whether we’re doing an electronic song or a country song, it’s all filtered through us, there’s a distinctive way that we do stuff, so every song has our mark on it.”",
       "lineup": [],
       "start": "19:00",
       "support": "",
