@@ -777,16 +777,6 @@
   ],
   "keegan-ales": [
     {
-      "day": "2026-12-25",
-      "description": "Closed all day",
-      "lineup": [],
-      "start": "07:00",
-      "support": "",
-      "title": "Closed for Christmas!",
-      "url": "https://www.keeganales.com/event/merry-christmas/",
-      "venue": "keegan-ales"
-    },
-    {
       "day": "2026-12-26",
       "description": "Free Show",
       "lineup": [],
@@ -874,6 +864,16 @@
       "support": "",
       "title": "Open Mic Comedy",
       "url": "https://www.keeganales.com/event/open-mic-comedy-night/",
+      "venue": "keegan-ales"
+    },
+    {
+      "day": "2027-01-17",
+      "description": "Free Fun Run",
+      "lineup": [],
+      "start": "11:00",
+      "support": "",
+      "title": "Sunday 5K with Keegan Army",
+      "url": "https://www.keeganales.com/event/keegan-army-running-club-8/",
       "venue": "keegan-ales"
     }
   ],
@@ -1088,16 +1088,6 @@
       "support": "",
       "title": "Special Holiday Hours: 10am to 6pm",
       "url": "https://www.roughdraftny.com/events/2026/12/26/special-holiday-hours-10am-to-6pm",
-      "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-25",
-      "description": "",
-      "lineup": [],
-      "start": "08:00",
-      "support": "",
-      "title": "Christmas Day: CLOSED",
-      "url": "https://www.roughdraftny.com/events/2026/12/24/christmas-day-closed",
       "venue": "rough-draft"
     }
   ],
