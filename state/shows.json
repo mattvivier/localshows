@@ -143,16 +143,6 @@
   ],
   "bearsville": [
     {
-      "day": "2026-12-29",
-      "description": "",
-      "lineup": [],
-      "start": "20:00",
-      "support": "",
-      "title": "Medeski, Martin, Metzger, Cline",
-      "url": "https://bearsvilletheater.com/event/medeski-martin-metzger-cline",
-      "venue": "bearsville"
-    },
-    {
       "day": "2027-01-14",
       "description": "",
       "lineup": [],
@@ -210,6 +200,16 @@
       "support": "",
       "title": "Larry Campbell & Teresa Williams",
       "url": "https://bearsvilletheater.com/event/larry-campbell-teresa-williams-2",
+      "venue": "bearsville"
+    },
+    {
+      "day": "2027-01-30",
+      "description": "",
+      "lineup": [],
+      "start": "20:00",
+      "support": "",
+      "title": "Medeski, Martin, Metzger, Cline",
+      "url": "https://bearsvilletheater.com/event/medeski-martin-metzger-cline",
       "venue": "bearsville"
     },
     {
@@ -414,16 +414,6 @@
     }
   ],
   "colony": [
-    {
-      "day": "2026-12-26",
-      "description": "Celebrate Rick Danko's birthday with a killer live performance from Prof. Louie & The Crowmatix Sat. Dec. 26th w/ The Woodstock Horns!",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "Rick Danko Birthday ft. Prof. Louie & The Crowmatix w/ The Woodstock Horns",
-      "url": "https://www.eventbrite.com/e/rick-danko-birthday-ft-prof-louie-the-crowmatix-w-the-woodstock-horns-tickets-2003780309847",
-      "venue": "colony"
-    },
     {
       "day": "2026-12-27",
       "description": "Two-step the night away at Colony's Last Sunday Honky Tonk with Hudson Valley Flyers!",
@@ -777,16 +767,6 @@
   ],
   "keegan-ales": [
     {
-      "day": "2026-12-26",
-      "description": "Free Show",
-      "lineup": [],
-      "start": "20:00",
-      "support": "",
-      "title": "Murali Coryell Band",
-      "url": "https://www.keeganales.com/event/murali-coryell-band/",
-      "venue": "keegan-ales"
-    },
-    {
       "day": "2026-12-27",
       "description": "Free Fun Run",
       "lineup": [],
@@ -875,19 +855,19 @@
       "title": "Sunday 5K with Keegan Army",
       "url": "https://www.keeganales.com/event/keegan-army-running-club-8/",
       "venue": "keegan-ales"
+    },
+    {
+      "day": "2027-01-19",
+      "description": "Free Admission",
+      "lineup": [],
+      "start": "18:30",
+      "support": "",
+      "title": "Trivia Break Tuesdays with Andre",
+      "url": "https://www.keeganales.com/event/trivia-break-tuesdays-andre-11/",
+      "venue": "keegan-ales"
     }
   ],
   "pearl-moon": [
-    {
-      "day": "2026-12-26",
-      "description": "",
-      "lineup": [],
-      "start": "19:30",
-      "support": "",
-      "title": "Skylark | Funk ● Rock ● Disco",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
     {
       "day": "2026-12-27",
       "description": "Make your Sunday swing with Jay Collins' Gravy Train, bringing a lively afternoon of musical talent, awesome grooves, and feel-good sounds to Pearl Moon. Settle in for a delicious brunch, enjoy a drink, and let the music turn an ordinary Sunday into a memorable time of great food, great company, and outstanding live entertainment!",
@@ -974,7 +954,7 @@
       "lineup": [],
       "start": "11:00",
       "support": "",
-      "title": "Peter Einhorn Trio Jazz Brunch",
+      "title": "Einhorn Quartet Jazz Brunch",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     },
@@ -1078,16 +1058,6 @@
       "support": "",
       "title": "Rewind Vintage Book Club: Kin by Tayari Jones",
       "url": "https://www.roughdraftny.com/events/2026/dec-rewind-r4jdw-gcfhy",
-      "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-26",
-      "description": "",
-      "lineup": [],
-      "start": "10:00",
-      "support": "",
-      "title": "Special Holiday Hours: 10am to 6pm",
-      "url": "https://www.roughdraftny.com/events/2026/12/26/special-holiday-hours-10am-to-6pm",
       "venue": "rough-draft"
     }
   ],
@@ -1796,26 +1766,6 @@
     }
   ],
   "unicorn-bar": [
-    {
-      "day": "2026-12-26",
-      "description": "Calling all bears (wolves, otters, and twinks too!) to gather up and join us for our third BEAR NIGHT...",
-      "lineup": [],
-      "start": "17:30",
-      "support": "",
-      "title": "Bear Night Happy Hour at Unicorn Bar!",
-      "url": "https://www.viewcy.com/event/bear_night_happy_hour_2",
-      "venue": "unicorn-bar"
-    },
-    {
-      "day": "2026-12-26",
-      "description": "On December 26th, WE WILL CLEANSE OUR PALATES TOGETHER. Join us for a very special house disco dance party...",
-      "lineup": [],
-      "start": "20:30",
-      "support": "",
-      "title": "THE DAY AFTER: A House Party with DJ Ariele Max",
-      "url": "https://www.viewcy.com/event/the_day_after_a_hous",
-      "venue": "unicorn-bar"
-    },
     {
       "day": "2026-12-30",
       "description": "Inspired by the original Pansy Club Thursday night gatherings at the Beverly founded by @carasue74 (iykyk), we're bringing back...",
