@@ -415,16 +415,6 @@
   ],
   "colony": [
     {
-      "day": "2026-12-27",
-      "description": "Two-step the night away at Colony's Last Sunday Honky Tonk with Hudson Valley Flyers!",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "Honky Tonk Last Sunday w/ Hudson Valley Flyers",
-      "url": "https://www.eventbrite.com/e/honky-tonk-last-sunday-w-hudson-valley-flyers-tickets-2003738227979",
-      "venue": "colony"
-    },
-    {
       "day": "2026-12-28",
       "description": "Every Monday from 8 - 11pm!",
       "lineup": [],
@@ -767,16 +757,6 @@
   ],
   "keegan-ales": [
     {
-      "day": "2026-12-27",
-      "description": "Free Fun Run",
-      "lineup": [],
-      "start": "11:00",
-      "support": "",
-      "title": "Sunday 5K with Keegan Army",
-      "url": "https://www.keeganales.com/event/keegan-army-running-club/",
-      "venue": "keegan-ales"
-    },
-    {
       "day": "2026-12-29",
       "description": "Free Admission",
       "lineup": [],
@@ -865,29 +845,19 @@
       "title": "Trivia Break Tuesdays with Andre",
       "url": "https://www.keeganales.com/event/trivia-break-tuesdays-andre-11/",
       "venue": "keegan-ales"
-    }
-  ],
-  "pearl-moon": [
+    },
     {
-      "day": "2026-12-27",
-      "description": "Make your Sunday swing with Jay Collins' Gravy Train, bringing a lively afternoon of musical talent, awesome grooves, and feel-good sounds to Pearl Moon. Settle in for a delicious brunch, enjoy a drink, and let the music turn an ordinary Sunday into a memorable time of great food, great company, and outstanding live entertainment!",
+      "day": "2027-01-24",
+      "description": "Free Fun Run",
       "lineup": [],
       "start": "11:00",
       "support": "",
-      "title": "All Aboard the Gravy Train! Sunday Brunch with Jay Collins!",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
-    {
-      "day": "2026-12-27",
-      "description": "",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "Bearwolf | Buddha-Bar ● Trip Hop ● Rock",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
+      "title": "Sunday 5K with the Keegan Army",
+      "url": "https://www.keeganales.com/event/keegan-army-running-club-6/",
+      "venue": "keegan-ales"
+    }
+  ],
+  "pearl-moon": [
     {
       "day": "2026-12-28",
       "description": "",
@@ -1080,6 +1050,16 @@
       "support": "",
       "title": "Ablaye Cissoko & Cyrille Brotto",
       "url": "https://tempokingston.org/events/ablaye_cissoko_cyrille_brotto/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2027-01-21",
+      "description": "",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "Songs of the Sea Social Sing with Shinbone Alley",
+      "url": "https://tempokingston.org/events/songs_of_the_sea_jan/",
       "venue": "tempo"
     },
     {
@@ -1792,7 +1772,7 @@
       "lineup": [],
       "start": "20:00",
       "support": "",
-      "title": "MIRRORBALL NYE featuring DJ Jams Bond, Unicorn Brass Band, Marvin the Professor & more!",
+      "title": "MIRRORBALL NYE featuring DJ Jams Bond, Unicorn Brass Band, Boylesque & more!",
       "url": "https://www.viewcy.com/event/mirrorball_nye_featur",
       "venue": "unicorn-bar"
     },

@@ -167,6 +167,12 @@
     "how": "the venue's write-up names their people or records",
     "status": "matched"
   },
+  "boylesque": {
+    "artist": null,
+    "checked": "2026-12-28",
+    "how": "not found",
+    "status": "none"
+  },
   "brad cole and bossa blue": {
     "artist": null,
     "checked": "2026-12-25",
@@ -283,7 +289,7 @@
   },
   "classics": {
     "artist": null,
-    "checked": "2026-12-21",
+    "checked": "2026-12-28",
     "how": "2 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -1379,6 +1385,12 @@
     "how": "5 same names; nothing tells them apart",
     "status": "unsure"
   },
+  "shinbone alley": {
+    "artist": "2bVrvBCllyRjRfEyc4l1VR",
+    "checked": "2026-12-28",
+    "how": "name",
+    "status": "matched"
+  },
   "simi stone": {
     "artist": null,
     "checked": "2026-12-27",
@@ -1420,6 +1432,12 @@
     "checked": "2026-12-27",
     "how": "one-word name; nothing confirms it",
     "status": "unsure"
+  },
+  "songs of the sea social sing": {
+    "artist": null,
+    "checked": "2026-12-28",
+    "how": "not found",
+    "status": "none"
   },
   "sonny lim": {
     "artist": "4otxRB5EZOCCDu4BqCKtwl",
