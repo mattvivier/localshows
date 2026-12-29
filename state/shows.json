@@ -415,16 +415,6 @@
   ],
   "colony": [
     {
-      "day": "2026-12-28",
-      "description": "Every Monday from 8 - 11pm!",
-      "lineup": [],
-      "start": "20:00",
-      "support": "",
-      "title": "THE WORLD FAMOUS COLONY OPEN MIC!",
-      "url": "https://www.eventbrite.com/e/the-world-famous-colony-open-mic-tickets-2005432930881",
-      "venue": "colony"
-    },
-    {
       "day": "2026-12-30",
       "description": "Grateful Dead Tribute",
       "lineup": [],
@@ -859,16 +849,6 @@
   ],
   "pearl-moon": [
     {
-      "day": "2026-12-28",
-      "description": "",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Lefty featuring Neil Alexander | Funk ● Fusion ● Prog rock",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
-    {
       "day": "2026-12-29",
       "description": "",
       "lineup": [],
@@ -924,7 +904,7 @@
       "lineup": [],
       "start": "11:00",
       "support": "",
-      "title": "Einhorn Quartet Jazz Brunch",
+      "title": "Einhorn Quartet Jazz Brunch featuring Deborah Weisz on Trombone",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     },
@@ -950,17 +930,17 @@
     },
     {
       "day": "2027-01-08",
-      "description": "",
+      "description": "Bossa Nova ● Jazz ● Blues ● Rock",
       "lineup": [],
       "start": "19:30",
       "support": "",
-      "title": "Brad Cole & Bossa Blue",
+      "title": "Brad Cole & Bossa Blue with Special Guest Matt Nakoa",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     },
     {
       "day": "2027-01-09",
-      "description": "",
+      "description": "Blues ● Rock ● Soul",
       "lineup": [],
       "start": "19:30",
       "support": "",
@@ -1004,7 +984,7 @@
       "lineup": [],
       "start": "17:00",
       "support": "",
-      "title": "Kate Skwire & Joe Vilette Valentine’s Day Dinner Show",
+      "title": "Kate Skwire & Joe Veillette Valentine’s Day Dinner Show",
       "url": "https://pearlmoonwoodstock.com/events",
       "venue": "pearl-moon"
     }
@@ -1018,16 +998,6 @@
       "support": "",
       "title": "Game Night at the Communal Table",
       "url": "https://www.roughdraftny.com/events/2026/06/17/gamenight-gtnkp-g5nmd-wstzt-a4ftf",
-      "venue": "rough-draft"
-    },
-    {
-      "day": "2026-12-28",
-      "description": "We’re delighted to host our friends from Rewind Vintage for their monthly book club! This group meets on the last Monday of every month at the communal table. This month’s book is Kin by Tayari Jones. You can purchase a copy at the shop for a 10% discount!",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Rewind Vintage Book Club: Kin by Tayari Jones",
-      "url": "https://www.roughdraftny.com/events/2026/dec-rewind-r4jdw-gcfhy",
       "venue": "rough-draft"
     }
   ],
@@ -1144,18 +1114,6 @@
       "support": "",
       "title": "Music from Galicia, Spain: Caamaño & Ameixeiras",
       "url": "https://dice.fm/event/wwneqp-music-from-galicia-spain-caamao-ameixeiras-22nd-jan-the-local-saugerties-tickets",
-      "venue": "the-local"
-    },
-    {
-      "day": "2027-02-04",
-      "description": "A rare opportunity to experience Kayhan Kalhor in an intimate setting, joined by percussionist Behrouz Jamali.\n\nA Grammy Award-winning musician, composer, and teacher, Kayhan Kalhor is one of the world's most celebrated virtuosos of the *kamancheh* (Persian spiked fiddle) and *setar* (lute). An extraordinary musical innovator, he has played a pivotal role in bringing Persian music to international audiences while continually expanding its possibilities through collaborations across musical traditions. Yo-Yo Ma has called him “one of the great musicians I've ever had the privilege to know and to work with.”\n\nDeeply versed in the musical traditions of Iran's many regions, particularly Khorasan and Kurdistan, Kalhor is equally at home as a soloist, composer, and collaborator. He has performed around the world with leading ensembles and orchestras including the New York Philharmonic, NDR Elbphilharmonie Orchestra, and the Orchestre National de Lyon.\n\nHe is a co-founder of several influential ensembles and musical partnerships, including the Dastan Ensemble; Masters of Persian Music, with Mohammad Reza Shajarian, Hossein Alizadeh, and Homayoun Shajarian; and Ghazal, the pioneering Persian-Indian ensemble with Ustad Shujaat Hussain Khan. His wide-ranging collaborations have also brought him together with Yo-Yo Ma and the Silk Road Ensemble, string quartet Brooklyn Rider, Turkish master Erdal Erzincan, the Netherlands' renowned Rembrandt Ensemble, and West African kora virtuoso Toumani Diabaté.\n\nHis extensive body of compositions and recordings includes works written for Yo-Yo Ma, the Silk Road Ensemble, and some of Iran's most celebrated vocalists and instrumentalists. With more than two dozen albums to his name, his recordings span an extraordinary range of musical traditions. His most recent recording with Toumani Diabaté was released on the Real World Records label.\n\nHis recent composition, Venus in the Mirror, a double concerto for kamancheh, cello and orchestra written for Yo-Yo Ma and himself, received its world premiere at Hamburg's Elbphilharmonie on June 27, 2025, Alan Gilbert, conductor.\n\nAmong his many honors are the prestigious Isaac Stern Human Spirit Award, presented in Shanghai in 2018 in recognition of outstanding contributions to the understanding of humanity through music, the 2019 WOMEX Artist Award and 2020 globalFEST Artist Award.\n\nWatch Kayhan Kalhor's NPR Tiny Desk Concert:  \nhttps://www.youtube.com/watch?v=jMEjPKBvhzE\n\n***\"Kalhor is soulful, contemplative and beautifully moving.” — NPR Music***",
-      "lineup": [
-        "Kayhan Kalhor"
-      ],
-      "start": "19:00",
-      "support": "",
-      "title": "The Soul of Persian Music: Kayhan Kalhor",
-      "url": "https://dice.fm/event/m2bbvl-the-soul-of-persian-music-kayhan-kalhor-4th-feb-the-local-saugerties-tickets",
       "venue": "the-local"
     },
     {
@@ -1436,7 +1394,7 @@
   "tubbys": [
     {
       "day": "2026-12-29",
-      "description": "TICKETS Back Room DJs B2B: Photay and Sam O.B.",
+      "description": "TICKETS Back Room DJs B2B: Photay and Sam O.B. Doors 7 music shortly to follow :)",
       "lineup": [],
       "start": "19:00",
       "support": "",
@@ -1516,11 +1474,11 @@
     },
     {
       "day": "2027-01-12",
-      "description": "It’s like open mic expect it’s open decks! bring some records 2 song sets 5-8pm!",
+      "description": "It’s like open mic expect it’s open decks! bring some records 2 song sets 5-8pm! WINNER GETS A FREAKOUT SPOT GIFT CERTIFICATE!",
       "lineup": [],
       "start": "17:00",
       "support": "",
-      "title": "OPEN TURNTABLES: UNEXPECTED COVERS",
+      "title": "FREAKOUT SPOT PRESENTS: OPEN TURNTABLES: UNEXPECTED COVERS",
       "url": "https://www.tubbyskingston.com/calendar/open-turntables-unexpected-covers",
       "venue": "tubbys"
     },
@@ -1590,7 +1548,7 @@
       "lineup": [],
       "start": "19:00",
       "support": "",
-      "title": "BACKROOM DJ NIGHT: THE HEFKER GIRL + DJ FEMALE (UK) FREE",
+      "title": "BACKROOM DJ NIGHT: THE HEFKER GIRL + DJ FEMALE + SPECIAL GUEST (UK) FREE",
       "url": "https://www.tubbyskingston.com/calendar/backroom-dj-night-the-hefker-girl-dj-female-uk-free",
       "venue": "tubbys"
     },
@@ -1778,7 +1736,7 @@
     },
     {
       "day": "2027-01-02",
-      "description": "Join us on Saturday, January 2nd, for our 2nd Annual STRIP SPELLING BEE! We think this could get very...",
+      "description": "Join us on Saturday, January 2nd , for our 2nd Annual STRIP SPELLING BEE! We think this could get...",
       "lineup": [],
       "start": "17:30",
       "support": "",
@@ -1877,6 +1835,16 @@
       "venue": "unicorn-bar"
     },
     {
+      "day": "2027-01-13",
+      "description": "Join us at the next Poly/ENM Salon Mixer Topic: Two Coexistent Truths Wednesday January 13 from 7:00-9:00 p.m. Location:...",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "PolyTalk HV: Poly/ENM Salon & Mixer",
+      "url": "https://www.viewcy.com/event/polytalk_hv_polyenm_2",
+      "venue": "unicorn-bar"
+    },
+    {
       "day": "2027-01-14",
       "description": "Inspired by the original Pansy Club Thursday night gatherings at the Beverly founded by @carasue74 (iykyk), we're bringing back...",
       "lineup": [],
@@ -1887,6 +1855,16 @@
       "venue": "unicorn-bar"
     },
     {
+      "day": "2027-01-14",
+      "description": "Your real mother said she didn’t understand why somebody would pay extra money for clothes that already have holes...",
+      "lineup": [],
+      "start": "19:00",
+      "support": "",
+      "title": "MIC MOTHER: A Queer Comedy Open Mic!",
+      "url": "https://www.viewcy.com/event/mic_mother_a_queer_c_19",
+      "venue": "unicorn-bar"
+    },
+    {
       "day": "2027-01-15",
       "description": "Giddyup Unicorn: It's the New Year and we have another super nerdy line up for you! Three fun-yet-informative visual...",
       "lineup": [],
@@ -1894,6 +1872,46 @@
       "support": "",
       "title": "NERD NITE Hudson Valley!",
       "url": "https://www.viewcy.com/event/nerd_nite_hudson_vall",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-01-15",
+      "description": "Join us Friday January 15th at Unicorn Bar for a villainous night of entertainment. This draglesque cast gives you:...",
+      "lineup": [],
+      "start": "21:30",
+      "support": "",
+      "title": "Niva T Shot presents: GOTHAMS MOST WANTED",
+      "url": "https://www.viewcy.com/event/niva_t_shot_presents",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-01-16",
+      "description": "✨ DAVID BOWIE BIRTHDAY DANCE PARTY with DJ TRYST✨ 🎸 Saturday, January 16 | 9PM 📍 Unicorn Bar 🎟️...",
+      "lineup": [],
+      "start": "21:00",
+      "support": "",
+      "title": "David Bowie Birthday Party Tribute with DJ Tryst",
+      "url": "https://www.viewcy.com/event/david_bowie_birthday",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-01-23",
+      "description": "🪩 HAPPY HOUR DISCO POWER with DJ TRYST 💃 For the early birds who need a little dance action!...",
+      "lineup": [],
+      "start": "17:30",
+      "support": "",
+      "title": "HAPPY HOUR DISCO POWER with DJ TRYST",
+      "url": "https://www.viewcy.com/event/happy_hour_disco_powe",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-02-04",
+      "description": "Our next selection for Unicorn Bar’s Queer Classics Book Club is If Not, Winter: Fragments of Sappho, translated by...",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Queer Classics Book Club: \"If Not Winter\" by Sappho",
+      "url": "https://www.viewcy.com/event/queer_classics_book_c_17",
       "venue": "unicorn-bar"
     },
     {

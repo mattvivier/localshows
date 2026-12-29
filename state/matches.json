@@ -7,13 +7,13 @@
   },
   "a weekly queer community hang": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "not found",
     "status": "none"
   },
   "a weekly queer community hangout": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "not found",
     "status": "none"
   },
@@ -79,7 +79,7 @@
   },
   "andy stott": {
     "artist": "6BuDxEE5rfuYeyhxQsl53K",
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "name",
     "status": "matched"
   },
@@ -121,7 +121,7 @@
   },
   "bela fleck edmar castaneda and antonio sanchez": {
     "artist": "2ka8z2lwkcp13fG8Wyv3xU",
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "name",
     "status": "matched"
   },
@@ -259,7 +259,7 @@
   },
   "charlie thurmans tinker street blues": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "2 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -301,7 +301,7 @@
   },
   "columbia county sanctuary movement": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "not found",
     "status": "none"
   },
@@ -370,6 +370,12 @@
     "checked": "2026-12-23",
     "how": "name",
     "status": "matched"
+  },
+  "deborah weisz on trombone": {
+    "artist": null,
+    "checked": "2026-12-29",
+    "how": "not found",
+    "status": "none"
   },
   "denitia": {
     "artist": "6Dfjb3S1itIcLl2toYSiRp",
@@ -451,7 +457,7 @@
   },
   "dylan doyle band": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "3 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -505,7 +511,7 @@
   },
   "feels so good": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "not found",
     "status": "none"
   },
@@ -526,6 +532,12 @@
     "checked": "2026-12-27",
     "how": "name",
     "status": "matched"
+  },
+  "freakout spot": {
+    "artist": null,
+    "checked": "2026-12-29",
+    "how": "not found",
+    "status": "none"
   },
   "freakout spot free": {
     "artist": null,
@@ -583,7 +595,7 @@
   },
   "grand boubousse": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "not found",
     "status": "none"
   },
@@ -595,13 +607,19 @@
   },
   "guest list": {
     "artist": "6sxisRDVFJiaZ4lTHsj36c",
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "name",
     "status": "matched"
   },
   "hansel and gretel presented by bards graduate vocal arts program": {
     "artist": null,
     "checked": "2026-12-06",
+    "how": "not found",
+    "status": "none"
+  },
+  "happy hour disco power": {
+    "artist": null,
+    "checked": "2026-12-29",
     "how": "not found",
     "status": "none"
   },
@@ -737,6 +755,12 @@
     "how": "not found",
     "status": "none"
   },
+  "kate skwire and joe veillette valentines day": {
+    "artist": "3W0oJZPYE7y6B77R2nP8Mu",
+    "checked": "2026-12-29",
+    "how": "name",
+    "status": "matched"
+  },
   "kate skwire and joe vilette valentines day": {
     "artist": "3W0oJZPYE7y6B77R2nP8Mu",
     "checked": "2026-12-24",
@@ -763,7 +787,7 @@
   },
   "kevin morby solo": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "only look-alikes",
     "status": "unsure"
   },
@@ -889,7 +913,7 @@
   },
   "major mayhem": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "only look-alikes",
     "status": "unsure"
   },
@@ -952,6 +976,12 @@
     "checked": "2026-12-27",
     "how": "name",
     "status": "matched"
+  },
+  "matt nakoa": {
+    "artist": null,
+    "checked": "2026-12-29",
+    "how": "2 same names; nothing tells them apart",
+    "status": "unsure"
   },
   "matthew pleva artist pop up": {
     "artist": null,
@@ -1021,7 +1051,7 @@
   },
   "mr brock of modest mouse": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "not found",
     "status": "none"
   },
@@ -1075,7 +1105,7 @@
   },
   "new orthodox": {
     "artist": "08J2TSBEmiHpwcEpKgaAPV",
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "name",
     "status": "matched"
   },
@@ -1103,6 +1133,12 @@
     "how": "name",
     "status": "matched"
   },
+  "niva t shot": {
+    "artist": null,
+    "checked": "2026-12-29",
+    "how": "not found",
+    "status": "none"
+  },
   "noele flowers": {
     "artist": "0cHGwLHodOJxE5JNtetYus",
     "checked": "2026-12-13",
@@ -1111,7 +1147,7 @@
   },
   "old gods of appalachia": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "not found",
     "status": "none"
   },
@@ -1213,19 +1249,19 @@
   },
   "queer honky tonk": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "not found",
     "status": "none"
   },
   "queer line dancing": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "not found",
     "status": "none"
   },
   "queeraoke": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "not found",
     "status": "none"
   },
@@ -1339,7 +1375,7 @@
   },
   "sarah power": {
     "artist": "2YOt5zKKOyAHmDxBTZR0ja",
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "name",
     "status": "matched"
   },
@@ -1369,7 +1405,7 @@
   },
   "sean schulich": {
     "artist": "5ZkHZSTBVvuZw4PWbzsT3G",
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "name",
     "status": "matched"
   },
@@ -1495,7 +1531,7 @@
   },
   "swing dance": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "only look-alikes",
     "status": "unsure"
   },
@@ -1543,7 +1579,7 @@
   },
   "teresa": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "one-word name; nothing confirms it",
     "status": "unsure"
   },
@@ -1591,7 +1627,7 @@
   },
   "travelin mccourys": {
     "artist": "68EkPt5iRraARf9QgW093I",
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "name",
     "status": "matched"
   },
@@ -1717,7 +1753,7 @@
   },
   "writing group": {
     "artist": null,
-    "checked": "2026-12-22",
+    "checked": "2026-12-29",
     "how": "only look-alikes",
     "status": "unsure"
   },
