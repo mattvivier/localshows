@@ -167,6 +167,12 @@
     "how": "the venue's write-up names their people or records",
     "status": "matched"
   },
+  "bossa blue": {
+    "artist": "3FiHg2nwvvwFzb474zv5nV",
+    "checked": "2026-12-30",
+    "how": "name",
+    "status": "matched"
+  },
   "boylesque": {
     "artist": null,
     "checked": "2026-12-28",
@@ -205,7 +211,7 @@
   },
   "brian mitchell and friends": {
     "artist": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "how": "3 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -277,7 +283,7 @@
   },
   "chimera": {
     "artist": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "how": "4 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -367,7 +373,7 @@
   },
   "debashish bhattacharya": {
     "artist": "1gluErp8xTWWbjs6kh3Qjb",
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "how": "name",
     "status": "matched"
   },
@@ -449,6 +455,18 @@
     "how": "name",
     "status": "matched"
   },
+  "dreamband shawn e hansen": {
+    "artist": null,
+    "checked": "2026-12-30",
+    "how": "not found",
+    "status": "none"
+  },
+  "duchess": {
+    "artist": "60dXkqHQYbHAMiNkoB7aL9",
+    "checked": "2026-12-30",
+    "how": "the venue's write-up names their people or records",
+    "status": "matched"
+  },
   "dug": {
     "artist": null,
     "checked": "2026-12-27",
@@ -463,8 +481,14 @@
   },
   "east": {
     "artist": null,
-    "checked": "2026-12-23",
-    "how": "one-word name; nothing confirms it",
+    "checked": "2026-12-30",
+    "how": "only look-alikes",
+    "status": "unsure"
+  },
+  "easy money": {
+    "artist": null,
+    "checked": "2026-12-30",
+    "how": "2 same names; nothing tells them apart",
     "status": "unsure"
   },
   "easy sweetheart": {
@@ -1009,7 +1033,7 @@
   },
   "michael longfellow": {
     "artist": "12E6rekhNA14tTdsGrKUqz",
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "how": "name",
     "status": "matched"
   },
@@ -1023,6 +1047,12 @@
     "artist": null,
     "checked": "2026-12-13",
     "how": "only look-alikes",
+    "status": "unsure"
+  },
+  "mike pride": {
+    "artist": null,
+    "checked": "2026-12-30",
+    "how": "2 same names; nothing tells them apart",
     "status": "unsure"
   },
   "misty mountain ramblers": {
@@ -1081,7 +1111,7 @@
   },
   "music gear swap": {
     "artist": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "how": "not found",
     "status": "none"
   },
@@ -1099,7 +1129,7 @@
   },
   "nerd nite hudson valley": {
     "artist": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "how": "not found",
     "status": "none"
   },
@@ -1195,7 +1225,7 @@
   },
   "pete correale": {
     "artist": "628UvykTiQjEURGdpGaLJH",
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "how": "name",
     "status": "matched"
   },
@@ -1237,7 +1267,7 @@
   },
   "pro wrestling": {
     "artist": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "how": "only look-alikes",
     "status": "unsure"
   },
@@ -1501,7 +1531,7 @@
   },
   "spafford": {
     "artist": "7fA0IDinGo27lmOeGy6oGV",
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "how": "the venue's write-up names their people or records",
     "status": "matched"
   },
@@ -1697,6 +1727,12 @@
     "how": "not found",
     "status": "none"
   },
+  "walter clyde pound of name brandon lopez": {
+    "artist": null,
+    "checked": "2026-12-30",
+    "how": "not found",
+    "status": "none"
+  },
   "weight band": {
     "artist": "0rsPWmLY4b1IZXcKrpVYpb",
     "checked": "2026-12-27",
@@ -1711,9 +1747,15 @@
   },
   "west slide guitar summit": {
     "artist": null,
-    "checked": "2026-12-23",
+    "checked": "2026-12-30",
     "how": "not found",
     "status": "none"
+  },
+  "weston minissali and arian shafiee": {
+    "artist": "0xoqcc0IYUVt5uHYVWvJ0t",
+    "checked": "2026-12-30",
+    "how": "name",
+    "status": "matched"
   },
   "what": {
     "artist": null,
