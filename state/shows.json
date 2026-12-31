@@ -405,16 +405,6 @@
   ],
   "colony": [
     {
-      "day": "2026-12-30",
-      "description": "Grateful Dead Tribute",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "'Dead Last Wednesday' with Gratefully Yours",
-      "url": "https://www.eventbrite.com/e/dead-last-wednesday-with-gratefully-yours-tickets-2004242489238",
-      "venue": "colony"
-    },
-    {
       "day": "2026-12-31",
       "description": "Blast into the New Year on a cosmic dance ride ft. Chris Wells and The Silver Spaceship w/ Freek's Garage!",
       "lineup": [],
@@ -777,6 +767,16 @@
       "venue": "keegan-ales"
     },
     {
+      "day": "2027-01-01",
+      "description": "Free!",
+      "lineup": [],
+      "start": "15:00",
+      "support": "",
+      "title": "New Years Day Football!",
+      "url": "https://www.keeganales.com/event/new-years-day-football/",
+      "venue": "keegan-ales"
+    },
+    {
       "day": "2027-01-02",
       "description": "Free Show",
       "lineup": [],
@@ -855,29 +855,9 @@
       "title": "Sunday 5K with Keegan Army",
       "url": "https://www.keeganales.com/event/keegan-army-running-club-8/",
       "venue": "keegan-ales"
-    },
-    {
-      "day": "2027-01-19",
-      "description": "Free Admission",
-      "lineup": [],
-      "start": "18:30",
-      "support": "",
-      "title": "Trivia Break Tuesdays with Andre",
-      "url": "https://www.keeganales.com/event/trivia-break-tuesdays-andre-11/",
-      "venue": "keegan-ales"
     }
   ],
   "pearl-moon": [
-    {
-      "day": "2026-12-30",
-      "description": "Local talent Charlie Thurman's blues dinner show.",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Charlie Thurman's Tinker Street Blues | Blues ● Rock ● Soul",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
     {
       "day": "2026-12-31",
       "description": "Give 2027 a spectacular sendoff with an unforgettable New Year's Eve celebration featuring the Upstate Family Band at Pearl Moon! Enjoy a festive dinner-show experience filled with fantastic live music, delicious food, great drinks, and plenty of energy to carry you into the new year in style! CLICK HERE to reserve your seats!",
@@ -999,18 +979,7 @@
       "venue": "pearl-moon"
     }
   ],
-  "rough-draft": [
-    {
-      "day": "2026-12-30",
-      "description": "Every other Wednesday, our communal table is reserved from 5:30 to 7:30 for folks to gather and socialize with board games. All are welcome, but space is limited and we ask that gaming stay confined to the communal table as to leave space elsewhere for our regular patrons. Purchase of food and/or drink is required for all those attending.",
-      "lineup": [],
-      "start": "17:30",
-      "support": "",
-      "title": "Game Night at the Communal Table",
-      "url": "https://www.roughdraftny.com/events/2026/06/17/gamenight-gtnkp-g5nmd-wstzt-a4ftf",
-      "venue": "rough-draft"
-    }
-  ],
+  "rough-draft": [],
   "tempo": [
     {
       "day": "2027-01-01",
@@ -1020,6 +989,16 @@
       "support": "",
       "title": "Medicine Disco",
       "url": "https://tempokingston.org/events/medicine_disco/",
+      "venue": "tempo"
+    },
+    {
+      "day": "2027-01-07",
+      "description": "",
+      "lineup": [],
+      "start": "19:30",
+      "support": "",
+      "title": "Balkan Dance Night with Live Music & Instruction",
+      "url": "https://tempokingston.org/events/balkan_dance_night/",
       "venue": "tempo"
     },
     {
@@ -1413,18 +1392,8 @@
   ],
   "tubbys": [
     {
-      "day": "2026-12-30",
-      "description": "BEL AND STEPHEN'S BIRTHDAY BONGLE DJs from open to close! Leo 4-5 Morgan 5-6 Chris 6-7 Cory 7-8 David 8-9 Gonzalo 9-10:30 Jo 10:30-end",
-      "lineup": [],
-      "start": "16:00",
-      "support": "",
-      "title": "BEL & STEPHEN BIRTHDAY BONGLE DJ EXTRAVAGANZA (FREE)",
-      "url": "https://www.tubbyskingston.com/calendar/bel-amp-stephen-birthday-dj-extravaganza-free",
-      "venue": "tubbys"
-    },
-    {
       "day": "2026-12-31",
-      "description": "This show is sold out DOORS 7 Join us tonight as Velvet Underground tribute act LOADED (from Deep Thoughts // Owsley's Owls) play two sets of VU, including rarities and live-only cuts…. Plus a little solo Lou. Skronky jams, great vocals and harmonies, Andy Warhol projections… the whole 9 yards! Doors 7 Set 1 8:30 Set 2 11:00 SPECIAL GUEST DJ: STEVE SHELLEY Shots at midnight!",
+      "description": "This show is sold out! DOORS 7 Join us tonight as Velvet Underground tribute act LOADED (from Deep Thoughts // Owsley's Owls) play two sets of VU, including rarities and live-only cuts…. Plus a little solo Lou. Skronky jams, great vocals and harmonies, Andy Warhol projections… the whole 9 yards! Doors 7 Set 1 8:30 Set 2 11:00 SPECIAL GUEST DJ: STEVE SHELLEY Shots at midnight!",
       "lineup": [],
       "start": "19:00",
       "support": "",
@@ -1725,26 +1694,6 @@
   ],
   "unicorn-bar": [
     {
-      "day": "2026-12-30",
-      "description": "Inspired by the original Pansy Club Thursday night gatherings at the Beverly founded by @carasue74 (iykyk), we're bringing back...",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Cheers, Queers: A Weekly Queer Community Hang!",
-      "url": "https://www.viewcy.com/event/cheers_queers_a_wee_3",
-      "venue": "unicorn-bar"
-    },
-    {
-      "day": "2026-12-30",
-      "description": "🎧 EVER WANTED TO DJ? HERE'S YOUR CHANCE. No decks? No experience? No problem! We're hosting a Community Playlist...",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "GUEST LIST: A Community Playlist Party",
-      "url": "https://www.viewcy.com/event/guest_list_a_communi",
-      "venue": "unicorn-bar"
-    },
-    {
       "day": "2026-12-31",
       "description": "✨🪩 MIRRORBALL NYE: REFLECT. REVEL. RISE. 🪩✨ We're going out with a little more shine this year. This NYE...",
       "lineup": [],
@@ -1762,6 +1711,16 @@
       "support": "",
       "title": "2nd Annual Strip Spelling Bee: New Year, New Bee!",
       "url": "https://www.viewcy.com/event/2nd_annual_strip_spel",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-01-02",
+      "description": "Join us for the Hudson Valley’s first PWHL New York Sirens game watch party at @UnicornKingston in Kingston, NY!...",
+      "lineup": [],
+      "start": "18:30",
+      "support": "",
+      "title": "New York Sirens Watch Party!",
+      "url": "https://www.viewcy.com/event/new_york_sirens_watch",
       "venue": "unicorn-bar"
     },
     {
@@ -1912,6 +1871,16 @@
       "support": "",
       "title": "David Bowie Birthday Party Tribute with DJ Tryst",
       "url": "https://www.viewcy.com/event/david_bowie_birthday",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-01-22",
+      "description": "🔥 electronic dance night with DJs Josephine and Caliban 🔥 house ⏩ garage ⏩ drum n bass ⏩ trance...",
+      "lineup": [],
+      "start": "21:00",
+      "support": "",
+      "title": "Unicorn Bar presents: Electronic Dance Night with DJs Josephine & Caliban",
+      "url": "https://www.viewcy.com/event/unicorn_bar_presents_39",
       "venue": "unicorn-bar"
     },
     {

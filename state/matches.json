@@ -1,7 +1,7 @@
 {
   "2nd annual strip spelling bee": {
     "artist": null,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "how": "not found",
     "status": "none"
   },
@@ -217,7 +217,7 @@
   },
   "brian mitchell band": {
     "artist": null,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "how": "3 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -361,7 +361,7 @@
   },
   "de fez a jerez": {
     "artist": null,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "how": "not found",
     "status": "none"
   },
@@ -422,6 +422,12 @@
   "dj tryst": {
     "artist": null,
     "checked": "2026-12-27",
+    "how": "only look-alikes",
+    "status": "unsure"
+  },
+  "djs josephine and caliban": {
+    "artist": null,
+    "checked": "2026-12-31",
     "how": "only look-alikes",
     "status": "unsure"
   },
@@ -529,7 +535,7 @@
   },
   "fat tuesday": {
     "artist": null,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "how": "3 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -799,7 +805,7 @@
   },
   "keegan army": {
     "artist": null,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "how": "only look-alikes",
     "status": "unsure"
   },
@@ -1099,7 +1105,7 @@
   },
   "murali coryell quartet": {
     "artist": null,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "how": "only look-alikes",
     "status": "unsure"
   },
@@ -1142,6 +1148,12 @@
   "new yacht city": {
     "artist": null,
     "checked": "2026-12-27",
+    "how": "not found",
+    "status": "none"
+  },
+  "new years day football": {
+    "artist": null,
+    "checked": "2026-12-31",
     "how": "not found",
     "status": "none"
   },
@@ -1423,7 +1435,7 @@
   },
   "scott brown trio": {
     "artist": null,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "how": "not found",
     "status": "none"
   },
@@ -1441,7 +1453,7 @@
   },
   "seffarine": {
     "artist": "05PcRXtao5ThYUFJPhLaTi",
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "how": "the venue's write-up names their people or records",
     "status": "matched"
   },
@@ -1555,7 +1567,7 @@
   },
   "sunday 5k": {
     "artist": null,
-    "checked": "2026-12-24",
+    "checked": "2026-12-31",
     "how": "only look-alikes",
     "status": "unsure"
   },
