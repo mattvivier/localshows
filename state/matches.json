@@ -181,7 +181,7 @@
   },
   "brad cole and bossa blue": {
     "artist": null,
-    "checked": "2026-12-25",
+    "checked": "2027-01-01",
     "how": "4 same names; nothing tells them apart",
     "status": "unsure"
   },
@@ -781,7 +781,7 @@
   },
   "junco partners mardi gras show": {
     "artist": null,
-    "checked": "2026-12-25",
+    "checked": "2027-01-01",
     "how": "not found",
     "status": "none"
   },
@@ -1309,13 +1309,13 @@
   },
   "quince marcum": {
     "artist": null,
-    "checked": "2026-12-25",
+    "checked": "2027-01-01",
     "how": "not found",
     "status": "none"
   },
   "quinn sullivan": {
     "artist": "3RBOewcm7cYn3IhFBxkQ2J",
-    "checked": "2026-12-25",
+    "checked": "2027-01-01",
     "how": "the venue's write-up names their people or records",
     "status": "matched"
   },
@@ -1625,6 +1625,12 @@
     "how": "one-word name; nothing confirms it",
     "status": "unsure"
   },
+  "theater": {
+    "artist": null,
+    "checked": "2027-01-01",
+    "how": "one-word name; nothing confirms it",
+    "status": "unsure"
+  },
   "this is the kit": {
     "artist": "0ZUyFEafMwocvApBjTXvdo",
     "checked": "2026-12-27",
@@ -1645,7 +1651,7 @@
   },
   "todd alsup": {
     "artist": "417GkdCIx6eC9id0ij3xkG",
-    "checked": "2026-12-13",
+    "checked": "2027-01-01",
     "how": "name",
     "status": "matched"
   },
@@ -1681,7 +1687,7 @@
   },
   "tree of life jazz": {
     "artist": null,
-    "checked": "2026-12-25",
+    "checked": "2027-01-01",
     "how": "only look-alikes",
     "status": "unsure"
   },
@@ -1720,6 +1726,12 @@
     "checked": "2026-12-27",
     "how": "not found",
     "status": "none"
+  },
+  "upstate": {
+    "artist": null,
+    "checked": "2027-01-01",
+    "how": "2 same names; nothing tells them apart",
+    "status": "unsure"
   },
   "upstate family band": {
     "artist": null,

@@ -1,16 +1,6 @@
 {
   "assembly": [
     {
-      "day": "2026-12-31",
-      "description": "NEW YEAR’S EVE NIGHTCLUB PARTY Doors 9:30pm / Event 10:00pm 21+ Tickets + Info",
-      "lineup": [],
-      "start": "22:00",
-      "support": "",
-      "title": "Paper Dolls: Silver Lining",
-      "url": "https://www.assemblykingston.com/events/paper-dolls-silver-lining",
-      "venue": "assembly"
-    },
-    {
       "day": "2027-01-02",
       "description": "SARAH MESLER MARIKA AZOFF Doors 7pm / Show 8pm Tickets + Info",
       "lineup": [],
@@ -405,16 +395,6 @@
   ],
   "colony": [
     {
-      "day": "2026-12-31",
-      "description": "Blast into the New Year on a cosmic dance ride ft. Chris Wells and The Silver Spaceship w/ Freek's Garage!",
-      "lineup": [],
-      "start": "21:00",
-      "support": "",
-      "title": "NYE PARTY ft. Chris Wells and The Silver Spaceship w/ Freek's Garage",
-      "url": "https://www.eventbrite.com/e/nye-party-ft-chris-wells-and-the-silver-spaceship-w-freeks-garage-tickets-1986041270904",
-      "venue": "colony"
-    },
-    {
       "day": "2027-01-01",
       "description": "A feel-good band!",
       "lineup": [],
@@ -747,16 +727,6 @@
   ],
   "keegan-ales": [
     {
-      "day": "2026-12-31",
-      "description": "Happy New Year!",
-      "lineup": [],
-      "start": "18:00",
-      "support": "",
-      "title": "Pregaming NYE Party: Open 4pm-10:30pm",
-      "url": "https://www.keeganales.com/event/pregaming-nye-party-open-4pm-1030pm/",
-      "venue": "keegan-ales"
-    },
-    {
       "day": "2027-01-01",
       "description": "",
       "lineup": [],
@@ -858,26 +828,6 @@
     }
   ],
   "pearl-moon": [
-    {
-      "day": "2026-12-31",
-      "description": "Give 2027 a spectacular sendoff with an unforgettable New Year's Eve celebration featuring the Upstate Family Band at Pearl Moon! Enjoy a festive dinner-show experience filled with fantastic live music, delicious food, great drinks, and plenty of energy to carry you into the new year in style! CLICK HERE to reserve your seats!",
-      "lineup": [],
-      "start": "19:30",
-      "support": "",
-      "title": "Ring in the New Year with Upstate Family Band!",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
-    {
-      "day": "2026-12-31",
-      "description": "Ring in the New Year with DJ TRYST! 70s -80s and more! Disco - New Wave - Funk and everything in between! No cover!",
-      "lineup": [],
-      "start": "22:00",
-      "support": "",
-      "title": "NEW YEAR EVE with DJ TRYST!",
-      "url": "https://pearlmoonwoodstock.com/events",
-      "venue": "pearl-moon"
-    },
     {
       "day": "2027-01-02",
       "description": "Funk ● Soul ● Rock",
@@ -1392,16 +1342,6 @@
   ],
   "tubbys": [
     {
-      "day": "2026-12-31",
-      "description": "This show is sold out! DOORS 7 Join us tonight as Velvet Underground tribute act LOADED (from Deep Thoughts // Owsley's Owls) play two sets of VU, including rarities and live-only cuts…. Plus a little solo Lou. Skronky jams, great vocals and harmonies, Andy Warhol projections… the whole 9 yards! Doors 7 Set 1 8:30 Set 2 11:00 SPECIAL GUEST DJ: STEVE SHELLEY Shots at midnight!",
-      "lineup": [],
-      "start": "19:00",
-      "support": "",
-      "title": "Velvet Underground New Year's Eve with LOADED",
-      "url": "https://www.tubbyskingston.com/calendar/velvet-underground-new-years-eve-with-loaded",
-      "venue": "tubbys"
-    },
-    {
       "day": "2027-01-02",
       "description": "TICKETS DOORS 7 / MUSIC 8 Wrenches Rocks and Bottles Presents it's 11 year anniversary with another rave for mutual aid. This winters benefit dance party we have Brooklyn/HV based darkwave bad boy Ronnie Stone headlining on the decks with local support from host DJ Hueman, Midna Mayhem and Tonyxmas spinning darkwave, industrial, EBM, and goth vibes all through the cold January night celebrated under the banner of the ancient solstice celebration of Saturnalia. Tonight we'll be raising money for Columbia County Sanctuary Movement $15 suggested",
       "lineup": [],
@@ -1694,16 +1634,6 @@
   ],
   "unicorn-bar": [
     {
-      "day": "2026-12-31",
-      "description": "✨🪩 MIRRORBALL NYE: REFLECT. REVEL. RISE. 🪩✨ We're going out with a little more shine this year. This NYE...",
-      "lineup": [],
-      "start": "20:00",
-      "support": "",
-      "title": "MIRRORBALL NYE featuring DJ Jams Bond, Unicorn Brass Band, Boylesque & more!",
-      "url": "https://www.viewcy.com/event/mirrorball_nye_featur",
-      "venue": "unicorn-bar"
-    },
-    {
       "day": "2027-01-02",
       "description": "Join us on Saturday, January 2nd , for our 2nd Annual STRIP SPELLING BEE! We think this could get...",
       "lineup": [],
@@ -1875,6 +1805,16 @@
     },
     {
       "day": "2027-01-22",
+      "description": "Join singer, pianist, and Provincetown favorite Todd Alsup for an all-new monthly queer piano bar singalong event! TODD ALSUP’S...",
+      "lineup": [],
+      "start": "18:30",
+      "support": "",
+      "title": "Todd Alsup's Piano Bar",
+      "url": "https://www.viewcy.com/event/todd_alsups_piano_ba_5",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-01-22",
       "description": "🔥 electronic dance night with DJs Josephine and Caliban 🔥 house ⏩ garage ⏩ drum n bass ⏩ trance...",
       "lineup": [],
       "start": "21:00",
@@ -1901,6 +1841,16 @@
       "support": "",
       "title": "Queer Classics Book Club: \"If Not, Winter: Fragments of Sappho\" by Anne Carson",
       "url": "https://www.viewcy.com/event/queer_classics_book_c_17",
+      "venue": "unicorn-bar"
+    },
+    {
+      "day": "2027-02-06",
+      "description": "Write. Read. Drink. Repeat. Hudson Valley's newest monthly reading series for playwrights, actors, and anyone who just loves theater...",
+      "lineup": [],
+      "start": "18:00",
+      "support": "",
+      "title": "Upstate + Theater: SCRIPTS & SIPS",
+      "url": "https://www.viewcy.com/event/upstate__theater_sc_1",
       "venue": "unicorn-bar"
     },
     {
